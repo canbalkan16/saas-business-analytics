@@ -1,0 +1,4 @@
+﻿plan_id,plan_name,monthly_price_eur,included_users,storage_gb,support_tier
+1,Basic,29.0,5,10,Standard
+2,Pro,79.0,20,100,Priority
+3,Business,199.0,75,1000,Dedicated

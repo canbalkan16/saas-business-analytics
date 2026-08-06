@@ -1,0 +1,2001 @@
+customer_id,company_name,country,industry,company_size,employee_count,acquisition_channel,signup_date,customer_segment,acquisition_cost_eur
+1,NovaSystems 0001,Germany,Professional Services,1-10,10,Organic Search,2024-04-24,Startup,243
+2,NextFlow 0002,Sweden,Healthcare,1-10,3,Organic Search,2025-03-08,Startup,108
+3,BlueGroup 0003,Germany,Education,11-50,16,Organic Search,2024-07-15,SMB,192
+4,CoreDigital 0004,France,Healthcare,500+,1364,Referral,2024-10-03,Enterprise,4053
+5,GreenSolutions 0005,United Kingdom,E-commerce,11-50,43,Referral,2025-08-21,SMB,305
+6,GreenStudio 0006,Germany,Education,1-10,10,Organic Search,2024-04-24,Startup,137
+7,CloudStudio 0007,Germany,Manufacturing,1-10,3,Referral,2024-02-29,Startup,115
+8,BrightGroup 0008,Germany,Media,1-10,2,Referral,2024-03-06,Startup,106
+9,CoreLabs 0009,Netherlands,Professional Services,11-50,14,Paid Search,2024-12-28,SMB,526
+10,NextLabs 0010,Germany,Manufacturing,51-200,174,Partner,2024-04-05,Mid Market,1716
+11,GreenStudio 0011,Italy,E-commerce,11-50,14,Referral,2024-02-21,SMB,224
+12,CoreDigital 0012,Netherlands,Education,1-10,9,Paid Search,2024-11-17,Startup,231
+13,NovaWorks 0013,United Kingdom,Education,500+,1455,Partner,2025-09-18,Enterprise,5256
+14,NovaDigital 0014,Germany,E-commerce,51-200,118,Organic Search,2025-03-09,Mid Market,665
+15,PeakLabs 0015,Italy,Healthcare,51-200,104,Partner,2025-01-08,Mid Market,661
+16,BrightDigital 0016,Sweden,Media,11-50,28,Paid Search,2024-07-02,SMB,227
+17,SwiftStudio 0017,Poland,Healthcare,11-50,12,Paid Search,2024-12-25,SMB,291
+18,UrbanFlow 0018,United Kingdom,Media,1-10,7,Paid Search,2024-09-17,Startup,139
+19,CloudDigital 0019,Germany,Education,1-10,5,Referral,2025-08-05,Startup,209
+20,CoreStudio 0020,Germany,Manufacturing,51-200,69,Organic Search,2024-08-18,Mid Market,654
+21,CoreTech 0021,Netherlands,Healthcare,11-50,39,Partner,2024-05-04,SMB,467
+22,SwiftLabs 0022,Germany,Education,1-10,7,Organic Search,2024-09-01,Startup,130
+23,UrbanFlow 0023,Germany,Financial Services,1-10,8,Organic Search,2025-08-12,Startup,246
+24,BrightTech 0024,France,Software,1-10,3,Paid Search,2025-06-30,Startup,219
+25,SwiftWorks 0025,Sweden,Media,11-50,15,Organic Search,2024-01-20,SMB,394
+26,SwiftLabs 0026,Germany,Education,201-500,495,Organic Search,2024-06-16,Enterprise,3605
+27,CoreTech 0027,Germany,Healthcare,11-50,11,LinkedIn,2024-12-21,SMB,409
+28,SwiftDigital 0028,Germany,Media,11-50,16,LinkedIn,2025-04-21,SMB,481
+29,NextGroup 0029,Germany,Financial Services,1-10,9,Webinar,2025-07-23,Startup,151
+30,CloudSolutions 0030,Germany,Education,1-10,5,LinkedIn,2025-07-17,Startup,81
+31,BlueWorks 0031,Germany,Software,1-10,2,LinkedIn,2024-07-02,Startup,120
+32,SwiftGroup 0032,France,Software,1-10,4,Organic Search,2024-03-07,Startup,188
+33,BlueWorks 0033,Sweden,Professional Services,11-50,24,Organic Search,2024-11-08,SMB,354
+34,GreenPartners 0034,France,Media,51-200,159,Partner,2024-08-27,Mid Market,1169
+35,PeakTech 0035,Germany,Financial Services,11-50,31,Organic Search,2025-07-06,SMB,259
+36,NovaPartners 0036,Germany,Professional Services,11-50,21,Paid Search,2024-04-03,SMB,290
+37,CoreGroup 0037,United Kingdom,Manufacturing,1-10,9,Organic Search,2025-04-18,Startup,166
+38,BrightDigital 0038,Germany,Professional Services,1-10,4,Partner,2024-04-05,Startup,106
+39,BlueGroup 0039,Germany,Software,1-10,6,Partner,2025-02-28,Startup,103
+40,NextPartners 0040,France,E-commerce,500+,1008,Partner,2025-01-30,Enterprise,4912
+41,UrbanSystems 0041,Austria,Manufacturing,201-500,478,Referral,2025-01-24,Enterprise,2592
+42,GreenStudio 0042,France,Media,1-10,9,Partner,2024-06-28,Startup,171
+43,GreenSystems 0043,United Kingdom,Healthcare,51-200,198,Organic Search,2025-01-28,Mid Market,1304
+44,NextWorks 0044,Germany,Manufacturing,51-200,59,LinkedIn,2024-04-09,Mid Market,1141
+45,NovaFlow 0045,Sweden,Financial Services,201-500,486,Organic Search,2025-04-24,Enterprise,2155
+46,SwiftGroup 0046,France,Manufacturing,1-10,6,Referral,2025-07-28,Startup,197
+47,NextStudio 0047,United Kingdom,Media,1-10,7,Paid Search,2024-10-13,Startup,217
+48,NovaSystems 0048,Italy,Media,51-200,106,Organic Search,2024-05-08,Mid Market,855
+49,BlueGroup 0049,United Kingdom,Professional Services,1-10,9,LinkedIn,2024-09-28,Startup,176
+50,BrightPartners 0050,Austria,Professional Services,11-50,16,Referral,2025-03-12,SMB,220
+51,NextGroup 0051,United Kingdom,Manufacturing,11-50,36,Webinar,2024-08-08,SMB,462
+52,CoreLabs 0052,Germany,Media,201-500,280,Referral,2024-02-22,Enterprise,4201
+53,BrightLabs 0053,Germany,E-commerce,51-200,120,Partner,2025-09-15,Mid Market,1340
+54,GreenDigital 0054,Netherlands,Education,1-10,9,Referral,2024-06-08,Startup,227
+55,PeakGroup 0055,United Kingdom,E-commerce,1-10,8,Referral,2024-12-01,Startup,129
+56,CoreStudio 0056,Germany,Manufacturing,1-10,7,Organic Search,2024-10-23,Startup,97
+57,SwiftLabs 0057,France,E-commerce,1-10,5,Outbound,2024-12-23,Startup,91
+58,BluePartners 0058,United Kingdom,Software,11-50,34,Paid Search,2024-12-26,SMB,518
+59,NextWorks 0059,Spain,Healthcare,201-500,244,Paid Search,2024-06-03,Enterprise,3666
+60,CoreWorks 0060,Germany,E-commerce,1-10,7,LinkedIn,2024-12-03,Startup,154
+61,PeakSystems 0061,Germany,Media,11-50,32,Organic Search,2025-03-09,SMB,220
+62,CloudSolutions 0062,France,E-commerce,1-10,9,LinkedIn,2024-06-15,Startup,139
+63,GreenWorks 0063,Germany,Financial Services,500+,1015,Paid Search,2025-08-07,Enterprise,2627
+64,BlueTech 0064,Germany,Financial Services,1-10,3,Webinar,2024-06-13,Startup,177
+65,GreenGroup 0065,Germany,E-commerce,1-10,10,Organic Search,2025-09-22,Startup,151
+66,NextSystems 0066,United Kingdom,Professional Services,11-50,44,Organic Search,2024-01-02,SMB,412
+67,CoreTech 0067,France,Manufacturing,1-10,9,Paid Search,2024-02-15,Startup,242
+68,BrightGroup 0068,Germany,Software,1-10,7,LinkedIn,2024-09-16,Startup,173
+69,NovaWorks 0069,Germany,Education,11-50,31,Outbound,2024-03-21,SMB,263
+70,UrbanPartners 0070,Netherlands,Software,1-10,4,Partner,2025-02-19,Startup,174
+71,BrightTech 0071,Germany,Professional Services,1-10,2,LinkedIn,2025-01-10,Startup,170
+72,NextPartners 0072,Germany,Healthcare,51-200,139,Paid Search,2024-06-25,Mid Market,1029
+73,CoreFlow 0073,France,Professional Services,1-10,3,Partner,2025-08-09,Startup,148
+74,BrightPartners 0074,United Kingdom,Software,51-200,82,Organic Search,2024-07-05,Mid Market,746
+75,PeakDigital 0075,Germany,Healthcare,11-50,47,Referral,2024-06-21,SMB,491
+76,BrightLabs 0076,United Kingdom,Manufacturing,1-10,9,Organic Search,2025-04-09,Startup,242
+77,GreenPartners 0077,United Kingdom,E-commerce,201-500,368,Partner,2024-10-24,Enterprise,3201
+78,BrightGroup 0078,Austria,Healthcare,51-200,154,Paid Search,2024-01-09,Mid Market,1693
+79,BlueLabs 0079,Sweden,E-commerce,51-200,101,Paid Search,2025-01-17,Mid Market,1101
+80,CloudLabs 0080,United Kingdom,Education,1-10,2,Organic Search,2025-01-12,Startup,121
+81,NextPartners 0081,Germany,Healthcare,201-500,415,Organic Search,2025-08-09,Enterprise,5586
+82,GreenDigital 0082,Netherlands,Education,11-50,50,Partner,2024-12-28,SMB,374
+83,SwiftFlow 0083,Austria,Financial Services,11-50,33,Referral,2024-05-04,SMB,318
+84,GreenLabs 0084,United Kingdom,Media,1-10,2,LinkedIn,2024-09-02,Startup,243
+85,CorePartners 0085,Netherlands,Software,11-50,22,Organic Search,2024-04-01,SMB,532
+86,NextWorks 0086,United Kingdom,Education,51-200,100,Organic Search,2025-05-20,Mid Market,1740
+87,UrbanGroup 0087,Germany,Healthcare,11-50,26,Organic Search,2025-02-14,SMB,292
+88,SwiftWorks 0088,Spain,Professional Services,51-200,126,Webinar,2025-05-29,Mid Market,1264
+89,NovaTech 0089,Germany,Professional Services,11-50,14,LinkedIn,2025-06-22,SMB,573
+90,UrbanGroup 0090,Germany,Manufacturing,11-50,30,Paid Search,2024-05-15,SMB,577
+91,CloudWorks 0091,Italy,Financial Services,500+,885,Paid Search,2025-01-18,Enterprise,2258
+92,NextFlow 0092,Spain,Software,51-200,112,Paid Search,2024-02-02,Mid Market,1069
+93,PeakGroup 0093,Germany,E-commerce,51-200,184,Partner,2025-09-04,Mid Market,665
+94,NextWorks 0094,United Kingdom,Media,1-10,5,Organic Search,2024-06-01,Startup,160
+95,CloudGroup 0095,Germany,Software,11-50,15,Organic Search,2025-07-02,SMB,385
+96,SwiftFlow 0096,United Kingdom,Healthcare,11-50,30,LinkedIn,2024-09-02,SMB,317
+97,UrbanPartners 0097,Germany,Media,1-10,9,Organic Search,2025-03-03,Startup,96
+98,NovaPartners 0098,Germany,Software,11-50,11,Partner,2024-03-01,SMB,288
+99,BrightSolutions 0099,Netherlands,Education,1-10,2,Organic Search,2025-07-18,Startup,225
+100,NovaStudio 0100,Netherlands,Education,11-50,16,Organic Search,2025-02-19,SMB,547
+101,CoreSolutions 0101,France,Education,51-200,62,LinkedIn,2024-08-04,Mid Market,1244
+102,CoreGroup 0102,Poland,Professional Services,11-50,43,Organic Search,2025-01-28,SMB,288
+103,PeakWorks 0103,United Kingdom,Education,1-10,5,Referral,2025-03-18,Startup,247
+104,UrbanWorks 0104,France,Healthcare,1-10,8,Referral,2024-01-27,Startup,207
+105,NextGroup 0105,United Kingdom,Professional Services,11-50,34,Paid Search,2024-06-20,SMB,382
+106,CoreSystems 0106,Sweden,Media,1-10,9,Paid Search,2025-08-31,Startup,244
+107,BlueFlow 0107,Sweden,Media,1-10,9,LinkedIn,2025-07-17,Startup,197
+108,PeakSolutions 0108,Austria,Financial Services,11-50,45,Referral,2025-05-05,SMB,253
+109,CloudPartners 0109,Germany,Media,1-10,9,Organic Search,2025-03-16,Startup,147
+110,UrbanGroup 0110,Netherlands,Manufacturing,1-10,7,Organic Search,2025-05-09,Startup,115
+111,NextFlow 0111,Germany,Financial Services,1-10,8,Referral,2025-02-09,Startup,143
+112,SwiftSystems 0112,Germany,Manufacturing,11-50,50,Referral,2025-02-01,SMB,561
+113,BlueTech 0113,France,E-commerce,1-10,10,Organic Search,2025-08-11,Startup,223
+114,NovaTech 0114,Spain,Education,1-10,2,Organic Search,2024-06-20,Startup,217
+115,SwiftSystems 0115,Netherlands,Media,1-10,6,Paid Search,2025-07-13,Startup,147
+116,UrbanSolutions 0116,France,Education,51-200,188,Partner,2024-07-30,Mid Market,1797
+117,BrightTech 0117,United Kingdom,Education,51-200,157,LinkedIn,2024-09-10,Mid Market,1477
+118,UrbanTech 0118,United Kingdom,Financial Services,51-200,105,Partner,2025-01-01,Mid Market,1795
+119,NovaStudio 0119,Germany,E-commerce,1-10,6,Outbound,2025-04-12,Startup,182
+120,UrbanSystems 0120,United Kingdom,Manufacturing,1-10,2,Referral,2025-05-03,Startup,172
+121,NextSystems 0121,France,Manufacturing,11-50,33,Organic Search,2024-03-11,SMB,292
+122,BlueFlow 0122,France,Education,1-10,2,Organic Search,2024-09-10,Startup,115
+123,PeakGroup 0123,Poland,Healthcare,11-50,19,Outbound,2024-03-13,SMB,440
+124,BlueFlow 0124,France,Education,1-10,3,Referral,2025-02-15,Startup,206
+125,CoreWorks 0125,France,E-commerce,1-10,3,LinkedIn,2025-09-15,Startup,103
+126,CloudLabs 0126,Germany,Manufacturing,11-50,43,Referral,2024-09-26,SMB,566
+127,CloudPartners 0127,Germany,Software,1-10,10,Webinar,2025-04-28,Startup,92
+128,NovaSolutions 0128,United Kingdom,Education,201-500,360,Organic Search,2024-02-17,Enterprise,2698
+129,SwiftWorks 0129,Netherlands,Education,11-50,17,Paid Search,2024-01-02,SMB,258
+130,BlueDigital 0130,Germany,Software,1-10,8,Partner,2025-06-01,Startup,240
+131,PeakSolutions 0131,Germany,Education,1-10,2,Organic Search,2025-04-19,Startup,120
+132,PeakSystems 0132,Spain,Software,11-50,15,Organic Search,2024-03-27,SMB,585
+133,BlueSolutions 0133,Germany,E-commerce,1-10,2,Organic Search,2024-12-28,Startup,188
+134,PeakSolutions 0134,Germany,Healthcare,11-50,49,Paid Search,2025-08-02,SMB,485
+135,NextSystems 0135,Spain,Healthcare,1-10,2,Referral,2024-06-26,Startup,96
+136,SwiftSystems 0136,Netherlands,E-commerce,1-10,3,Organic Search,2024-11-27,Startup,178
+137,NextSolutions 0137,Germany,Software,1-10,8,LinkedIn,2025-01-22,Startup,177
+138,BlueFlow 0138,Italy,Healthcare,11-50,39,Outbound,2024-06-20,SMB,485
+139,NovaGroup 0139,Italy,Education,1-10,2,Organic Search,2024-08-18,Startup,199
+140,BlueStudio 0140,Germany,Healthcare,11-50,24,Paid Search,2024-06-17,SMB,450
+141,BrightWorks 0141,Germany,Professional Services,1-10,9,Organic Search,2024-04-09,Startup,144
+142,SwiftFlow 0142,Spain,Media,51-200,192,Paid Search,2024-12-18,Mid Market,1733
+143,BlueLabs 0143,Germany,E-commerce,1-10,5,LinkedIn,2024-05-30,Startup,82
+144,UrbanDigital 0144,Germany,E-commerce,11-50,20,Partner,2025-09-30,SMB,528
+145,UrbanDigital 0145,Netherlands,Software,1-10,8,Referral,2025-02-16,Startup,109
+146,CoreFlow 0146,Netherlands,Professional Services,51-200,99,Paid Search,2025-03-29,Mid Market,1699
+147,GreenWorks 0147,Germany,Software,1-10,5,Partner,2024-01-30,Startup,148
+148,GreenGroup 0148,Italy,Media,1-10,5,Organic Search,2024-10-18,Startup,244
+149,GreenSolutions 0149,Germany,Education,51-200,184,Paid Search,2025-01-20,Mid Market,1296
+150,NovaFlow 0150,Austria,Education,1-10,5,LinkedIn,2024-10-10,Startup,108
+151,NextWorks 0151,Netherlands,Manufacturing,51-200,142,Paid Search,2025-08-08,Mid Market,1201
+152,UrbanWorks 0152,Germany,Healthcare,1-10,7,LinkedIn,2024-08-15,Startup,191
+153,NextPartners 0153,Germany,Software,1-10,2,Outbound,2025-05-14,Startup,120
+154,UrbanGroup 0154,Netherlands,Media,1-10,7,Organic Search,2024-07-14,Startup,196
+155,GreenGroup 0155,Germany,Software,1-10,10,LinkedIn,2024-01-20,Startup,80
+156,BlueStudio 0156,France,E-commerce,11-50,37,Organic Search,2024-04-13,SMB,549
+157,NovaDigital 0157,Netherlands,Professional Services,1-10,9,Organic Search,2025-05-07,Startup,147
+158,BlueGroup 0158,Netherlands,Professional Services,51-200,62,Paid Search,2025-01-03,Mid Market,1625
+159,GreenSolutions 0159,Germany,E-commerce,1-10,3,LinkedIn,2024-06-19,Startup,125
+160,NovaSystems 0160,Spain,Media,11-50,32,LinkedIn,2024-01-13,SMB,439
+161,NovaWorks 0161,Italy,Professional Services,51-200,176,Partner,2025-06-01,Mid Market,817
+162,BrightStudio 0162,Germany,Professional Services,1-10,6,Referral,2025-02-17,Startup,240
+163,NextWorks 0163,Sweden,Education,1-10,10,Partner,2024-01-03,Startup,156
+164,SwiftSystems 0164,Netherlands,Professional Services,1-10,9,Referral,2025-02-28,Startup,243
+165,CoreStudio 0165,France,Healthcare,1-10,10,LinkedIn,2024-05-11,Startup,209
+166,PeakLabs 0166,Netherlands,E-commerce,1-10,4,LinkedIn,2024-07-24,Startup,235
+167,PeakStudio 0167,Germany,Software,1-10,5,Paid Search,2025-06-19,Startup,130
+168,SwiftPartners 0168,Germany,Software,51-200,148,Partner,2025-06-07,Mid Market,913
+169,CoreStudio 0169,Germany,Manufacturing,1-10,4,LinkedIn,2025-09-09,Startup,175
+170,NextTech 0170,Germany,Financial Services,11-50,16,Partner,2024-07-07,SMB,570
+171,BrightWorks 0171,France,Software,51-200,133,Referral,2024-09-03,Mid Market,930
+172,NovaSystems 0172,United Kingdom,Professional Services,201-500,308,LinkedIn,2024-06-20,Enterprise,1804
+173,CoreWorks 0173,Germany,Education,11-50,37,Referral,2024-09-14,SMB,486
+174,NextLabs 0174,Germany,Manufacturing,51-200,148,Paid Search,2024-10-23,Mid Market,1263
+175,BrightSystems 0175,Germany,Financial Services,51-200,188,Organic Search,2025-07-20,Mid Market,1600
+176,BlueTech 0176,Sweden,Manufacturing,51-200,191,Partner,2025-08-03,Mid Market,639
+177,BrightSystems 0177,France,Healthcare,11-50,31,Paid Search,2024-12-02,SMB,237
+178,UrbanSolutions 0178,Italy,Media,1-10,6,Paid Search,2025-09-13,Startup,172
+179,SwiftSystems 0179,Netherlands,Education,1-10,4,LinkedIn,2025-02-05,Startup,158
+180,GreenDigital 0180,Spain,Media,201-500,233,Organic Search,2025-05-10,Enterprise,3761
+181,BrightPartners 0181,France,Healthcare,11-50,48,Organic Search,2025-08-15,SMB,209
+182,CoreLabs 0182,United Kingdom,Professional Services,1-10,5,Organic Search,2024-10-14,Startup,141
+183,UrbanFlow 0183,Austria,Financial Services,1-10,2,Organic Search,2025-08-09,Startup,225
+184,UrbanFlow 0184,Germany,Manufacturing,1-10,3,LinkedIn,2025-06-07,Startup,100
+185,BrightDigital 0185,Spain,Financial Services,51-200,184,Webinar,2025-07-06,Mid Market,775
+186,SwiftDigital 0186,Germany,Software,51-200,198,Paid Search,2025-09-04,Mid Market,1595
+187,UrbanWorks 0187,Spain,Manufacturing,11-50,22,Paid Search,2025-02-10,SMB,597
+188,PeakFlow 0188,Spain,Software,11-50,21,Partner,2024-08-07,SMB,215
+189,SwiftStudio 0189,Germany,E-commerce,1-10,9,Outbound,2025-06-17,Startup,216
+190,BlueTech 0190,Austria,Education,1-10,10,LinkedIn,2025-06-14,Startup,112
+191,CloudTech 0191,Germany,Financial Services,51-200,107,Referral,2025-08-23,Mid Market,862
+192,CoreDigital 0192,Germany,Media,1-10,5,Organic Search,2024-07-23,Startup,248
+193,SwiftSolutions 0193,Germany,Financial Services,1-10,9,Referral,2025-02-11,Startup,201
+194,BlueSystems 0194,United Kingdom,Healthcare,1-10,7,Paid Search,2025-01-09,Startup,220
+195,SwiftFlow 0195,United Kingdom,Education,11-50,46,Paid Search,2025-06-13,SMB,264
+196,GreenTech 0196,Germany,Manufacturing,1-10,9,Partner,2025-07-05,Startup,147
+197,BrightWorks 0197,United Kingdom,E-commerce,11-50,22,Referral,2025-01-06,SMB,450
+198,CoreSystems 0198,Sweden,Financial Services,11-50,30,Organic Search,2024-09-25,SMB,490
+199,BlueTech 0199,France,Financial Services,11-50,44,Referral,2025-08-28,SMB,396
+200,GreenDigital 0200,Germany,Media,1-10,2,Paid Search,2024-11-02,Startup,134
+201,CloudWorks 0201,Italy,E-commerce,51-200,85,Paid Search,2025-06-28,Mid Market,1704
+202,CoreStudio 0202,United Kingdom,Manufacturing,1-10,7,Organic Search,2024-06-03,Startup,131
+203,PeakStudio 0203,Sweden,E-commerce,1-10,2,Outbound,2025-04-29,Startup,159
+204,CoreSolutions 0204,Netherlands,E-commerce,201-500,391,Referral,2024-01-10,Enterprise,5068
+205,UrbanTech 0205,United Kingdom,E-commerce,11-50,27,Organic Search,2025-03-25,SMB,523
+206,BrightLabs 0206,United Kingdom,Financial Services,51-200,98,Referral,2024-10-29,Mid Market,1364
+207,PeakSolutions 0207,Germany,Media,1-10,3,Organic Search,2024-05-12,Startup,192
+208,BrightFlow 0208,Germany,Professional Services,51-200,128,Organic Search,2024-02-29,Mid Market,1659
+209,PeakSolutions 0209,United Kingdom,Professional Services,11-50,21,LinkedIn,2025-01-01,SMB,411
+210,CorePartners 0210,United Kingdom,Education,1-10,7,Referral,2025-09-15,Startup,110
+211,SwiftWorks 0211,Germany,Manufacturing,11-50,33,Referral,2025-07-23,SMB,306
+212,PeakLabs 0212,Spain,Financial Services,11-50,16,Organic Search,2025-09-01,SMB,295
+213,CoreGroup 0213,France,Healthcare,11-50,43,Paid Search,2024-11-08,SMB,212
+214,BrightGroup 0214,Spain,E-commerce,1-10,4,Referral,2024-09-25,Startup,166
+215,NextWorks 0215,Germany,Software,1-10,6,Organic Search,2025-03-09,Startup,85
+216,NovaWorks 0216,Germany,Media,11-50,24,Organic Search,2024-11-08,SMB,481
+217,NovaLabs 0217,Austria,Healthcare,11-50,17,LinkedIn,2025-02-01,SMB,463
+218,UrbanWorks 0218,United Kingdom,E-commerce,51-200,55,Paid Search,2024-09-10,Mid Market,1071
+219,UrbanFlow 0219,Italy,Media,11-50,37,LinkedIn,2025-01-26,SMB,481
+220,SwiftFlow 0220,Sweden,Professional Services,1-10,4,Referral,2024-06-10,Startup,136
+221,PeakStudio 0221,Germany,Professional Services,11-50,41,Organic Search,2024-08-24,SMB,183
+222,CoreLabs 0222,Austria,Manufacturing,11-50,50,Organic Search,2024-07-26,SMB,216
+223,CoreSystems 0223,Italy,Media,1-10,10,Paid Search,2025-06-17,Startup,241
+224,UrbanWorks 0224,Netherlands,Professional Services,51-200,97,Paid Search,2025-04-19,Mid Market,720
+225,BlueDigital 0225,United Kingdom,Financial Services,1-10,10,Paid Search,2024-04-03,Startup,138
+226,CoreStudio 0226,Germany,Education,1-10,2,Organic Search,2024-07-04,Startup,97
+227,UrbanTech 0227,Germany,E-commerce,1-10,2,Organic Search,2024-02-20,Startup,88
+228,NovaWorks 0228,Spain,Healthcare,1-10,7,Organic Search,2025-08-15,Startup,164
+229,SwiftStudio 0229,Poland,Manufacturing,11-50,49,Referral,2025-08-08,SMB,216
+230,NextSolutions 0230,Germany,Professional Services,201-500,307,Organic Search,2024-10-24,Enterprise,3749
+231,CoreDigital 0231,Germany,E-commerce,11-50,23,Referral,2025-02-09,SMB,322
+232,NextLabs 0232,United Kingdom,Media,11-50,47,Paid Search,2025-08-01,SMB,522
+233,CoreDigital 0233,Germany,Manufacturing,1-10,6,Referral,2024-10-05,Startup,204
+234,GreenLabs 0234,Italy,E-commerce,1-10,5,Partner,2024-12-01,Startup,134
+235,GreenSystems 0235,Germany,Media,11-50,23,Referral,2025-08-14,SMB,456
+236,CloudPartners 0236,Germany,Healthcare,11-50,45,Organic Search,2024-10-17,SMB,247
+237,PeakSystems 0237,United Kingdom,E-commerce,201-500,248,LinkedIn,2024-03-21,Enterprise,5672
+238,GreenPartners 0238,United Kingdom,Software,51-200,67,Webinar,2024-12-04,Mid Market,1097
+239,SwiftTech 0239,France,E-commerce,1-10,9,Paid Search,2025-04-17,Startup,201
+240,NovaSystems 0240,France,Manufacturing,11-50,22,Paid Search,2024-04-27,SMB,593
+241,GreenLabs 0241,France,Manufacturing,11-50,23,Paid Search,2024-06-01,SMB,388
+242,PeakSolutions 0242,Germany,Healthcare,51-200,79,Outbound,2025-01-13,Mid Market,989
+243,CoreGroup 0243,Netherlands,E-commerce,1-10,2,Outbound,2025-03-03,Startup,104
+244,BrightSystems 0244,Germany,Financial Services,51-200,52,Paid Search,2025-07-19,Mid Market,798
+245,CoreTech 0245,Spain,Manufacturing,500+,1030,Outbound,2025-06-23,Enterprise,5331
+246,UrbanPartners 0246,Sweden,Education,11-50,29,Paid Search,2025-08-10,SMB,361
+247,BrightSystems 0247,Germany,Education,51-200,121,Organic Search,2024-03-19,Mid Market,1467
+248,CoreStudio 0248,United Kingdom,Financial Services,201-500,397,Organic Search,2025-09-01,Enterprise,5167
+249,GreenSolutions 0249,Germany,Financial Services,11-50,11,Paid Search,2025-01-23,SMB,419
+250,BlueSolutions 0250,France,Financial Services,1-10,9,Organic Search,2024-10-03,Startup,93
+251,BlueDigital 0251,Germany,Professional Services,11-50,14,Organic Search,2024-08-12,SMB,524
+252,SwiftWorks 0252,Spain,Education,11-50,21,LinkedIn,2025-03-13,SMB,514
+253,BrightPartners 0253,Germany,Education,11-50,39,Organic Search,2025-03-28,SMB,510
+254,UrbanPartners 0254,Spain,Manufacturing,1-10,3,Outbound,2024-08-19,Startup,105
+255,BlueLabs 0255,Germany,Financial Services,201-500,255,LinkedIn,2024-02-10,Enterprise,2296
+256,CloudSystems 0256,Netherlands,Financial Services,1-10,3,Paid Search,2024-02-07,Startup,183
+257,PeakSolutions 0257,Germany,Professional Services,1-10,9,Organic Search,2024-01-15,Startup,166
+258,NovaTech 0258,Germany,Media,201-500,224,Referral,2024-05-03,Enterprise,2695
+259,SwiftWorks 0259,Germany,Education,1-10,8,Organic Search,2024-03-23,Startup,143
+260,UrbanLabs 0260,Germany,Professional Services,1-10,10,Organic Search,2024-11-04,Startup,129
+261,NextStudio 0261,United Kingdom,Healthcare,11-50,50,Paid Search,2024-02-25,SMB,277
+262,NovaFlow 0262,Netherlands,Media,1-10,8,Organic Search,2024-04-22,Startup,217
+263,NovaGroup 0263,United Kingdom,Financial Services,1-10,4,Organic Search,2024-03-02,Startup,194
+264,PeakStudio 0264,Germany,E-commerce,1-10,2,Paid Search,2024-09-09,Startup,115
+265,NovaWorks 0265,Poland,Software,1-10,9,Organic Search,2024-05-15,Startup,188
+266,PeakSolutions 0266,Germany,Financial Services,51-200,120,Paid Search,2025-01-29,Mid Market,975
+267,BluePartners 0267,Germany,Professional Services,11-50,46,Paid Search,2025-04-21,SMB,322
+268,NovaDigital 0268,United Kingdom,Education,51-200,166,Referral,2025-06-23,Mid Market,1547
+269,GreenFlow 0269,Germany,Healthcare,201-500,416,Referral,2025-03-02,Enterprise,3846
+270,UrbanStudio 0270,Spain,Media,51-200,174,Paid Search,2024-05-15,Mid Market,754
+271,UrbanTech 0271,Germany,Education,1-10,7,Paid Search,2024-04-29,Startup,193
+272,UrbanPartners 0272,France,Healthcare,1-10,6,Outbound,2024-11-23,Startup,220
+273,NovaSolutions 0273,Italy,Manufacturing,1-10,7,Paid Search,2024-04-29,Startup,105
+274,UrbanFlow 0274,United Kingdom,Healthcare,1-10,2,Partner,2025-02-11,Startup,92
+275,SwiftDigital 0275,United Kingdom,Healthcare,1-10,3,Organic Search,2025-09-04,Startup,246
+276,BrightFlow 0276,Germany,Software,11-50,20,Paid Search,2025-05-20,SMB,456
+277,NextLabs 0277,Italy,Manufacturing,11-50,18,Referral,2025-01-05,SMB,187
+278,UrbanLabs 0278,Germany,Media,1-10,4,Referral,2024-10-23,Startup,103
+279,BlueSolutions 0279,United Kingdom,Healthcare,11-50,21,Paid Search,2024-05-20,SMB,565
+280,BrightDigital 0280,United Kingdom,Healthcare,11-50,22,Organic Search,2024-11-15,SMB,301
+281,SwiftLabs 0281,Spain,Professional Services,1-10,5,LinkedIn,2024-02-14,Startup,122
+282,NextWorks 0282,Germany,Software,1-10,3,Organic Search,2025-06-25,Startup,184
+283,NextSystems 0283,Spain,Education,1-10,10,Organic Search,2025-04-22,Startup,204
+284,PeakWorks 0284,Germany,Manufacturing,500+,1036,Referral,2024-01-14,Enterprise,5743
+285,BlueLabs 0285,Germany,Education,51-200,153,LinkedIn,2024-08-26,Mid Market,1037
+286,PeakTech 0286,Germany,Professional Services,1-10,3,LinkedIn,2024-07-02,Startup,182
+287,PeakDigital 0287,France,Education,1-10,4,Organic Search,2025-04-15,Startup,95
+288,CloudDigital 0288,Netherlands,Education,11-50,31,Paid Search,2025-05-21,SMB,264
+289,NextFlow 0289,Italy,Professional Services,1-10,7,LinkedIn,2025-08-29,Startup,177
+290,NovaDigital 0290,Netherlands,Healthcare,51-200,178,Organic Search,2024-04-10,Mid Market,604
+291,PeakGroup 0291,Spain,Professional Services,1-10,3,Organic Search,2025-08-10,Startup,179
+292,NovaPartners 0292,Spain,E-commerce,11-50,12,Paid Search,2024-09-14,SMB,315
+293,PeakGroup 0293,Germany,Education,1-10,8,Organic Search,2024-07-24,Startup,196
+294,UrbanStudio 0294,Germany,Education,1-10,10,Organic Search,2024-02-07,Startup,153
+295,BluePartners 0295,Germany,Education,11-50,42,Referral,2024-04-24,SMB,396
+296,GreenSolutions 0296,France,Manufacturing,11-50,26,Organic Search,2025-01-18,SMB,536
+297,BrightTech 0297,United Kingdom,Software,11-50,36,Organic Search,2024-05-04,SMB,554
+298,PeakStudio 0298,Germany,Financial Services,11-50,17,Webinar,2025-04-27,SMB,581
+299,SwiftStudio 0299,Germany,E-commerce,1-10,8,Organic Search,2024-11-08,Startup,222
+300,BlueTech 0300,France,Media,201-500,246,Webinar,2024-01-22,Enterprise,5786
+301,CloudFlow 0301,Sweden,Education,1-10,6,Organic Search,2024-05-01,Startup,119
+302,SwiftFlow 0302,Netherlands,Manufacturing,51-200,72,Paid Search,2025-04-06,Mid Market,988
+303,NextLabs 0303,United Kingdom,Financial Services,1-10,7,Referral,2024-02-16,Startup,155
+304,CloudSystems 0304,Germany,Healthcare,11-50,38,Outbound,2024-05-10,SMB,291
+305,SwiftStudio 0305,United Kingdom,Professional Services,11-50,42,Organic Search,2024-02-06,SMB,209
+306,GreenFlow 0306,Spain,E-commerce,500+,927,Organic Search,2025-08-20,Enterprise,2299
+307,BrightGroup 0307,France,Manufacturing,1-10,7,Organic Search,2024-01-06,Startup,160
+308,NextPartners 0308,Italy,Professional Services,1-10,2,Outbound,2024-09-18,Startup,94
+309,CoreWorks 0309,United Kingdom,Financial Services,11-50,16,Webinar,2024-07-23,SMB,205
+310,NextDigital 0310,Spain,Education,11-50,20,Organic Search,2024-10-24,SMB,479
+311,UrbanStudio 0311,Germany,Manufacturing,1-10,4,Referral,2025-08-22,Startup,202
+312,NextGroup 0312,Germany,Professional Services,1-10,8,Outbound,2024-07-08,Startup,208
+313,BlueLabs 0313,Germany,Software,1-10,5,Organic Search,2024-11-05,Startup,215
+314,CloudLabs 0314,France,Financial Services,11-50,14,Organic Search,2025-04-05,SMB,260
+315,BlueSystems 0315,France,Education,1-10,8,Referral,2025-06-24,Startup,94
+316,GreenStudio 0316,United Kingdom,Healthcare,11-50,41,Paid Search,2024-10-27,SMB,440
+317,CoreFlow 0317,Germany,Education,11-50,33,Outbound,2024-08-02,SMB,221
+318,BlueWorks 0318,United Kingdom,Manufacturing,11-50,18,Webinar,2024-04-16,SMB,275
+319,CloudSystems 0319,Germany,Media,11-50,39,Paid Search,2024-06-06,SMB,215
+320,UrbanFlow 0320,United Kingdom,Healthcare,1-10,2,Paid Search,2025-03-15,Startup,232
+321,SwiftTech 0321,Spain,Education,201-500,415,Outbound,2024-02-29,Enterprise,2356
+322,CoreFlow 0322,United Kingdom,Media,51-200,128,Partner,2024-12-19,Mid Market,1081
+323,SwiftStudio 0323,Netherlands,Professional Services,1-10,2,LinkedIn,2024-09-21,Startup,183
+324,SwiftPartners 0324,Spain,E-commerce,1-10,8,LinkedIn,2024-12-24,Startup,110
+325,UrbanPartners 0325,France,Financial Services,51-200,163,Partner,2025-06-15,Mid Market,1766
+326,GreenDigital 0326,Italy,Professional Services,51-200,81,Organic Search,2025-01-13,Mid Market,1104
+327,NextWorks 0327,Germany,Healthcare,1-10,3,LinkedIn,2024-08-08,Startup,228
+328,SwiftLabs 0328,United Kingdom,Software,1-10,9,Organic Search,2025-09-30,Startup,232
+329,NextGroup 0329,United Kingdom,Software,11-50,18,LinkedIn,2025-08-06,SMB,200
+330,NovaDigital 0330,Germany,Education,1-10,3,Partner,2024-07-03,Startup,238
+331,SwiftWorks 0331,Austria,Education,1-10,8,Organic Search,2025-02-03,Startup,100
+332,BlueFlow 0332,Germany,Financial Services,51-200,165,LinkedIn,2024-09-09,Mid Market,1458
+333,BrightSystems 0333,Germany,Manufacturing,11-50,28,Organic Search,2024-10-23,SMB,516
+334,UrbanGroup 0334,Germany,Healthcare,500+,1406,Partner,2025-07-23,Enterprise,4391
+335,BrightTech 0335,Spain,Professional Services,51-200,70,LinkedIn,2025-07-23,Mid Market,1134
+336,PeakWorks 0336,Germany,Software,201-500,344,Paid Search,2025-01-14,Enterprise,3473
+337,NovaSolutions 0337,France,E-commerce,11-50,15,Referral,2024-10-11,SMB,522
+338,PeakWorks 0338,Germany,Manufacturing,51-200,177,Paid Search,2025-03-18,Mid Market,1243
+339,BrightFlow 0339,Germany,Professional Services,1-10,2,Paid Search,2024-09-12,Startup,141
+340,SwiftGroup 0340,United Kingdom,Professional Services,11-50,16,Organic Search,2025-09-26,SMB,315
+341,SwiftStudio 0341,France,Manufacturing,51-200,149,Partner,2024-08-26,Mid Market,1410
+342,SwiftSolutions 0342,Germany,Manufacturing,1-10,9,Referral,2025-08-09,Startup,113
+343,BlueFlow 0343,France,E-commerce,1-10,2,Organic Search,2024-10-25,Startup,245
+344,NextGroup 0344,Germany,Education,51-200,158,Referral,2024-12-05,Mid Market,1214
+345,UrbanSolutions 0345,Germany,Software,1-10,3,Partner,2024-07-29,Startup,197
+346,SwiftGroup 0346,Germany,Education,1-10,3,Organic Search,2025-07-21,Startup,160
+347,UrbanPartners 0347,Germany,Media,1-10,5,Webinar,2024-03-07,Startup,98
+348,SwiftLabs 0348,Germany,Manufacturing,51-200,67,Organic Search,2025-08-21,Mid Market,619
+349,SwiftSolutions 0349,Italy,Financial Services,1-10,5,Organic Search,2024-07-31,Startup,197
+350,CoreStudio 0350,United Kingdom,Manufacturing,11-50,31,Paid Search,2025-03-12,SMB,498
+351,BluePartners 0351,Germany,Education,1-10,5,Paid Search,2024-12-07,Startup,224
+352,GreenLabs 0352,Netherlands,Media,51-200,172,Organic Search,2024-06-01,Mid Market,804
+353,PeakGroup 0353,Germany,Financial Services,51-200,159,Partner,2025-05-26,Mid Market,750
+354,GreenPartners 0354,United Kingdom,Manufacturing,201-500,256,Organic Search,2024-07-28,Enterprise,3546
+355,BlueDigital 0355,Germany,Healthcare,11-50,37,Paid Search,2024-03-12,SMB,439
+356,UrbanGroup 0356,Germany,Financial Services,1-10,5,Organic Search,2024-07-25,Startup,147
+357,PeakTech 0357,United Kingdom,Financial Services,1-10,4,Referral,2024-09-12,Startup,113
+358,PeakSystems 0358,United Kingdom,Professional Services,1-10,9,Referral,2024-06-17,Startup,169
+359,NovaGroup 0359,Germany,Manufacturing,11-50,33,Organic Search,2024-03-20,SMB,215
+360,CoreStudio 0360,Germany,Professional Services,51-200,55,Paid Search,2024-07-25,Mid Market,1100
+361,PeakDigital 0361,United Kingdom,Media,201-500,310,Paid Search,2024-07-31,Enterprise,4827
+362,PeakPartners 0362,Netherlands,E-commerce,11-50,27,Outbound,2025-09-05,SMB,325
+363,BlueSolutions 0363,Germany,Software,11-50,50,LinkedIn,2024-08-26,SMB,260
+364,NovaWorks 0364,Spain,Financial Services,1-10,6,LinkedIn,2024-05-17,Startup,192
+365,GreenDigital 0365,France,E-commerce,1-10,5,Organic Search,2025-05-18,Startup,219
+366,CoreSystems 0366,Germany,Manufacturing,11-50,16,Referral,2025-08-13,SMB,540
+367,PeakTech 0367,Germany,Manufacturing,1-10,3,Paid Search,2024-09-20,Startup,157
+368,PeakStudio 0368,United Kingdom,Software,11-50,18,Referral,2024-11-11,SMB,493
+369,PeakSystems 0369,United Kingdom,Software,11-50,20,Webinar,2024-09-05,SMB,593
+370,PeakPartners 0370,Sweden,Financial Services,1-10,6,Paid Search,2025-03-13,Startup,247
+371,PeakTech 0371,Germany,Healthcare,11-50,22,LinkedIn,2025-03-02,SMB,450
+372,SwiftPartners 0372,Germany,Financial Services,51-200,82,Organic Search,2024-04-21,Mid Market,616
+373,GreenStudio 0373,Germany,Financial Services,201-500,373,Referral,2024-09-29,Enterprise,4252
+374,PeakDigital 0374,Italy,Financial Services,11-50,23,LinkedIn,2025-01-12,SMB,519
+375,NovaSystems 0375,United Kingdom,Software,1-10,4,Organic Search,2025-09-13,Startup,106
+376,PeakStudio 0376,Germany,Education,51-200,172,LinkedIn,2024-11-30,Mid Market,875
+377,BlueSolutions 0377,Germany,Healthcare,1-10,5,Paid Search,2024-08-16,Startup,147
+378,CloudTech 0378,Germany,Manufacturing,51-200,88,Paid Search,2024-05-28,Mid Market,836
+379,CoreDigital 0379,Poland,Healthcare,11-50,20,Paid Search,2024-10-25,SMB,234
+380,CloudStudio 0380,Italy,Financial Services,11-50,17,Organic Search,2024-10-16,SMB,560
+381,UrbanGroup 0381,Germany,E-commerce,1-10,8,Partner,2024-01-10,Startup,221
+382,UrbanGroup 0382,France,Education,51-200,164,Partner,2024-04-01,Mid Market,918
+383,BrightStudio 0383,Germany,E-commerce,500+,602,LinkedIn,2025-05-10,Enterprise,4031
+384,NovaStudio 0384,Germany,Manufacturing,1-10,7,Referral,2024-04-30,Startup,152
+385,UrbanFlow 0385,Austria,Education,1-10,10,Webinar,2024-11-03,Startup,234
+386,CloudSolutions 0386,Germany,Financial Services,1-10,3,Paid Search,2025-07-19,Startup,133
+387,GreenSystems 0387,France,Financial Services,11-50,20,Partner,2025-07-31,SMB,547
+388,CorePartners 0388,Poland,Media,1-10,8,Organic Search,2024-08-19,Startup,167
+389,NextTech 0389,France,Education,51-200,53,Paid Search,2025-08-31,Mid Market,1016
+390,BlueLabs 0390,United Kingdom,Media,1-10,6,Outbound,2025-05-29,Startup,242
+391,CoreFlow 0391,Germany,Manufacturing,11-50,43,Webinar,2025-03-10,SMB,315
+392,GreenDigital 0392,Netherlands,Media,11-50,22,Outbound,2024-02-13,SMB,438
+393,BrightTech 0393,United Kingdom,Education,1-10,10,Referral,2024-08-06,Startup,205
+394,NovaSystems 0394,Germany,Financial Services,1-10,7,LinkedIn,2024-01-08,Startup,144
+395,NovaStudio 0395,Germany,Media,11-50,41,Paid Search,2025-02-08,SMB,206
+396,PeakStudio 0396,Poland,Software,11-50,38,Paid Search,2024-02-23,SMB,227
+397,GreenWorks 0397,Netherlands,E-commerce,11-50,23,Partner,2025-04-30,SMB,504
+398,CoreSystems 0398,Netherlands,Media,1-10,7,Webinar,2024-10-02,Startup,188
+399,BlueStudio 0399,Spain,Healthcare,1-10,5,Partner,2024-12-05,Startup,150
+400,PeakTech 0400,Germany,Education,11-50,46,Organic Search,2025-06-30,SMB,202
+401,GreenPartners 0401,Germany,Financial Services,51-200,194,Outbound,2025-06-29,Mid Market,607
+402,GreenSolutions 0402,Germany,Software,1-10,4,Organic Search,2024-05-01,Startup,165
+403,PeakSystems 0403,Germany,Education,11-50,22,Organic Search,2024-02-28,SMB,574
+404,PeakStudio 0404,United Kingdom,Manufacturing,1-10,3,LinkedIn,2025-04-01,Startup,113
+405,CloudSystems 0405,Germany,E-commerce,51-200,54,Outbound,2025-04-10,Mid Market,1136
+406,CloudLabs 0406,Spain,Education,11-50,32,Webinar,2025-05-06,SMB,262
+407,GreenFlow 0407,France,Media,11-50,35,Organic Search,2024-08-20,SMB,559
+408,UrbanGroup 0408,Austria,Healthcare,1-10,6,Organic Search,2024-10-20,Startup,193
+409,CloudWorks 0409,Netherlands,Financial Services,1-10,7,Paid Search,2024-12-27,Startup,221
+410,CloudLabs 0410,Italy,Healthcare,1-10,10,Organic Search,2024-08-28,Startup,189
+411,UrbanPartners 0411,Germany,Software,1-10,8,LinkedIn,2024-05-21,Startup,223
+412,CloudGroup 0412,United Kingdom,Software,11-50,29,LinkedIn,2024-11-02,SMB,184
+413,PeakStudio 0413,United Kingdom,E-commerce,1-10,5,Organic Search,2024-06-09,Startup,108
+414,BlueLabs 0414,France,Healthcare,1-10,2,Organic Search,2024-10-03,Startup,99
+415,NovaDigital 0415,Germany,Healthcare,1-10,6,Webinar,2024-02-19,Startup,118
+416,NextDigital 0416,Austria,Professional Services,1-10,5,Paid Search,2024-06-14,Startup,219
+417,NextSolutions 0417,Germany,Financial Services,11-50,26,Webinar,2025-01-03,SMB,198
+418,NextSolutions 0418,United Kingdom,Manufacturing,1-10,6,LinkedIn,2024-04-01,Startup,174
+419,BluePartners 0419,Germany,Software,11-50,50,Referral,2024-03-26,SMB,478
+420,SwiftGroup 0420,Germany,Financial Services,1-10,8,Organic Search,2025-04-21,Startup,221
+421,BrightGroup 0421,United Kingdom,Manufacturing,201-500,310,Paid Search,2024-03-04,Enterprise,3013
+422,SwiftSystems 0422,Germany,Financial Services,201-500,447,Paid Search,2024-12-16,Enterprise,5320
+423,BrightLabs 0423,Netherlands,Healthcare,11-50,11,Partner,2024-11-27,SMB,245
+424,NextWorks 0424,Netherlands,E-commerce,11-50,49,Organic Search,2024-08-11,SMB,201
+425,SwiftPartners 0425,France,E-commerce,11-50,45,Paid Search,2024-06-29,SMB,337
+426,PeakLabs 0426,Spain,Education,11-50,37,Referral,2024-04-12,SMB,366
+427,SwiftGroup 0427,Germany,Education,51-200,129,Referral,2025-01-18,Mid Market,681
+428,CloudWorks 0428,Netherlands,Financial Services,201-500,363,Paid Search,2024-05-11,Enterprise,4731
+429,NovaDigital 0429,Spain,E-commerce,1-10,2,Organic Search,2024-04-05,Startup,133
+430,BrightStudio 0430,France,Professional Services,201-500,257,Referral,2024-03-25,Enterprise,3844
+431,CorePartners 0431,Austria,E-commerce,1-10,4,Paid Search,2025-03-05,Startup,250
+432,PeakStudio 0432,Austria,Software,1-10,7,Paid Search,2024-06-05,Startup,106
+433,PeakGroup 0433,Austria,Education,1-10,8,LinkedIn,2024-09-13,Startup,170
+434,BrightStudio 0434,France,Professional Services,11-50,39,Paid Search,2024-07-23,SMB,579
+435,BrightFlow 0435,Germany,Healthcare,1-10,2,LinkedIn,2025-01-15,Startup,223
+436,BlueDigital 0436,Spain,Media,11-50,23,Paid Search,2025-03-07,SMB,388
+437,BlueTech 0437,Austria,Software,51-200,137,Paid Search,2024-05-14,Mid Market,916
+438,PeakDigital 0438,Germany,Media,51-200,63,Webinar,2024-05-04,Mid Market,1084
+439,GreenWorks 0439,Germany,Healthcare,51-200,88,Referral,2024-06-23,Mid Market,932
+440,GreenTech 0440,France,Media,11-50,15,Partner,2024-12-27,SMB,589
+441,BlueSystems 0441,Germany,Healthcare,51-200,149,Organic Search,2024-06-06,Mid Market,962
+442,SwiftDigital 0442,United Kingdom,Education,1-10,3,LinkedIn,2024-09-30,Startup,185
+443,CloudSolutions 0443,Germany,Software,11-50,26,Referral,2025-06-26,SMB,192
+444,NovaFlow 0444,Germany,E-commerce,11-50,43,Paid Search,2024-10-21,SMB,271
+445,NextPartners 0445,United Kingdom,Media,201-500,442,Referral,2024-12-26,Enterprise,4521
+446,NextStudio 0446,United Kingdom,Healthcare,11-50,30,Organic Search,2024-09-20,SMB,580
+447,NextDigital 0447,France,Education,1-10,10,Outbound,2024-04-01,Startup,185
+448,NovaGroup 0448,Netherlands,Manufacturing,201-500,277,Referral,2024-04-22,Enterprise,3832
+449,GreenDigital 0449,Germany,Healthcare,11-50,29,Organic Search,2024-12-26,SMB,316
+450,UrbanPartners 0450,Netherlands,Healthcare,1-10,4,Referral,2025-09-03,Startup,120
+451,BluePartners 0451,Netherlands,Healthcare,11-50,40,Referral,2025-03-28,SMB,583
+452,UrbanDigital 0452,Germany,Professional Services,51-200,136,Organic Search,2025-04-16,Mid Market,821
+453,CoreDigital 0453,Spain,Media,11-50,18,Webinar,2024-11-14,SMB,375
+454,BrightTech 0454,France,Financial Services,11-50,20,Partner,2025-09-19,SMB,199
+455,CoreStudio 0455,Germany,Professional Services,51-200,195,Organic Search,2025-03-02,Mid Market,1563
+456,SwiftPartners 0456,United Kingdom,E-commerce,51-200,89,Referral,2024-12-23,Mid Market,1055
+457,PeakWorks 0457,France,Healthcare,1-10,8,LinkedIn,2025-06-22,Startup,131
+458,GreenStudio 0458,Italy,Professional Services,11-50,39,Organic Search,2024-03-04,SMB,598
+459,CoreTech 0459,United Kingdom,Media,11-50,16,Paid Search,2024-07-25,SMB,415
+460,CloudDigital 0460,United Kingdom,Healthcare,51-200,142,Referral,2024-07-13,Mid Market,1316
+461,GreenStudio 0461,Italy,E-commerce,1-10,6,Paid Search,2024-09-14,Startup,158
+462,NovaTech 0462,Germany,Healthcare,51-200,66,Organic Search,2024-12-08,Mid Market,1066
+463,NovaStudio 0463,United Kingdom,Media,1-10,2,Paid Search,2025-06-03,Startup,137
+464,CloudTech 0464,United Kingdom,Software,1-10,2,Organic Search,2024-08-25,Startup,86
+465,CoreStudio 0465,United Kingdom,Education,51-200,144,Partner,2024-12-31,Mid Market,995
+466,PeakGroup 0466,United Kingdom,E-commerce,11-50,13,Organic Search,2024-11-08,SMB,384
+467,PeakGroup 0467,Germany,Financial Services,1-10,10,Organic Search,2025-03-30,Startup,164
+468,CoreDigital 0468,Sweden,Education,51-200,187,Referral,2024-02-28,Mid Market,1170
+469,BluePartners 0469,Germany,Education,11-50,27,Organic Search,2024-12-11,SMB,215
+470,NextLabs 0470,Germany,Healthcare,1-10,3,Referral,2024-08-11,Startup,151
+471,BrightGroup 0471,Netherlands,Education,11-50,27,Organic Search,2025-07-20,SMB,359
+472,CloudGroup 0472,Spain,Healthcare,1-10,8,Paid Search,2024-10-16,Startup,244
+473,CloudFlow 0473,United Kingdom,Professional Services,1-10,3,LinkedIn,2025-08-19,Startup,210
+474,BlueGroup 0474,Spain,Healthcare,51-200,110,Paid Search,2024-10-27,Mid Market,1418
+475,UrbanWorks 0475,Germany,Media,11-50,37,Partner,2024-08-23,SMB,527
+476,GreenWorks 0476,Sweden,Professional Services,1-10,4,Referral,2025-03-04,Startup,217
+477,UrbanLabs 0477,France,Professional Services,51-200,62,Webinar,2024-12-10,Mid Market,1278
+478,UrbanLabs 0478,United Kingdom,Healthcare,11-50,39,LinkedIn,2025-08-30,SMB,194
+479,CoreSystems 0479,Italy,Healthcare,11-50,17,Organic Search,2024-08-03,SMB,239
+480,BlueDigital 0480,Austria,Media,11-50,11,Organic Search,2024-01-29,SMB,313
+481,CloudPartners 0481,Netherlands,Professional Services,51-200,141,Outbound,2024-03-29,Mid Market,965
+482,PeakDigital 0482,Germany,Financial Services,201-500,313,Referral,2024-02-06,Enterprise,3974
+483,GreenGroup 0483,France,Manufacturing,1-10,10,Referral,2025-09-20,Startup,89
+484,CoreSolutions 0484,Germany,Manufacturing,1-10,7,LinkedIn,2025-04-02,Startup,107
+485,NextSolutions 0485,Spain,Financial Services,11-50,36,Paid Search,2024-09-24,SMB,485
+486,CloudLabs 0486,Germany,Media,1-10,4,Organic Search,2025-07-20,Startup,191
+487,NovaDigital 0487,United Kingdom,Financial Services,11-50,19,Partner,2024-10-05,SMB,356
+488,CloudFlow 0488,Sweden,Manufacturing,11-50,35,Organic Search,2024-10-07,SMB,553
+489,BlueDigital 0489,United Kingdom,Professional Services,1-10,6,Organic Search,2024-01-26,Startup,160
+490,UrbanLabs 0490,Germany,Healthcare,1-10,8,Paid Search,2025-02-25,Startup,191
+491,NextFlow 0491,Germany,Professional Services,11-50,13,Organic Search,2024-06-14,SMB,490
+492,NovaDigital 0492,Germany,Healthcare,1-10,10,Referral,2024-06-18,Startup,210
+493,GreenPartners 0493,United Kingdom,Professional Services,1-10,2,Organic Search,2024-07-11,Startup,109
+494,BlueStudio 0494,France,Professional Services,11-50,24,Organic Search,2025-07-08,SMB,377
+495,PeakGroup 0495,Germany,E-commerce,1-10,4,Organic Search,2024-06-21,Startup,227
+496,BlueSolutions 0496,Germany,Professional Services,1-10,5,Partner,2025-04-30,Startup,128
+497,BlueGroup 0497,Poland,Media,1-10,8,Referral,2025-03-10,Startup,145
+498,SwiftSystems 0498,Germany,Software,500+,1495,LinkedIn,2024-02-14,Enterprise,2163
+499,UrbanFlow 0499,United Kingdom,Professional Services,51-200,65,Organic Search,2024-06-30,Mid Market,1493
+500,BrightSolutions 0500,United Kingdom,Software,11-50,15,Webinar,2025-01-10,SMB,180
+501,CloudDigital 0501,France,Manufacturing,11-50,16,LinkedIn,2025-04-22,SMB,446
+502,NextPartners 0502,Germany,Financial Services,11-50,29,LinkedIn,2024-07-14,SMB,592
+503,BlueDigital 0503,Germany,Financial Services,51-200,90,LinkedIn,2025-04-05,Mid Market,1702
+504,BlueFlow 0504,France,Manufacturing,51-200,86,Referral,2024-02-02,Mid Market,1003
+505,GreenFlow 0505,Netherlands,Manufacturing,11-50,26,LinkedIn,2025-04-12,SMB,366
+506,PeakWorks 0506,Spain,E-commerce,1-10,7,Outbound,2025-06-20,Startup,190
+507,UrbanGroup 0507,Spain,Software,1-10,9,Referral,2024-09-07,Startup,97
+508,CloudSystems 0508,Netherlands,Financial Services,51-200,151,Partner,2024-11-30,Mid Market,1276
+509,NovaSystems 0509,United Kingdom,Healthcare,1-10,8,Organic Search,2025-05-26,Startup,239
+510,BrightSystems 0510,Netherlands,Software,1-10,9,Referral,2024-11-22,Startup,160
+511,SwiftSolutions 0511,Netherlands,E-commerce,11-50,11,Paid Search,2025-03-10,SMB,519
+512,BlueGroup 0512,Spain,Software,11-50,45,LinkedIn,2024-09-15,SMB,243
+513,NovaSystems 0513,France,Manufacturing,1-10,2,Paid Search,2024-10-08,Startup,156
+514,GreenDigital 0514,Germany,Financial Services,11-50,18,LinkedIn,2024-09-20,SMB,439
+515,NovaSolutions 0515,United Kingdom,E-commerce,1-10,6,Organic Search,2024-01-06,Startup,159
+516,BlueTech 0516,Germany,Manufacturing,1-10,5,Partner,2024-12-14,Startup,250
+517,CloudGroup 0517,France,Financial Services,1-10,8,Referral,2024-01-31,Startup,184
+518,BrightGroup 0518,France,Healthcare,1-10,10,LinkedIn,2025-09-05,Startup,163
+519,NovaFlow 0519,United Kingdom,Software,11-50,50,Outbound,2025-08-17,SMB,386
+520,NextSystems 0520,Italy,E-commerce,11-50,40,Partner,2025-02-02,SMB,536
+521,NovaSolutions 0521,Germany,Software,11-50,37,Outbound,2024-09-07,SMB,331
+522,NextWorks 0522,France,Financial Services,11-50,18,Referral,2025-02-13,SMB,463
+523,GreenDigital 0523,Germany,Education,51-200,138,Referral,2025-04-14,Mid Market,860
+524,CoreGroup 0524,Netherlands,Education,11-50,20,Paid Search,2024-06-11,SMB,278
+525,NextTech 0525,Germany,E-commerce,11-50,48,Organic Search,2025-05-03,SMB,395
+526,CloudStudio 0526,Germany,Media,11-50,23,Referral,2025-04-15,SMB,520
+527,NovaSolutions 0527,Germany,Education,1-10,3,Outbound,2025-04-12,Startup,177
+528,PeakFlow 0528,Germany,Media,1-10,3,Organic Search,2024-03-15,Startup,124
+529,BrightTech 0529,United Kingdom,Education,11-50,30,Organic Search,2024-10-04,SMB,495
+530,UrbanFlow 0530,Germany,Professional Services,11-50,25,Referral,2024-12-16,SMB,471
+531,NovaGroup 0531,United Kingdom,Financial Services,1-10,6,Referral,2024-06-09,Startup,157
+532,BlueFlow 0532,United Kingdom,Education,11-50,12,Organic Search,2024-12-28,SMB,387
+533,SwiftDigital 0533,Spain,Financial Services,201-500,450,Webinar,2025-04-26,Enterprise,1803
+534,UrbanSolutions 0534,Germany,Education,1-10,10,Organic Search,2025-08-10,Startup,157
+535,NovaPartners 0535,Germany,Education,1-10,6,Paid Search,2025-04-24,Startup,153
+536,PeakDigital 0536,France,Professional Services,51-200,70,Referral,2024-11-30,Mid Market,1030
+537,NextPartners 0537,Netherlands,Healthcare,11-50,15,Webinar,2025-04-21,SMB,400
+538,CloudStudio 0538,Italy,Healthcare,11-50,47,Organic Search,2025-04-13,SMB,582
+539,CoreWorks 0539,Germany,Media,1-10,7,Paid Search,2024-07-25,Startup,228
+540,GreenStudio 0540,United Kingdom,Healthcare,11-50,31,Organic Search,2024-06-15,SMB,490
+541,SwiftGroup 0541,Italy,Software,11-50,28,Partner,2024-03-27,SMB,515
+542,CoreGroup 0542,United Kingdom,E-commerce,1-10,4,Organic Search,2024-06-10,Startup,162
+543,SwiftWorks 0543,Germany,Healthcare,11-50,25,Organic Search,2025-09-04,SMB,418
+544,BlueFlow 0544,France,E-commerce,11-50,25,Partner,2025-05-04,SMB,406
+545,CloudSystems 0545,Germany,E-commerce,11-50,31,Outbound,2025-06-16,SMB,406
+546,CoreTech 0546,United Kingdom,Healthcare,1-10,5,Referral,2025-02-10,Startup,134
+547,CoreSystems 0547,United Kingdom,Professional Services,11-50,34,Paid Search,2024-04-08,SMB,441
+548,UrbanFlow 0548,United Kingdom,E-commerce,51-200,107,Webinar,2025-02-11,Mid Market,1569
+549,CloudGroup 0549,Germany,Financial Services,51-200,102,LinkedIn,2024-08-19,Mid Market,947
+550,CoreDigital 0550,Germany,Healthcare,11-50,15,Paid Search,2024-06-12,SMB,517
+551,BlueDigital 0551,United Kingdom,Manufacturing,1-10,6,Referral,2025-06-20,Startup,101
+552,NextWorks 0552,Netherlands,Healthcare,11-50,26,Organic Search,2024-08-18,SMB,325
+553,SwiftWorks 0553,Germany,Manufacturing,1-10,5,Partner,2024-01-14,Startup,211
+554,NextWorks 0554,Germany,Financial Services,1-10,8,Outbound,2025-08-12,Startup,249
+555,PeakSolutions 0555,Netherlands,Education,51-200,142,Partner,2024-10-26,Mid Market,1286
+556,UrbanSolutions 0556,Germany,Media,51-200,132,Partner,2024-06-25,Mid Market,791
+557,GreenFlow 0557,Austria,Education,1-10,10,Referral,2024-01-17,Startup,140
+558,BlueGroup 0558,Germany,Software,201-500,326,Paid Search,2025-08-06,Enterprise,4342
+559,CloudPartners 0559,United Kingdom,Financial Services,11-50,47,Referral,2025-07-23,SMB,295
+560,BlueFlow 0560,Spain,Manufacturing,1-10,10,Outbound,2025-08-15,Startup,130
+561,UrbanGroup 0561,Germany,Manufacturing,1-10,10,Outbound,2025-03-22,Startup,117
+562,UrbanStudio 0562,Netherlands,Education,11-50,32,Paid Search,2024-08-08,SMB,192
+563,BlueWorks 0563,Poland,E-commerce,201-500,216,LinkedIn,2024-09-11,Enterprise,2178
+564,SwiftFlow 0564,Germany,Professional Services,1-10,7,Organic Search,2024-07-07,Startup,142
+565,BlueLabs 0565,Germany,Manufacturing,51-200,97,Outbound,2025-01-18,Mid Market,1573
+566,BrightPartners 0566,Sweden,Professional Services,1-10,6,Referral,2025-09-29,Startup,236
+567,CorePartners 0567,Germany,Manufacturing,1-10,5,Paid Search,2024-03-08,Startup,98
+568,GreenLabs 0568,Germany,E-commerce,11-50,39,LinkedIn,2025-02-07,SMB,413
+569,CloudWorks 0569,Germany,E-commerce,51-200,131,Organic Search,2025-06-24,Mid Market,1448
+570,PeakLabs 0570,Netherlands,Professional Services,201-500,305,Webinar,2025-04-13,Enterprise,3392
+571,BlueSystems 0571,Netherlands,Financial Services,1-10,6,Organic Search,2024-06-08,Startup,178
+572,NovaTech 0572,Germany,Manufacturing,1-10,3,Organic Search,2024-08-16,Startup,206
+573,UrbanSolutions 0573,Italy,E-commerce,1-10,3,Organic Search,2025-05-05,Startup,182
+574,NextLabs 0574,Germany,Software,51-200,151,Paid Search,2024-09-13,Mid Market,1099
+575,BrightLabs 0575,United Kingdom,E-commerce,11-50,31,Paid Search,2024-04-24,SMB,255
+576,UrbanSolutions 0576,Germany,Financial Services,201-500,431,LinkedIn,2025-05-02,Enterprise,1845
+577,CoreStudio 0577,Germany,Financial Services,11-50,45,Paid Search,2024-01-22,SMB,564
+578,NovaStudio 0578,Germany,Healthcare,1-10,9,Organic Search,2024-09-08,Startup,107
+579,BlueSolutions 0579,France,Financial Services,1-10,4,Webinar,2024-08-10,Startup,188
+580,SwiftTech 0580,Netherlands,Software,201-500,250,Referral,2025-09-17,Enterprise,3592
+581,NovaFlow 0581,Germany,E-commerce,1-10,4,Organic Search,2025-05-01,Startup,125
+582,NovaFlow 0582,Germany,Software,201-500,452,Referral,2025-01-06,Enterprise,5605
+583,UrbanFlow 0583,Italy,Media,1-10,10,Organic Search,2025-08-27,Startup,92
+584,BrightTech 0584,United Kingdom,Manufacturing,11-50,35,Organic Search,2024-01-11,SMB,465
+585,UrbanFlow 0585,Italy,Professional Services,51-200,56,Webinar,2024-03-27,Mid Market,1110
+586,CloudTech 0586,Netherlands,Professional Services,11-50,14,Paid Search,2025-04-16,SMB,242
+587,NextStudio 0587,Netherlands,Software,11-50,39,Paid Search,2025-09-11,SMB,413
+588,GreenSolutions 0588,Netherlands,Education,1-10,4,Webinar,2025-06-27,Startup,114
+589,UrbanSolutions 0589,United Kingdom,Education,1-10,9,Partner,2025-04-06,Startup,198
+590,BlueGroup 0590,United Kingdom,Software,500+,945,Referral,2025-01-25,Enterprise,4399
+591,UrbanPartners 0591,Sweden,Software,201-500,381,Organic Search,2025-03-21,Enterprise,5425
+592,UrbanSolutions 0592,Netherlands,E-commerce,1-10,7,Paid Search,2024-10-15,Startup,236
+593,GreenWorks 0593,France,Media,201-500,328,Organic Search,2025-08-09,Enterprise,5935
+594,SwiftFlow 0594,Spain,E-commerce,1-10,7,Organic Search,2025-04-05,Startup,189
+595,NextWorks 0595,Austria,Education,1-10,5,Organic Search,2024-05-03,Startup,220
+596,NovaDigital 0596,France,Education,11-50,21,Organic Search,2024-10-07,SMB,408
+597,PeakPartners 0597,Austria,Software,11-50,19,Referral,2024-11-27,SMB,261
+598,UrbanPartners 0598,United Kingdom,E-commerce,11-50,46,LinkedIn,2024-03-04,SMB,560
+599,UrbanGroup 0599,Netherlands,Software,1-10,10,LinkedIn,2024-11-23,Startup,201
+600,CoreGroup 0600,France,Education,1-10,6,Organic Search,2024-08-05,Startup,195
+601,CloudPartners 0601,Spain,Media,1-10,5,Organic Search,2024-07-28,Startup,146
+602,NovaLabs 0602,Germany,Healthcare,1-10,5,Organic Search,2024-01-25,Startup,143
+603,CloudWorks 0603,Germany,Software,1-10,6,Organic Search,2025-09-26,Startup,243
+604,BlueGroup 0604,Germany,Professional Services,51-200,73,Webinar,2024-02-01,Mid Market,1167
+605,PeakPartners 0605,Germany,Professional Services,201-500,344,Referral,2024-06-28,Enterprise,5769
+606,NextTech 0606,Spain,Education,51-200,144,LinkedIn,2025-05-15,Mid Market,1089
+607,UrbanFlow 0607,Netherlands,Manufacturing,51-200,189,Organic Search,2024-12-21,Mid Market,1162
+608,NextPartners 0608,Germany,E-commerce,11-50,24,Partner,2024-12-15,SMB,405
+609,BrightDigital 0609,Germany,Healthcare,11-50,37,Partner,2025-02-08,SMB,219
+610,SwiftTech 0610,Germany,Professional Services,11-50,23,Paid Search,2024-09-04,SMB,545
+611,PeakLabs 0611,Poland,Manufacturing,11-50,31,LinkedIn,2025-09-21,SMB,326
+612,SwiftGroup 0612,Germany,Professional Services,11-50,16,Organic Search,2025-05-14,SMB,300
+613,GreenSystems 0613,Italy,Software,1-10,10,Organic Search,2024-04-07,Startup,149
+614,BrightWorks 0614,Germany,E-commerce,1-10,3,Paid Search,2024-02-10,Startup,165
+615,CoreStudio 0615,Sweden,Software,1-10,9,LinkedIn,2024-06-17,Startup,161
+616,CoreLabs 0616,France,Media,1-10,9,Organic Search,2024-05-20,Startup,218
+617,UrbanWorks 0617,United Kingdom,Education,11-50,19,Organic Search,2024-04-25,SMB,221
+618,SwiftPartners 0618,France,Media,11-50,37,Outbound,2025-05-04,SMB,250
+619,GreenTech 0619,Germany,Education,11-50,42,LinkedIn,2025-02-20,SMB,257
+620,CloudSolutions 0620,Italy,E-commerce,11-50,41,LinkedIn,2025-06-07,SMB,298
+621,BlueFlow 0621,Netherlands,Education,1-10,6,Paid Search,2024-11-09,Startup,178
+622,GreenTech 0622,Italy,Media,1-10,5,LinkedIn,2025-06-16,Startup,119
+623,CoreDigital 0623,Italy,Financial Services,201-500,302,Referral,2025-04-10,Enterprise,3552
+624,CloudSystems 0624,Netherlands,Media,51-200,61,Webinar,2024-05-10,Mid Market,731
+625,BrightGroup 0625,Sweden,Professional Services,1-10,6,Referral,2025-01-27,Startup,186
+626,PeakSystems 0626,United Kingdom,Financial Services,11-50,12,LinkedIn,2025-03-30,SMB,388
+627,PeakDigital 0627,United Kingdom,Media,1-10,6,Paid Search,2025-02-17,Startup,164
+628,PeakDigital 0628,Poland,Manufacturing,1-10,4,Paid Search,2024-12-22,Startup,218
+629,SwiftWorks 0629,United Kingdom,Media,1-10,3,Paid Search,2024-07-09,Startup,199
+630,PeakSystems 0630,Spain,Professional Services,51-200,169,Organic Search,2024-03-09,Mid Market,1451
+631,PeakPartners 0631,Germany,Healthcare,1-10,6,Organic Search,2024-06-20,Startup,95
+632,UrbanTech 0632,United Kingdom,Healthcare,11-50,49,Webinar,2025-07-08,SMB,285
+633,GreenSolutions 0633,France,Education,51-200,152,LinkedIn,2025-08-27,Mid Market,1460
+634,GreenLabs 0634,Austria,Financial Services,1-10,3,Webinar,2024-02-24,Startup,179
+635,CoreFlow 0635,United Kingdom,Manufacturing,11-50,36,Referral,2024-01-26,SMB,574
+636,CloudGroup 0636,Sweden,Financial Services,1-10,7,Outbound,2025-06-02,Startup,229
+637,NextFlow 0637,Austria,Financial Services,1-10,10,Partner,2025-08-05,Startup,85
+638,PeakLabs 0638,Germany,Healthcare,51-200,134,Outbound,2025-01-16,Mid Market,1779
+639,BrightSolutions 0639,Germany,E-commerce,1-10,10,Partner,2025-08-28,Startup,177
+640,SwiftGroup 0640,Germany,Manufacturing,11-50,12,Partner,2024-02-28,SMB,424
+641,BrightLabs 0641,Netherlands,E-commerce,1-10,10,Organic Search,2024-03-25,Startup,81
+642,UrbanTech 0642,Spain,Financial Services,1-10,9,Webinar,2025-09-21,Startup,170
+643,NextFlow 0643,Germany,Financial Services,1-10,8,Referral,2025-04-08,Startup,156
+644,BlueSystems 0644,Germany,Education,11-50,24,Paid Search,2024-09-01,SMB,565
+645,NextLabs 0645,France,E-commerce,11-50,11,LinkedIn,2024-11-30,SMB,379
+646,BlueLabs 0646,United Kingdom,Media,11-50,20,Partner,2024-04-17,SMB,394
+647,PeakDigital 0647,France,Professional Services,1-10,9,Paid Search,2024-10-18,Startup,217
+648,NovaTech 0648,Sweden,Manufacturing,11-50,26,Organic Search,2024-01-05,SMB,562
+649,UrbanSolutions 0649,Germany,Professional Services,1-10,5,LinkedIn,2025-08-17,Startup,219
+650,BrightSolutions 0650,Poland,Professional Services,51-200,70,Paid Search,2024-04-09,Mid Market,1051
+651,CloudFlow 0651,Germany,Education,1-10,2,Paid Search,2024-04-04,Startup,204
+652,UrbanWorks 0652,Germany,Media,51-200,177,LinkedIn,2025-05-10,Mid Market,1049
+653,BrightPartners 0653,France,Manufacturing,11-50,42,LinkedIn,2025-08-31,SMB,319
+654,BrightPartners 0654,Germany,Software,1-10,2,Paid Search,2025-01-07,Startup,191
+655,BlueLabs 0655,Austria,Education,51-200,76,Referral,2025-08-14,Mid Market,1594
+656,CoreDigital 0656,Germany,E-commerce,51-200,194,Paid Search,2025-04-25,Mid Market,659
+657,SwiftTech 0657,Germany,Media,51-200,66,LinkedIn,2025-08-13,Mid Market,1396
+658,NovaStudio 0658,Germany,Education,201-500,266,Paid Search,2024-01-02,Enterprise,4553
+659,NextStudio 0659,Germany,Media,51-200,165,Organic Search,2024-04-23,Mid Market,1428
+660,BluePartners 0660,United Kingdom,Education,11-50,11,Webinar,2024-09-05,SMB,550
+661,BrightDigital 0661,France,Manufacturing,11-50,23,Paid Search,2024-03-07,SMB,264
+662,CoreLabs 0662,Germany,Education,11-50,36,LinkedIn,2025-01-14,SMB,419
+663,SwiftSolutions 0663,Netherlands,Financial Services,201-500,491,Paid Search,2024-06-01,Enterprise,2845
+664,BrightWorks 0664,Austria,Healthcare,1-10,2,Referral,2024-04-08,Startup,239
+665,CloudLabs 0665,Netherlands,Media,11-50,34,Organic Search,2025-07-15,SMB,453
+666,NovaSystems 0666,France,Software,11-50,42,Referral,2025-05-02,SMB,193
+667,NextLabs 0667,Germany,Software,51-200,166,Organic Search,2024-07-19,Mid Market,1406
+668,PeakSystems 0668,United Kingdom,Professional Services,1-10,4,Partner,2025-06-29,Startup,231
+669,SwiftSystems 0669,Germany,Media,51-200,56,Paid Search,2025-09-17,Mid Market,1755
+670,CloudSystems 0670,Germany,E-commerce,11-50,26,Referral,2024-02-24,SMB,519
+671,SwiftWorks 0671,Germany,Manufacturing,11-50,15,Organic Search,2024-08-13,SMB,193
+672,GreenSystems 0672,Spain,Manufacturing,11-50,45,Referral,2024-03-25,SMB,222
+673,NovaLabs 0673,Netherlands,Manufacturing,11-50,29,Organic Search,2024-03-28,SMB,509
+674,NovaPartners 0674,France,Professional Services,51-200,143,Paid Search,2024-09-24,Mid Market,1477
+675,BrightPartners 0675,Germany,Financial Services,11-50,49,Organic Search,2024-02-10,SMB,249
+676,GreenGroup 0676,Netherlands,E-commerce,11-50,46,Organic Search,2025-06-25,SMB,416
+677,UrbanGroup 0677,United Kingdom,E-commerce,1-10,7,Organic Search,2024-10-31,Startup,126
+678,NovaStudio 0678,France,E-commerce,11-50,29,Paid Search,2024-08-22,SMB,205
+679,CloudSolutions 0679,United Kingdom,E-commerce,1-10,6,Referral,2024-04-21,Startup,146
+680,NextStudio 0680,Germany,Professional Services,51-200,152,Organic Search,2024-07-17,Mid Market,1376
+681,SwiftPartners 0681,Netherlands,Professional Services,51-200,180,Partner,2024-02-10,Mid Market,1270
+682,BrightDigital 0682,United Kingdom,Manufacturing,1-10,6,Paid Search,2024-01-14,Startup,134
+683,BlueDigital 0683,United Kingdom,Education,1-10,3,Organic Search,2025-09-10,Startup,196
+684,NovaPartners 0684,Germany,Software,1-10,6,Organic Search,2024-12-09,Startup,163
+685,SwiftWorks 0685,France,Software,1-10,8,Paid Search,2024-07-27,Startup,166
+686,CorePartners 0686,Spain,E-commerce,11-50,50,Referral,2025-05-12,SMB,569
+687,PeakFlow 0687,France,Professional Services,1-10,2,Organic Search,2024-05-19,Startup,177
+688,UrbanSolutions 0688,Spain,Financial Services,11-50,29,Referral,2025-08-09,SMB,322
+689,PeakLabs 0689,United Kingdom,Education,1-10,5,Organic Search,2025-08-01,Startup,187
+690,NovaSolutions 0690,France,Media,1-10,10,Organic Search,2025-03-28,Startup,144
+691,BrightStudio 0691,Germany,Financial Services,51-200,138,Organic Search,2025-02-21,Mid Market,767
+692,GreenLabs 0692,Germany,E-commerce,11-50,23,Partner,2024-01-16,SMB,420
+693,SwiftSolutions 0693,Spain,Software,51-200,52,Organic Search,2024-01-31,Mid Market,639
+694,BlueTech 0694,United Kingdom,Education,1-10,3,Organic Search,2024-01-27,Startup,218
+695,SwiftWorks 0695,Germany,Manufacturing,11-50,19,Paid Search,2025-03-29,SMB,206
+696,UrbanWorks 0696,Netherlands,Education,1-10,3,Webinar,2024-09-26,Startup,169
+697,SwiftLabs 0697,Germany,Financial Services,11-50,26,Organic Search,2024-03-21,SMB,294
+698,UrbanWorks 0698,Germany,Financial Services,51-200,126,Paid Search,2024-06-21,Mid Market,740
+699,CloudWorks 0699,Italy,E-commerce,51-200,77,Referral,2024-01-15,Mid Market,682
+700,CloudGroup 0700,Germany,Software,1-10,7,LinkedIn,2025-06-11,Startup,87
+701,CoreTech 0701,Spain,Healthcare,51-200,51,Organic Search,2025-06-14,Mid Market,1106
+702,PeakFlow 0702,Germany,Professional Services,11-50,44,Paid Search,2024-04-17,SMB,282
+703,BrightWorks 0703,Italy,E-commerce,11-50,19,Partner,2025-09-15,SMB,190
+704,BrightFlow 0704,United Kingdom,Software,1-10,9,Referral,2024-10-17,Startup,239
+705,UrbanStudio 0705,United Kingdom,Manufacturing,11-50,35,LinkedIn,2024-03-06,SMB,258
+706,NextFlow 0706,Germany,Healthcare,1-10,8,Organic Search,2025-01-12,Startup,141
+707,CoreWorks 0707,Sweden,Education,1-10,8,Organic Search,2024-10-28,Startup,112
+708,SwiftTech 0708,Germany,Manufacturing,11-50,44,Paid Search,2025-07-27,SMB,422
+709,CoreWorks 0709,Netherlands,Media,1-10,6,Referral,2024-06-17,Startup,109
+710,CoreLabs 0710,Germany,Software,51-200,119,Paid Search,2024-08-31,Mid Market,1755
+711,NextFlow 0711,United Kingdom,Education,11-50,34,Organic Search,2025-09-11,SMB,291
+712,GreenFlow 0712,United Kingdom,Education,1-10,6,LinkedIn,2025-06-02,Startup,199
+713,NextSolutions 0713,United Kingdom,Healthcare,201-500,214,Partner,2024-05-01,Enterprise,3899
+714,PeakSystems 0714,United Kingdom,Media,1-10,8,Paid Search,2024-03-11,Startup,174
+715,GreenFlow 0715,Poland,E-commerce,1-10,7,Partner,2024-01-07,Startup,122
+716,BlueTech 0716,Austria,Media,1-10,8,LinkedIn,2024-04-04,Startup,235
+717,BrightGroup 0717,France,Education,1-10,9,Outbound,2024-11-24,Startup,235
+718,SwiftStudio 0718,United Kingdom,Professional Services,11-50,41,Organic Search,2024-02-24,SMB,562
+719,BlueTech 0719,Netherlands,Healthcare,51-200,200,Outbound,2025-02-25,Mid Market,834
+720,UrbanTech 0720,Germany,Software,1-10,7,Paid Search,2024-08-12,Startup,121
+721,BluePartners 0721,Netherlands,Manufacturing,1-10,10,Paid Search,2024-03-12,Startup,159
+722,BlueWorks 0722,Germany,Media,11-50,34,Referral,2025-05-30,SMB,235
+723,BlueWorks 0723,Germany,Professional Services,51-200,56,Organic Search,2024-12-21,Mid Market,1785
+724,BrightSystems 0724,France,Professional Services,11-50,20,Referral,2024-08-03,SMB,193
+725,GreenPartners 0725,Germany,E-commerce,1-10,7,Referral,2024-07-04,Startup,159
+726,BrightLabs 0726,Germany,Professional Services,1-10,6,Partner,2024-04-16,Startup,227
+727,GreenWorks 0727,Germany,Manufacturing,11-50,12,Referral,2024-08-07,SMB,526
+728,BrightSolutions 0728,Sweden,Financial Services,1-10,3,Outbound,2024-06-08,Startup,176
+729,NextTech 0729,Italy,Software,1-10,5,Partner,2024-11-23,Startup,181
+730,BlueSystems 0730,United Kingdom,Financial Services,11-50,22,Outbound,2025-08-27,SMB,546
+731,GreenSolutions 0731,United Kingdom,Healthcare,11-50,39,Referral,2025-03-09,SMB,281
+732,CoreLabs 0732,Germany,Financial Services,201-500,290,Referral,2025-06-27,Enterprise,2422
+733,PeakGroup 0733,Italy,Media,1-10,8,LinkedIn,2024-12-07,Startup,231
+734,GreenFlow 0734,France,Professional Services,1-10,3,Paid Search,2024-04-12,Startup,240
+735,SwiftTech 0735,Netherlands,Healthcare,1-10,4,LinkedIn,2024-01-04,Startup,142
+736,CoreFlow 0736,France,Education,51-200,77,Paid Search,2024-05-03,Mid Market,808
+737,BrightWorks 0737,Germany,Manufacturing,1-10,2,Referral,2025-09-01,Startup,157
+738,NovaPartners 0738,Netherlands,Software,1-10,6,Organic Search,2025-02-24,Startup,233
+739,GreenPartners 0739,Austria,Software,11-50,15,Outbound,2025-05-30,SMB,592
+740,PeakPartners 0740,Netherlands,E-commerce,1-10,5,Paid Search,2024-02-17,Startup,110
+741,CorePartners 0741,United Kingdom,Manufacturing,1-10,2,LinkedIn,2025-05-31,Startup,224
+742,BluePartners 0742,Germany,Manufacturing,1-10,8,Paid Search,2024-08-17,Startup,90
+743,NovaGroup 0743,Germany,Healthcare,1-10,3,Paid Search,2024-11-15,Startup,168
+744,SwiftSystems 0744,Germany,Manufacturing,500+,1117,Paid Search,2024-05-20,Enterprise,5309
+745,NextLabs 0745,Germany,Financial Services,11-50,11,Organic Search,2024-07-28,SMB,518
+746,NovaGroup 0746,Spain,Financial Services,11-50,36,Organic Search,2024-07-16,SMB,369
+747,CloudFlow 0747,Germany,Manufacturing,51-200,120,Organic Search,2025-04-17,Mid Market,741
+748,BlueSolutions 0748,Germany,Financial Services,11-50,47,Referral,2025-02-09,SMB,439
+749,GreenSolutions 0749,Netherlands,Healthcare,11-50,18,Paid Search,2024-09-09,SMB,511
+750,UrbanLabs 0750,Germany,Software,11-50,49,Paid Search,2025-01-16,SMB,354
+751,GreenGroup 0751,United Kingdom,Manufacturing,1-10,7,Partner,2024-11-14,Startup,83
+752,BlueGroup 0752,Germany,Financial Services,51-200,137,Partner,2025-01-25,Mid Market,1460
+753,SwiftFlow 0753,United Kingdom,Healthcare,11-50,50,Referral,2025-05-04,SMB,430
+754,BlueSolutions 0754,Germany,Education,11-50,39,Partner,2025-01-01,SMB,234
+755,NextDigital 0755,Netherlands,Software,11-50,40,LinkedIn,2024-08-21,SMB,401
+756,BrightTech 0756,Germany,Healthcare,1-10,6,Webinar,2024-02-18,Startup,172
+757,CloudLabs 0757,Germany,Education,51-200,93,Paid Search,2025-03-24,Mid Market,1541
+758,PeakTech 0758,Germany,Media,1-10,7,Referral,2024-09-18,Startup,119
+759,CoreWorks 0759,Germany,Financial Services,11-50,33,Referral,2025-04-30,SMB,402
+760,SwiftLabs 0760,Austria,Healthcare,11-50,26,LinkedIn,2024-01-16,SMB,270
+761,GreenSystems 0761,France,E-commerce,500+,1358,Paid Search,2024-11-09,Enterprise,4012
+762,NovaFlow 0762,France,E-commerce,51-200,184,LinkedIn,2024-07-27,Mid Market,1702
+763,PeakWorks 0763,Germany,Professional Services,51-200,54,Organic Search,2025-07-24,Mid Market,1590
+764,UrbanStudio 0764,Germany,Financial Services,11-50,16,Partner,2024-01-12,SMB,418
+765,NovaGroup 0765,France,Professional Services,1-10,2,Partner,2024-11-18,Startup,191
+766,SwiftTech 0766,United Kingdom,Professional Services,201-500,238,LinkedIn,2025-03-19,Enterprise,3998
+767,CorePartners 0767,Spain,Media,11-50,38,Organic Search,2024-02-12,SMB,345
+768,NextTech 0768,Netherlands,Manufacturing,1-10,3,Referral,2025-08-02,Startup,142
+769,UrbanTech 0769,Germany,Software,11-50,30,Partner,2025-06-18,SMB,224
+770,GreenSolutions 0770,Germany,E-commerce,1-10,6,Organic Search,2024-10-30,Startup,151
+771,PeakStudio 0771,France,Education,51-200,146,Organic Search,2024-09-29,Mid Market,1523
+772,PeakWorks 0772,United Kingdom,Media,1-10,4,Outbound,2024-12-16,Startup,142
+773,BrightSolutions 0773,Sweden,Healthcare,201-500,204,Referral,2025-02-02,Enterprise,5606
+774,NextDigital 0774,Germany,Healthcare,11-50,25,LinkedIn,2024-07-09,SMB,471
+775,BrightLabs 0775,France,Manufacturing,51-200,156,Organic Search,2024-08-20,Mid Market,1376
+776,GreenPartners 0776,Spain,Financial Services,1-10,5,Organic Search,2024-09-21,Startup,166
+777,NovaGroup 0777,Germany,Media,1-10,6,Paid Search,2025-03-21,Startup,87
+778,BrightWorks 0778,Germany,Financial Services,11-50,21,Paid Search,2025-01-03,SMB,433
+779,NextFlow 0779,United Kingdom,Software,11-50,20,Referral,2024-04-12,SMB,346
+780,BlueWorks 0780,Germany,Financial Services,51-200,63,Organic Search,2024-12-31,Mid Market,972
+781,NovaDigital 0781,United Kingdom,Software,11-50,33,Partner,2025-03-29,SMB,429
+782,CoreSolutions 0782,Germany,Software,1-10,10,Organic Search,2024-12-22,Startup,134
+783,CloudTech 0783,United Kingdom,Healthcare,11-50,20,Organic Search,2024-12-20,SMB,361
+784,NovaWorks 0784,Netherlands,Media,1-10,5,LinkedIn,2025-05-27,Startup,146
+785,NovaLabs 0785,Germany,Financial Services,1-10,4,Paid Search,2025-05-20,Startup,167
+786,SwiftPartners 0786,United Kingdom,Software,1-10,7,Webinar,2025-08-08,Startup,151
+787,BlueLabs 0787,Italy,Professional Services,11-50,21,Partner,2025-07-10,SMB,485
+788,NextFlow 0788,Germany,Healthcare,1-10,4,Webinar,2025-09-02,Startup,150
+789,NextStudio 0789,United Kingdom,Media,11-50,45,LinkedIn,2024-04-06,SMB,464
+790,CloudSystems 0790,France,Media,11-50,15,Partner,2025-05-05,SMB,185
+791,CloudLabs 0791,Germany,Education,1-10,5,Organic Search,2024-06-08,Startup,212
+792,UrbanWorks 0792,Germany,E-commerce,201-500,267,LinkedIn,2024-10-10,Enterprise,3365
+793,PeakSystems 0793,Germany,Professional Services,11-50,41,Outbound,2024-01-24,SMB,223
+794,PeakSystems 0794,Germany,Professional Services,11-50,37,Partner,2024-06-03,SMB,303
+795,NextLabs 0795,United Kingdom,Software,11-50,30,Partner,2024-03-27,SMB,548
+796,SwiftFlow 0796,United Kingdom,E-commerce,11-50,21,Paid Search,2024-11-05,SMB,388
+797,NextPartners 0797,Germany,Media,11-50,30,Webinar,2024-04-10,SMB,430
+798,BlueGroup 0798,Germany,Software,1-10,5,Organic Search,2024-08-29,Startup,222
+799,CoreLabs 0799,Poland,Healthcare,11-50,23,LinkedIn,2025-08-23,SMB,568
+800,SwiftWorks 0800,France,Education,1-10,10,Partner,2025-08-09,Startup,141
+801,CloudWorks 0801,Spain,Software,1-10,6,Organic Search,2024-09-29,Startup,201
+802,GreenSystems 0802,Netherlands,Manufacturing,1-10,10,LinkedIn,2024-01-19,Startup,245
+803,BlueTech 0803,United Kingdom,Education,51-200,178,Referral,2025-03-19,Mid Market,1605
+804,NovaLabs 0804,Netherlands,Financial Services,1-10,5,Paid Search,2025-04-08,Startup,194
+805,BlueSystems 0805,Netherlands,Professional Services,11-50,30,LinkedIn,2024-06-04,SMB,585
+806,CloudStudio 0806,France,Healthcare,1-10,4,Organic Search,2024-02-05,Startup,84
+807,BlueGroup 0807,Spain,Manufacturing,1-10,5,Referral,2024-05-31,Startup,103
+808,CoreStudio 0808,United Kingdom,E-commerce,51-200,150,Referral,2024-04-03,Mid Market,1202
+809,CloudSystems 0809,Germany,Professional Services,11-50,42,Referral,2025-07-25,SMB,293
+810,SwiftSolutions 0810,United Kingdom,Professional Services,201-500,350,Webinar,2024-05-25,Enterprise,5112
+811,BrightPartners 0811,United Kingdom,Manufacturing,1-10,5,Organic Search,2024-08-04,Startup,142
+812,UrbanWorks 0812,Germany,Financial Services,1-10,4,Webinar,2024-11-27,Startup,158
+813,BlueWorks 0813,Germany,Professional Services,1-10,7,Outbound,2025-01-12,Startup,249
+814,PeakLabs 0814,Germany,Media,11-50,47,Organic Search,2024-05-19,SMB,477
+815,GreenStudio 0815,Sweden,Manufacturing,201-500,479,LinkedIn,2025-04-16,Enterprise,4823
+816,GreenTech 0816,Spain,Healthcare,201-500,294,LinkedIn,2024-02-01,Enterprise,5676
+817,GreenSolutions 0817,United Kingdom,Manufacturing,11-50,36,Organic Search,2024-01-08,SMB,463
+818,NovaSolutions 0818,Germany,Media,1-10,9,Organic Search,2024-02-03,Startup,215
+819,SwiftGroup 0819,United Kingdom,Professional Services,11-50,21,Organic Search,2025-08-30,SMB,356
+820,GreenDigital 0820,United Kingdom,Education,51-200,135,Paid Search,2024-12-23,Mid Market,1471
+821,SwiftPartners 0821,Austria,Financial Services,11-50,27,Organic Search,2025-08-15,SMB,561
+822,GreenGroup 0822,Germany,E-commerce,11-50,17,Webinar,2025-06-18,SMB,461
+823,NextWorks 0823,Germany,E-commerce,1-10,2,Partner,2025-01-14,Startup,164
+824,SwiftStudio 0824,Italy,Healthcare,51-200,151,Organic Search,2024-05-19,Mid Market,1320
+825,NovaStudio 0825,Germany,Education,1-10,7,Paid Search,2024-03-11,Startup,196
+826,NextSystems 0826,Germany,Media,1-10,3,Paid Search,2024-07-18,Startup,149
+827,CoreSolutions 0827,France,Software,51-200,90,Paid Search,2025-08-05,Mid Market,1227
+828,BrightStudio 0828,France,Education,1-10,8,Partner,2024-02-18,Startup,144
+829,UrbanStudio 0829,Germany,Education,51-200,155,Organic Search,2024-07-28,Mid Market,1072
+830,NextLabs 0830,United Kingdom,Media,11-50,12,Organic Search,2025-08-18,SMB,241
+831,GreenLabs 0831,Austria,Education,51-200,190,LinkedIn,2025-03-25,Mid Market,994
+832,UrbanStudio 0832,United Kingdom,Manufacturing,1-10,4,Referral,2025-01-30,Startup,160
+833,NovaTech 0833,France,Professional Services,1-10,4,Organic Search,2025-05-12,Startup,110
+834,PeakDigital 0834,Sweden,E-commerce,11-50,33,Partner,2024-10-25,SMB,560
+835,CoreTech 0835,Germany,Healthcare,1-10,6,Paid Search,2024-09-12,Startup,217
+836,PeakStudio 0836,Germany,Manufacturing,11-50,12,Webinar,2025-06-04,SMB,570
+837,SwiftSystems 0837,Germany,Media,201-500,338,Referral,2024-06-12,Enterprise,3316
+838,GreenSystems 0838,Germany,Financial Services,11-50,24,Organic Search,2024-06-03,SMB,278
+839,UrbanWorks 0839,Netherlands,Software,11-50,46,Organic Search,2024-02-13,SMB,290
+840,UrbanLabs 0840,Austria,Professional Services,11-50,34,Referral,2025-01-16,SMB,558
+841,SwiftSystems 0841,Austria,Manufacturing,51-200,164,Organic Search,2024-02-13,Mid Market,1591
+842,SwiftTech 0842,Germany,Software,51-200,129,Organic Search,2025-03-22,Mid Market,1166
+843,NovaLabs 0843,France,Education,51-200,198,Paid Search,2024-06-06,Mid Market,1674
+844,SwiftSystems 0844,Germany,Healthcare,1-10,5,Organic Search,2024-01-06,Startup,232
+845,PeakWorks 0845,United Kingdom,Financial Services,51-200,92,Organic Search,2025-08-01,Mid Market,1179
+846,CloudSolutions 0846,France,Financial Services,1-10,4,Organic Search,2025-06-01,Startup,105
+847,GreenStudio 0847,Italy,Manufacturing,11-50,31,Referral,2024-07-10,SMB,279
+848,UrbanGroup 0848,United Kingdom,Financial Services,11-50,18,Paid Search,2024-03-17,SMB,331
+849,UrbanFlow 0849,United Kingdom,Financial Services,1-10,4,Outbound,2025-01-20,Startup,138
+850,NextFlow 0850,United Kingdom,Financial Services,1-10,8,Organic Search,2025-09-14,Startup,172
+851,GreenDigital 0851,Sweden,Media,1-10,10,Organic Search,2025-08-07,Startup,125
+852,UrbanDigital 0852,Netherlands,Financial Services,1-10,2,Referral,2024-11-19,Startup,157
+853,CloudLabs 0853,Germany,Media,51-200,51,Paid Search,2025-07-01,Mid Market,628
+854,BluePartners 0854,United Kingdom,Software,51-200,63,Paid Search,2024-06-01,Mid Market,1693
+855,GreenSystems 0855,United Kingdom,Manufacturing,11-50,12,Referral,2024-10-28,SMB,244
+856,BlueSystems 0856,United Kingdom,Healthcare,11-50,38,Organic Search,2025-09-07,SMB,320
+857,NextSolutions 0857,Germany,E-commerce,201-500,264,LinkedIn,2024-11-18,Enterprise,2172
+858,BrightWorks 0858,Germany,Media,1-10,10,Paid Search,2025-09-03,Startup,93
+859,NextSystems 0859,Germany,Manufacturing,1-10,9,LinkedIn,2025-04-28,Startup,221
+860,NextStudio 0860,United Kingdom,Manufacturing,1-10,7,Organic Search,2024-11-16,Startup,154
+861,CloudWorks 0861,Italy,Education,51-200,79,Paid Search,2024-12-31,Mid Market,858
+862,GreenPartners 0862,Spain,Media,1-10,5,Organic Search,2025-06-26,Startup,243
+863,BrightTech 0863,Germany,Professional Services,1-10,9,LinkedIn,2025-03-21,Startup,205
+864,NextTech 0864,France,Financial Services,11-50,48,Webinar,2025-03-29,SMB,232
+865,SwiftTech 0865,Germany,Healthcare,11-50,21,Referral,2024-08-21,SMB,186
+866,UrbanDigital 0866,Austria,Healthcare,1-10,9,Organic Search,2025-08-19,Startup,226
+867,CoreWorks 0867,Austria,Manufacturing,11-50,16,Referral,2025-06-25,SMB,325
+868,SwiftLabs 0868,Germany,Healthcare,1-10,8,Organic Search,2024-03-25,Startup,200
+869,CloudSystems 0869,United Kingdom,Financial Services,1-10,5,Referral,2025-01-14,Startup,202
+870,BrightLabs 0870,Germany,Media,1-10,3,LinkedIn,2025-02-08,Startup,192
+871,NovaLabs 0871,Germany,Manufacturing,1-10,5,Partner,2024-10-17,Startup,167
+872,PeakFlow 0872,Poland,Financial Services,11-50,16,Outbound,2024-12-07,SMB,274
+873,BrightFlow 0873,Austria,Manufacturing,11-50,42,Partner,2024-02-13,SMB,206
+874,CloudGroup 0874,Austria,Healthcare,201-500,475,Paid Search,2025-04-17,Enterprise,3868
+875,SwiftLabs 0875,Germany,Education,201-500,339,Referral,2024-05-17,Enterprise,5713
+876,BlueDigital 0876,Spain,Education,1-10,10,Referral,2025-08-06,Startup,109
+877,NextPartners 0877,Spain,Professional Services,1-10,3,Outbound,2024-07-20,Startup,96
+878,NovaDigital 0878,Germany,Manufacturing,11-50,39,Organic Search,2024-08-15,SMB,385
+879,CloudSystems 0879,Italy,Professional Services,11-50,50,Organic Search,2024-03-10,SMB,431
+880,SwiftGroup 0880,Italy,Professional Services,1-10,2,Partner,2024-10-04,Startup,98
+881,NovaTech 0881,Poland,Education,1-10,4,Paid Search,2024-07-28,Startup,227
+882,SwiftLabs 0882,Netherlands,E-commerce,1-10,2,Paid Search,2024-01-13,Startup,241
+883,GreenSolutions 0883,United Kingdom,Media,51-200,59,Organic Search,2024-01-27,Mid Market,709
+884,PeakLabs 0884,Poland,Professional Services,11-50,47,Partner,2024-10-13,SMB,257
+885,BlueFlow 0885,France,Professional Services,1-10,4,Organic Search,2024-05-27,Startup,118
+886,GreenFlow 0886,Poland,E-commerce,11-50,28,Organic Search,2024-11-03,SMB,595
+887,BlueDigital 0887,France,Financial Services,51-200,83,Organic Search,2025-07-02,Mid Market,1752
+888,CoreGroup 0888,United Kingdom,Software,51-200,63,Organic Search,2025-09-26,Mid Market,1222
+889,NovaSolutions 0889,United Kingdom,Professional Services,11-50,25,Outbound,2024-10-03,SMB,223
+890,BrightWorks 0890,Germany,Software,1-10,2,Organic Search,2024-12-02,Startup,143
+891,SwiftLabs 0891,Germany,Professional Services,1-10,8,Partner,2024-09-15,Startup,110
+892,CloudTech 0892,Germany,Professional Services,1-10,10,Partner,2025-02-01,Startup,222
+893,BlueSolutions 0893,Germany,Professional Services,51-200,193,Referral,2024-03-25,Mid Market,1452
+894,CoreTech 0894,Germany,Education,201-500,408,Referral,2025-01-19,Enterprise,3648
+895,BrightSystems 0895,Germany,Financial Services,51-200,87,Paid Search,2025-09-02,Mid Market,1670
+896,BlueWorks 0896,Sweden,Healthcare,1-10,3,LinkedIn,2025-09-26,Startup,177
+897,GreenDigital 0897,Austria,Media,1-10,4,Partner,2024-01-31,Startup,195
+898,GreenStudio 0898,Germany,E-commerce,11-50,20,Outbound,2025-01-25,SMB,406
+899,UrbanSystems 0899,United Kingdom,Financial Services,11-50,45,Paid Search,2024-12-24,SMB,332
+900,BrightPartners 0900,France,Manufacturing,500+,1406,Outbound,2024-10-09,Enterprise,5312
+901,NextSystems 0901,Germany,E-commerce,11-50,19,Referral,2024-11-06,SMB,336
+902,NextFlow 0902,Germany,Financial Services,1-10,6,Partner,2024-12-31,Startup,225
+903,CloudLabs 0903,Spain,Professional Services,11-50,44,Partner,2024-10-21,SMB,497
+904,BrightWorks 0904,France,Financial Services,11-50,11,Organic Search,2024-05-01,SMB,210
+905,UrbanSolutions 0905,Germany,Manufacturing,1-10,3,Organic Search,2024-10-09,Startup,236
+906,BluePartners 0906,Netherlands,Education,201-500,251,Outbound,2025-09-23,Enterprise,2612
+907,GreenTech 0907,France,Software,11-50,25,LinkedIn,2024-01-04,SMB,570
+908,CoreLabs 0908,United Kingdom,Media,51-200,61,Referral,2025-05-17,Mid Market,1025
+909,PeakTech 0909,Italy,Media,1-10,4,Organic Search,2024-01-16,Startup,240
+910,CoreDigital 0910,Netherlands,Professional Services,1-10,8,Paid Search,2024-01-21,Startup,134
+911,NextStudio 0911,Spain,Professional Services,1-10,10,Organic Search,2024-06-09,Startup,147
+912,BlueGroup 0912,Germany,Manufacturing,1-10,7,Paid Search,2024-02-17,Startup,249
+913,NextDigital 0913,United Kingdom,Financial Services,51-200,82,Organic Search,2024-09-22,Mid Market,766
+914,CloudLabs 0914,Germany,Manufacturing,1-10,4,Webinar,2024-06-07,Startup,120
+915,SwiftSystems 0915,Spain,Manufacturing,11-50,45,Paid Search,2025-05-27,SMB,302
+916,CoreGroup 0916,Netherlands,Financial Services,1-10,4,LinkedIn,2024-12-06,Startup,124
+917,NextStudio 0917,France,Media,1-10,10,Organic Search,2025-05-02,Startup,221
+918,SwiftTech 0918,Netherlands,E-commerce,1-10,9,Partner,2024-09-22,Startup,99
+919,BrightTech 0919,Germany,Professional Services,11-50,48,Paid Search,2025-05-26,SMB,260
+920,PeakFlow 0920,France,Manufacturing,11-50,17,Referral,2025-01-14,SMB,181
+921,NovaSolutions 0921,Germany,Software,1-10,4,Partner,2024-01-09,Startup,184
+922,CoreSolutions 0922,Germany,E-commerce,201-500,412,Paid Search,2024-01-12,Enterprise,5490
+923,PeakGroup 0923,France,E-commerce,11-50,40,Organic Search,2024-04-21,SMB,532
+924,PeakTech 0924,Germany,E-commerce,1-10,10,Paid Search,2025-04-08,Startup,232
+925,UrbanSolutions 0925,Germany,Software,11-50,45,Partner,2025-01-07,SMB,420
+926,NovaStudio 0926,Sweden,Media,1-10,7,Organic Search,2024-07-16,Startup,154
+927,CloudWorks 0927,Spain,Education,11-50,24,Partner,2025-02-18,SMB,196
+928,UrbanWorks 0928,Spain,Professional Services,51-200,92,Partner,2024-05-09,Mid Market,1074
+929,GreenGroup 0929,Italy,Professional Services,1-10,5,Referral,2024-01-16,Startup,153
+930,NextSolutions 0930,Germany,Financial Services,51-200,81,Organic Search,2024-04-15,Mid Market,1179
+931,CoreStudio 0931,Netherlands,E-commerce,1-10,3,Organic Search,2024-01-11,Startup,196
+932,SwiftFlow 0932,Netherlands,Professional Services,11-50,48,LinkedIn,2024-09-17,SMB,216
+933,CoreSystems 0933,Italy,Software,11-50,21,Organic Search,2025-07-25,SMB,531
+934,SwiftGroup 0934,United Kingdom,Financial Services,11-50,22,LinkedIn,2024-11-24,SMB,299
+935,UrbanSystems 0935,Italy,Software,11-50,17,Organic Search,2024-06-21,SMB,315
+936,GreenLabs 0936,France,E-commerce,51-200,53,Organic Search,2024-09-08,Mid Market,1005
+937,UrbanTech 0937,Germany,Professional Services,11-50,47,Referral,2024-01-20,SMB,397
+938,CloudWorks 0938,Germany,Professional Services,11-50,37,Paid Search,2025-05-12,SMB,238
+939,PeakLabs 0939,Spain,Professional Services,500+,513,Webinar,2024-07-29,Enterprise,3641
+940,SwiftFlow 0940,Germany,Education,51-200,97,Organic Search,2025-03-08,Mid Market,905
+941,CloudGroup 0941,Germany,E-commerce,1-10,6,LinkedIn,2024-07-12,Startup,148
+942,GreenStudio 0942,Germany,Manufacturing,1-10,4,Referral,2024-05-20,Startup,116
+943,GreenDigital 0943,Italy,Software,51-200,199,Referral,2024-11-24,Mid Market,746
+944,SwiftFlow 0944,United Kingdom,Manufacturing,11-50,33,Paid Search,2024-08-05,SMB,210
+945,GreenGroup 0945,United Kingdom,E-commerce,201-500,496,Organic Search,2024-02-04,Enterprise,3159
+946,BrightFlow 0946,United Kingdom,Manufacturing,11-50,24,Organic Search,2025-08-29,SMB,585
+947,CoreTech 0947,France,Financial Services,51-200,135,Paid Search,2024-01-17,Mid Market,1229
+948,BlueLabs 0948,Spain,Healthcare,1-10,2,Partner,2025-02-13,Startup,232
+949,UrbanTech 0949,Germany,Professional Services,1-10,8,Organic Search,2025-02-20,Startup,225
+950,CloudWorks 0950,Germany,Media,11-50,25,Paid Search,2024-05-02,SMB,327
+951,GreenStudio 0951,Poland,Software,201-500,258,Paid Search,2024-08-31,Enterprise,5397
+952,BrightSolutions 0952,Germany,Media,51-200,64,LinkedIn,2025-07-28,Mid Market,854
+953,NovaStudio 0953,Austria,Software,11-50,17,LinkedIn,2025-06-24,SMB,419
+954,BlueDigital 0954,United Kingdom,Professional Services,11-50,40,Referral,2024-02-01,SMB,532
+955,UrbanDigital 0955,United Kingdom,Professional Services,1-10,8,Referral,2024-03-31,Startup,157
+956,CloudTech 0956,Italy,Software,500+,584,LinkedIn,2024-12-08,Enterprise,5097
+957,GreenLabs 0957,Austria,Manufacturing,1-10,8,Organic Search,2025-01-07,Startup,149
+958,SwiftTech 0958,United Kingdom,Professional Services,1-10,10,LinkedIn,2024-12-26,Startup,208
+959,GreenFlow 0959,Sweden,Financial Services,1-10,8,Paid Search,2025-05-25,Startup,218
+960,SwiftFlow 0960,Netherlands,E-commerce,201-500,270,Partner,2025-05-11,Enterprise,5845
+961,GreenFlow 0961,United Kingdom,E-commerce,1-10,10,Webinar,2025-02-21,Startup,192
+962,GreenStudio 0962,United Kingdom,Media,1-10,3,Organic Search,2024-09-09,Startup,100
+963,PeakDigital 0963,France,Media,51-200,127,LinkedIn,2024-02-04,Mid Market,681
+964,SwiftDigital 0964,Netherlands,Education,11-50,11,LinkedIn,2024-06-12,SMB,401
+965,BlueSystems 0965,Austria,Software,51-200,145,Paid Search,2025-07-26,Mid Market,1260
+966,NextLabs 0966,Germany,Education,51-200,176,Organic Search,2024-10-24,Mid Market,1112
+967,GreenTech 0967,Spain,E-commerce,1-10,2,LinkedIn,2024-08-19,Startup,86
+968,SwiftWorks 0968,Germany,Financial Services,11-50,12,Organic Search,2024-10-20,SMB,226
+969,CoreLabs 0969,Netherlands,Healthcare,11-50,16,Outbound,2025-04-27,SMB,297
+970,GreenSolutions 0970,Netherlands,Professional Services,1-10,7,LinkedIn,2024-12-18,Startup,227
+971,GreenLabs 0971,Germany,Media,1-10,10,Organic Search,2024-11-15,Startup,230
+972,GreenLabs 0972,United Kingdom,E-commerce,11-50,49,Organic Search,2025-03-31,SMB,190
+973,GreenStudio 0973,Spain,Financial Services,51-200,175,Webinar,2025-05-30,Mid Market,1151
+974,BlueSystems 0974,Austria,Financial Services,1-10,8,LinkedIn,2024-03-21,Startup,227
+975,SwiftFlow 0975,Austria,Software,1-10,9,Organic Search,2024-05-30,Startup,90
+976,PeakPartners 0976,United Kingdom,Manufacturing,11-50,35,Referral,2024-12-13,SMB,570
+977,CloudLabs 0977,Germany,Media,1-10,2,Webinar,2025-02-14,Startup,124
+978,PeakLabs 0978,Germany,E-commerce,1-10,5,Organic Search,2024-05-26,Startup,200
+979,CoreFlow 0979,Austria,Manufacturing,51-200,126,Paid Search,2024-05-16,Mid Market,1662
+980,PeakWorks 0980,Germany,Education,1-10,7,Paid Search,2025-02-02,Startup,246
+981,BrightGroup 0981,United Kingdom,Manufacturing,51-200,53,Paid Search,2025-03-06,Mid Market,1505
+982,BrightSolutions 0982,Germany,Manufacturing,51-200,197,Paid Search,2025-05-23,Mid Market,1169
+983,SwiftTech 0983,United Kingdom,Professional Services,11-50,44,Paid Search,2025-04-23,SMB,272
+984,SwiftSolutions 0984,United Kingdom,Software,11-50,34,Referral,2024-09-27,SMB,479
+985,BlueGroup 0985,Italy,E-commerce,11-50,49,Organic Search,2025-03-18,SMB,403
+986,UrbanPartners 0986,Germany,Manufacturing,51-200,172,LinkedIn,2025-09-24,Mid Market,1607
+987,NextGroup 0987,Germany,Professional Services,1-10,10,Organic Search,2024-10-12,Startup,103
+988,CoreLabs 0988,Germany,Media,11-50,18,Referral,2025-08-05,SMB,420
+989,NovaSystems 0989,United Kingdom,Manufacturing,1-10,2,Paid Search,2025-02-11,Startup,169
+990,PeakDigital 0990,Italy,Manufacturing,1-10,7,LinkedIn,2025-05-22,Startup,184
+991,CoreGroup 0991,United Kingdom,Healthcare,11-50,49,Paid Search,2025-02-25,SMB,350
+992,CoreFlow 0992,Germany,Healthcare,11-50,11,Referral,2024-02-05,SMB,344
+993,GreenTech 0993,Italy,Professional Services,51-200,135,Organic Search,2025-06-30,Mid Market,814
+994,GreenWorks 0994,France,Healthcare,1-10,8,Webinar,2024-11-03,Startup,121
+995,PeakStudio 0995,Germany,Media,11-50,27,Paid Search,2025-02-01,SMB,348
+996,BluePartners 0996,France,Manufacturing,1-10,4,Organic Search,2025-07-08,Startup,185
+997,NovaSolutions 0997,Netherlands,Financial Services,201-500,366,Paid Search,2025-02-20,Enterprise,5858
+998,BlueLabs 0998,Germany,E-commerce,1-10,4,Paid Search,2024-03-14,Startup,153
+999,SwiftDigital 0999,United Kingdom,Software,11-50,50,Outbound,2024-03-06,SMB,519
+1000,PeakFlow 1000,Germany,Financial Services,1-10,3,LinkedIn,2024-03-11,Startup,182
+1001,CoreLabs 1001,Austria,Manufacturing,11-50,24,Paid Search,2024-10-03,SMB,596
+1002,UrbanLabs 1002,Germany,Education,11-50,28,Paid Search,2024-05-23,SMB,569
+1003,NovaPartners 1003,Netherlands,Manufacturing,1-10,6,LinkedIn,2024-08-20,Startup,220
+1004,NovaGroup 1004,France,Financial Services,11-50,43,Organic Search,2025-06-18,SMB,198
+1005,UrbanStudio 1005,France,Professional Services,1-10,7,Referral,2025-02-16,Startup,196
+1006,NovaPartners 1006,France,Professional Services,11-50,39,Organic Search,2024-05-16,SMB,225
+1007,BluePartners 1007,France,Education,51-200,69,Outbound,2024-10-14,Mid Market,1244
+1008,UrbanStudio 1008,United Kingdom,Software,1-10,10,Organic Search,2024-03-08,Startup,144
+1009,BrightLabs 1009,Germany,Software,1-10,7,Organic Search,2025-08-30,Startup,162
+1010,CoreFlow 1010,Spain,E-commerce,11-50,35,Organic Search,2025-04-10,SMB,239
+1011,BlueLabs 1011,Italy,Media,51-200,137,Partner,2025-02-27,Mid Market,1427
+1012,BlueWorks 1012,United Kingdom,Media,1-10,10,Organic Search,2025-01-01,Startup,211
+1013,GreenDigital 1013,Sweden,Professional Services,11-50,13,Paid Search,2024-11-28,SMB,180
+1014,BlueSystems 1014,Germany,Media,201-500,417,Referral,2025-02-25,Enterprise,5584
+1015,NextWorks 1015,Netherlands,Media,51-200,77,LinkedIn,2025-09-07,Mid Market,1446
+1016,BrightTech 1016,United Kingdom,Financial Services,1-10,8,LinkedIn,2025-07-17,Startup,93
+1017,SwiftDigital 1017,France,Financial Services,11-50,15,Webinar,2024-10-01,SMB,276
+1018,PeakGroup 1018,United Kingdom,Software,1-10,4,Referral,2025-07-29,Startup,212
+1019,SwiftFlow 1019,United Kingdom,Financial Services,11-50,37,Referral,2025-04-08,SMB,365
+1020,CloudStudio 1020,Germany,Manufacturing,1-10,8,Webinar,2025-07-11,Startup,239
+1021,UrbanTech 1021,United Kingdom,Healthcare,1-10,8,Paid Search,2024-12-24,Startup,207
+1022,UrbanSystems 1022,Spain,Education,1-10,2,Webinar,2025-03-25,Startup,240
+1023,NextStudio 1023,Germany,Manufacturing,51-200,112,Organic Search,2025-06-30,Mid Market,1505
+1024,BrightDigital 1024,Germany,Healthcare,1-10,6,LinkedIn,2024-03-06,Startup,93
+1025,PeakDigital 1025,Sweden,Education,11-50,25,Paid Search,2024-07-30,SMB,284
+1026,NovaSolutions 1026,Germany,Software,1-10,4,Paid Search,2024-05-11,Startup,148
+1027,UrbanDigital 1027,Germany,E-commerce,1-10,2,LinkedIn,2024-05-21,Startup,220
+1028,CloudSystems 1028,Italy,E-commerce,1-10,4,Paid Search,2024-02-08,Startup,113
+1029,NovaSystems 1029,Poland,Media,1-10,4,Paid Search,2025-01-07,Startup,153
+1030,UrbanFlow 1030,Germany,E-commerce,11-50,14,Paid Search,2024-09-27,SMB,404
+1031,PeakGroup 1031,Italy,Professional Services,51-200,136,Paid Search,2025-04-28,Mid Market,1592
+1032,SwiftGroup 1032,Poland,Media,1-10,5,Referral,2024-11-03,Startup,111
+1033,CoreStudio 1033,France,Healthcare,51-200,114,Webinar,2024-05-10,Mid Market,659
+1034,CoreWorks 1034,Germany,Healthcare,1-10,10,Webinar,2024-11-27,Startup,241
+1035,GreenPartners 1035,Netherlands,Professional Services,1-10,3,Partner,2025-03-01,Startup,235
+1036,UrbanGroup 1036,France,Software,11-50,46,Referral,2025-09-20,SMB,589
+1037,UrbanGroup 1037,Austria,Media,1-10,3,Paid Search,2024-10-30,Startup,141
+1038,CloudFlow 1038,Germany,Financial Services,11-50,39,Referral,2025-01-27,SMB,543
+1039,GreenWorks 1039,Spain,Professional Services,1-10,5,Referral,2025-09-08,Startup,120
+1040,UrbanLabs 1040,United Kingdom,Media,201-500,220,Partner,2024-03-04,Enterprise,4345
+1041,BrightGroup 1041,United Kingdom,Financial Services,11-50,18,Partner,2024-06-03,SMB,462
+1042,NovaSystems 1042,Netherlands,Manufacturing,11-50,48,Referral,2024-03-03,SMB,187
+1043,PeakDigital 1043,Germany,Professional Services,11-50,19,LinkedIn,2025-06-17,SMB,462
+1044,PeakSystems 1044,France,Professional Services,1-10,2,Organic Search,2025-03-14,Startup,184
+1045,GreenPartners 1045,Spain,Healthcare,1-10,4,Referral,2025-02-01,Startup,103
+1046,PeakSystems 1046,Poland,Software,500+,879,Referral,2025-08-06,Enterprise,3640
+1047,PeakGroup 1047,United Kingdom,Software,1-10,9,Organic Search,2025-01-05,Startup,109
+1048,CoreSystems 1048,Poland,Professional Services,11-50,42,LinkedIn,2025-07-08,SMB,416
+1049,CloudSolutions 1049,Germany,E-commerce,1-10,10,Organic Search,2024-10-17,Startup,110
+1050,NextStudio 1050,Germany,Healthcare,51-200,164,Webinar,2024-01-31,Mid Market,915
+1051,BlueDigital 1051,Spain,Professional Services,1-10,6,Paid Search,2024-11-04,Startup,207
+1052,NovaDigital 1052,France,Healthcare,51-200,135,Paid Search,2024-09-02,Mid Market,1197
+1053,CloudGroup 1053,Spain,Financial Services,51-200,54,Referral,2025-01-02,Mid Market,1642
+1054,UrbanDigital 1054,France,E-commerce,1-10,7,Referral,2025-07-27,Startup,149
+1055,NovaGroup 1055,Spain,Education,1-10,3,Referral,2024-06-27,Startup,186
+1056,CoreSystems 1056,United Kingdom,E-commerce,51-200,122,Referral,2024-06-27,Mid Market,1588
+1057,BrightSolutions 1057,Germany,E-commerce,1-10,8,Organic Search,2025-06-21,Startup,200
+1058,BrightFlow 1058,United Kingdom,Media,11-50,41,Webinar,2024-09-03,SMB,304
+1059,NextSolutions 1059,Germany,Healthcare,1-10,5,Organic Search,2024-02-19,Startup,196
+1060,GreenSolutions 1060,France,E-commerce,1-10,5,LinkedIn,2025-09-06,Startup,221
+1061,UrbanTech 1061,Italy,Manufacturing,1-10,2,LinkedIn,2025-01-20,Startup,117
+1062,PeakTech 1062,France,Professional Services,1-10,7,Organic Search,2025-03-04,Startup,178
+1063,UrbanFlow 1063,Germany,Manufacturing,1-10,3,Organic Search,2025-03-13,Startup,128
+1064,PeakFlow 1064,Sweden,Media,1-10,9,Organic Search,2024-11-15,Startup,233
+1065,UrbanGroup 1065,Sweden,Education,1-10,3,Referral,2024-08-01,Startup,210
+1066,GreenFlow 1066,Italy,Healthcare,51-200,67,Partner,2025-03-31,Mid Market,879
+1067,BlueGroup 1067,Spain,Education,1-10,7,Organic Search,2025-03-12,Startup,97
+1068,NovaDigital 1068,Netherlands,Software,1-10,9,Webinar,2025-05-19,Startup,150
+1069,CloudTech 1069,United Kingdom,E-commerce,201-500,392,LinkedIn,2024-12-19,Enterprise,5199
+1070,UrbanSystems 1070,Netherlands,Education,11-50,31,Webinar,2024-06-08,SMB,354
+1071,BrightStudio 1071,Austria,Education,51-200,179,Partner,2024-01-28,Mid Market,1639
+1072,BlueSolutions 1072,Netherlands,Education,1-10,8,Paid Search,2025-01-25,Startup,148
+1073,CloudSolutions 1073,France,Software,11-50,24,Webinar,2025-06-27,SMB,600
+1074,NovaSystems 1074,Germany,Media,11-50,41,LinkedIn,2024-07-14,SMB,181
+1075,NextFlow 1075,United Kingdom,Media,51-200,174,LinkedIn,2025-04-18,Mid Market,1179
+1076,NextStudio 1076,United Kingdom,Manufacturing,1-10,2,Organic Search,2025-06-17,Startup,156
+1077,NovaStudio 1077,France,E-commerce,201-500,345,Outbound,2025-01-08,Enterprise,5811
+1078,NovaPartners 1078,Germany,Manufacturing,1-10,4,Referral,2024-01-07,Startup,118
+1079,BrightLabs 1079,Netherlands,Software,51-200,167,Organic Search,2025-07-31,Mid Market,1514
+1080,PeakWorks 1080,Germany,Education,11-50,42,Organic Search,2024-05-24,SMB,455
+1081,NextSystems 1081,United Kingdom,Financial Services,11-50,33,Referral,2025-08-16,SMB,427
+1082,PeakLabs 1082,Sweden,Financial Services,201-500,387,Partner,2024-06-14,Enterprise,4627
+1083,NextFlow 1083,France,Professional Services,1-10,7,Partner,2024-04-26,Startup,165
+1084,CoreGroup 1084,Germany,Healthcare,51-200,124,Webinar,2025-04-11,Mid Market,1730
+1085,NovaPartners 1085,Germany,E-commerce,51-200,56,LinkedIn,2025-01-31,Mid Market,1712
+1086,CloudGroup 1086,Netherlands,Financial Services,11-50,12,Organic Search,2025-02-04,SMB,373
+1087,SwiftSystems 1087,Germany,Software,11-50,16,Partner,2025-09-04,SMB,413
+1088,NextFlow 1088,Austria,Media,11-50,39,Organic Search,2024-02-21,SMB,344
+1089,BrightDigital 1089,Poland,Manufacturing,51-200,51,Webinar,2024-11-06,Mid Market,986
+1090,CloudGroup 1090,United Kingdom,Financial Services,11-50,33,Referral,2024-05-23,SMB,537
+1091,NovaFlow 1091,Netherlands,Healthcare,11-50,12,Referral,2024-08-29,SMB,302
+1092,NextFlow 1092,Sweden,Healthcare,11-50,21,Paid Search,2024-07-18,SMB,472
+1093,PeakSolutions 1093,Germany,Manufacturing,11-50,35,Organic Search,2025-05-03,SMB,376
+1094,CoreTech 1094,Germany,E-commerce,11-50,48,Organic Search,2025-05-09,SMB,299
+1095,SwiftSolutions 1095,France,Software,11-50,20,Outbound,2024-12-23,SMB,577
+1096,BlueDigital 1096,Italy,Financial Services,500+,1120,Organic Search,2024-06-01,Enterprise,5165
+1097,BrightDigital 1097,Austria,Professional Services,11-50,28,Paid Search,2024-01-26,SMB,202
+1098,BlueStudio 1098,Poland,Financial Services,11-50,33,Webinar,2025-01-24,SMB,342
+1099,GreenDigital 1099,United Kingdom,Media,201-500,279,Partner,2025-03-20,Enterprise,5674
+1100,UrbanFlow 1100,Poland,Healthcare,51-200,188,LinkedIn,2024-09-06,Mid Market,1380
+1101,UrbanLabs 1101,United Kingdom,Manufacturing,11-50,20,LinkedIn,2024-07-19,SMB,377
+1102,NextStudio 1102,Germany,Professional Services,500+,820,Organic Search,2024-11-03,Enterprise,3046
+1103,NextWorks 1103,Germany,E-commerce,51-200,112,LinkedIn,2024-03-21,Mid Market,1614
+1104,CloudTech 1104,United Kingdom,Healthcare,11-50,33,Referral,2024-02-22,SMB,198
+1105,UrbanGroup 1105,United Kingdom,Professional Services,51-200,157,Paid Search,2024-02-02,Mid Market,858
+1106,CloudFlow 1106,United Kingdom,Education,51-200,185,Organic Search,2024-09-20,Mid Market,1628
+1107,UrbanStudio 1107,Spain,Software,1-10,6,Organic Search,2025-09-04,Startup,231
+1108,CloudDigital 1108,United Kingdom,Software,51-200,129,Partner,2024-10-14,Mid Market,1279
+1109,SwiftSolutions 1109,United Kingdom,Manufacturing,11-50,22,LinkedIn,2024-05-15,SMB,231
+1110,BrightTech 1110,Germany,E-commerce,51-200,200,Organic Search,2024-08-18,Mid Market,1501
+1111,NovaSolutions 1111,Italy,E-commerce,51-200,72,Referral,2024-08-06,Mid Market,804
+1112,PeakPartners 1112,United Kingdom,Manufacturing,11-50,29,LinkedIn,2024-05-20,SMB,449
+1113,BlueSolutions 1113,Germany,Media,11-50,30,Referral,2024-09-06,SMB,413
+1114,UrbanLabs 1114,Netherlands,Media,11-50,38,Referral,2024-10-31,SMB,187
+1115,BlueStudio 1115,Germany,Media,1-10,4,LinkedIn,2024-04-10,Startup,116
+1116,CoreSolutions 1116,United Kingdom,Education,11-50,42,Paid Search,2025-01-24,SMB,389
+1117,PeakSolutions 1117,Italy,Healthcare,51-200,77,LinkedIn,2024-01-29,Mid Market,916
+1118,PeakTech 1118,Germany,Financial Services,1-10,9,Organic Search,2024-12-12,Startup,99
+1119,PeakSystems 1119,United Kingdom,Media,1-10,9,Organic Search,2025-07-10,Startup,200
+1120,PeakDigital 1120,Germany,Professional Services,11-50,15,LinkedIn,2025-05-21,SMB,580
+1121,NextFlow 1121,Germany,Financial Services,1-10,10,Organic Search,2025-05-05,Startup,147
+1122,UrbanPartners 1122,Sweden,Professional Services,11-50,21,Organic Search,2024-07-04,SMB,353
+1123,GreenFlow 1123,Germany,Professional Services,1-10,10,Organic Search,2024-06-09,Startup,239
+1124,BrightLabs 1124,United Kingdom,Software,51-200,131,Referral,2025-05-03,Mid Market,1414
+1125,CorePartners 1125,Spain,Healthcare,1-10,8,Organic Search,2025-03-19,Startup,246
+1126,PeakStudio 1126,Germany,Software,1-10,8,Partner,2024-03-13,Startup,100
+1127,CloudSolutions 1127,Italy,Professional Services,11-50,41,Organic Search,2024-07-18,SMB,348
+1128,UrbanSolutions 1128,Germany,Professional Services,51-200,90,Partner,2025-03-07,Mid Market,1692
+1129,CloudPartners 1129,Netherlands,Education,51-200,177,Organic Search,2025-07-25,Mid Market,1378
+1130,GreenLabs 1130,United Kingdom,Software,1-10,5,Organic Search,2024-09-14,Startup,161
+1131,CloudDigital 1131,Italy,Professional Services,500+,972,Referral,2025-07-29,Enterprise,5797
+1132,NextDigital 1132,Germany,E-commerce,11-50,21,Organic Search,2024-01-12,SMB,457
+1133,BrightWorks 1133,France,Education,1-10,6,Referral,2024-01-15,Startup,89
+1134,SwiftLabs 1134,Germany,Education,11-50,11,Organic Search,2025-06-11,SMB,496
+1135,PeakFlow 1135,Italy,Professional Services,51-200,57,Organic Search,2025-06-04,Mid Market,740
+1136,NovaGroup 1136,Germany,Financial Services,51-200,74,Referral,2024-06-26,Mid Market,1080
+1137,GreenSystems 1137,Germany,Financial Services,11-50,23,Referral,2025-03-10,SMB,503
+1138,CloudFlow 1138,United Kingdom,E-commerce,1-10,10,Referral,2024-10-18,Startup,153
+1139,BlueStudio 1139,Sweden,Education,51-200,134,Referral,2025-03-13,Mid Market,1065
+1140,PeakFlow 1140,France,Financial Services,500+,1183,LinkedIn,2024-10-08,Enterprise,2540
+1141,UrbanStudio 1141,United Kingdom,Professional Services,1-10,3,Organic Search,2024-02-22,Startup,191
+1142,GreenSystems 1142,United Kingdom,Financial Services,11-50,47,Outbound,2024-10-17,SMB,230
+1143,BrightGroup 1143,Netherlands,E-commerce,11-50,32,Referral,2025-07-28,SMB,569
+1144,SwiftStudio 1144,Germany,Financial Services,11-50,46,Paid Search,2024-09-12,SMB,504
+1145,CloudFlow 1145,United Kingdom,Healthcare,11-50,20,LinkedIn,2024-01-02,SMB,540
+1146,CoreSolutions 1146,United Kingdom,Media,1-10,5,Partner,2024-09-21,Startup,105
+1147,BlueTech 1147,France,Manufacturing,11-50,42,Webinar,2024-02-12,SMB,407
+1148,CloudLabs 1148,Sweden,Media,51-200,172,Partner,2024-09-16,Mid Market,940
+1149,CloudSolutions 1149,France,Software,11-50,47,Partner,2025-09-28,SMB,535
+1150,SwiftFlow 1150,Germany,Financial Services,51-200,161,Partner,2024-07-03,Mid Market,1213
+1151,CoreTech 1151,Germany,Professional Services,51-200,132,Outbound,2025-02-12,Mid Market,659
+1152,UrbanStudio 1152,France,Financial Services,1-10,8,Paid Search,2024-01-01,Startup,91
+1153,GreenTech 1153,Netherlands,Manufacturing,1-10,8,Organic Search,2024-08-25,Startup,163
+1154,UrbanStudio 1154,France,Professional Services,11-50,27,Organic Search,2024-11-10,SMB,587
+1155,PeakSolutions 1155,Germany,Professional Services,11-50,45,Organic Search,2025-05-31,SMB,208
+1156,CoreWorks 1156,Sweden,Healthcare,51-200,93,Paid Search,2025-07-01,Mid Market,1200
+1157,SwiftSystems 1157,Germany,Media,11-50,17,LinkedIn,2025-01-20,SMB,363
+1158,NextSolutions 1158,France,Healthcare,51-200,198,Organic Search,2024-11-15,Mid Market,1367
+1159,BlueGroup 1159,Germany,Media,1-10,2,Organic Search,2025-01-06,Startup,190
+1160,SwiftWorks 1160,Germany,Education,1-10,3,Partner,2025-03-18,Startup,117
+1161,UrbanGroup 1161,Netherlands,Financial Services,1-10,8,Organic Search,2024-01-24,Startup,142
+1162,NextTech 1162,Germany,Manufacturing,51-200,142,Organic Search,2025-05-30,Mid Market,1687
+1163,SwiftSolutions 1163,United Kingdom,Media,51-200,91,Referral,2024-05-12,Mid Market,1443
+1164,NextDigital 1164,Netherlands,Software,1-10,7,Organic Search,2024-03-31,Startup,224
+1165,CoreTech 1165,United Kingdom,Healthcare,1-10,2,Outbound,2025-05-03,Startup,126
+1166,CoreGroup 1166,Netherlands,Financial Services,11-50,33,Referral,2025-06-27,SMB,267
+1167,SwiftDigital 1167,France,Manufacturing,51-200,71,Referral,2024-01-10,Mid Market,958
+1168,CoreGroup 1168,Germany,Manufacturing,1-10,2,LinkedIn,2024-11-11,Startup,100
+1169,NextStudio 1169,Spain,Financial Services,11-50,20,Paid Search,2025-06-25,SMB,492
+1170,NextSolutions 1170,Germany,Education,11-50,38,Referral,2024-02-12,SMB,375
+1171,BrightFlow 1171,Netherlands,Manufacturing,11-50,28,Webinar,2025-09-06,SMB,497
+1172,CoreSystems 1172,Germany,Financial Services,11-50,33,Organic Search,2025-09-25,SMB,529
+1173,UrbanTech 1173,Germany,Software,51-200,72,Paid Search,2024-03-03,Mid Market,1093
+1174,BlueWorks 1174,France,Education,1-10,8,Organic Search,2025-01-25,Startup,207
+1175,CloudGroup 1175,Austria,Healthcare,1-10,5,Organic Search,2024-12-20,Startup,229
+1176,CoreStudio 1176,France,E-commerce,11-50,44,Organic Search,2024-11-02,SMB,253
+1177,SwiftFlow 1177,Italy,E-commerce,11-50,16,Paid Search,2024-01-21,SMB,298
+1178,CloudPartners 1178,United Kingdom,Healthcare,11-50,15,Organic Search,2024-04-12,SMB,416
+1179,BlueWorks 1179,United Kingdom,Financial Services,11-50,33,Referral,2024-12-10,SMB,506
+1180,GreenTech 1180,Germany,E-commerce,51-200,51,Partner,2024-12-10,Mid Market,1120
+1181,BlueDigital 1181,France,Education,51-200,112,LinkedIn,2025-04-10,Mid Market,1541
+1182,BlueSolutions 1182,France,Manufacturing,1-10,5,Paid Search,2024-04-07,Startup,145
+1183,CloudDigital 1183,Germany,Education,1-10,3,Paid Search,2025-05-28,Startup,250
+1184,BrightTech 1184,France,Software,11-50,44,LinkedIn,2024-05-07,SMB,184
+1185,CloudPartners 1185,Spain,Education,201-500,495,Paid Search,2024-02-06,Enterprise,5611
+1186,CloudFlow 1186,Germany,Media,11-50,38,Paid Search,2025-08-22,SMB,327
+1187,GreenPartners 1187,France,Education,1-10,4,Organic Search,2024-01-08,Startup,219
+1188,BrightSystems 1188,Poland,Software,1-10,2,LinkedIn,2024-01-23,Startup,120
+1189,NextFlow 1189,United Kingdom,Professional Services,51-200,73,Referral,2025-06-02,Mid Market,751
+1190,NextSystems 1190,Germany,Education,1-10,6,LinkedIn,2024-11-09,Startup,193
+1191,BrightDigital 1191,France,Professional Services,1-10,5,Partner,2024-02-29,Startup,168
+1192,CoreStudio 1192,Germany,Software,1-10,3,Organic Search,2025-06-18,Startup,230
+1193,CloudLabs 1193,United Kingdom,Manufacturing,1-10,8,LinkedIn,2025-04-21,Startup,156
+1194,SwiftLabs 1194,United Kingdom,Education,51-200,135,LinkedIn,2024-08-19,Mid Market,1468
+1195,NextStudio 1195,France,Media,11-50,30,LinkedIn,2025-08-01,SMB,533
+1196,CoreDigital 1196,United Kingdom,E-commerce,11-50,32,Referral,2024-03-09,SMB,308
+1197,CoreFlow 1197,Germany,Financial Services,11-50,34,Referral,2024-07-15,SMB,413
+1198,CoreStudio 1198,Germany,Manufacturing,11-50,17,Organic Search,2025-05-08,SMB,334
+1199,BlueStudio 1199,United Kingdom,Education,11-50,18,Organic Search,2025-07-22,SMB,281
+1200,CloudWorks 1200,France,Financial Services,1-10,9,Organic Search,2024-02-15,Startup,178
+1201,BlueSolutions 1201,Germany,Healthcare,1-10,6,Paid Search,2025-07-08,Startup,203
+1202,PeakPartners 1202,Germany,E-commerce,11-50,43,Paid Search,2024-10-23,SMB,234
+1203,PeakStudio 1203,United Kingdom,E-commerce,11-50,37,Organic Search,2024-12-23,SMB,301
+1204,CloudLabs 1204,Spain,Manufacturing,11-50,15,Organic Search,2025-05-23,SMB,375
+1205,BluePartners 1205,Germany,Education,1-10,8,Referral,2024-05-26,Startup,226
+1206,SwiftPartners 1206,Germany,E-commerce,1-10,10,Organic Search,2025-02-05,Startup,171
+1207,UrbanSystems 1207,Sweden,E-commerce,1-10,10,Paid Search,2024-01-11,Startup,227
+1208,BrightDigital 1208,United Kingdom,Professional Services,1-10,7,Organic Search,2024-05-05,Startup,155
+1209,BrightLabs 1209,Spain,E-commerce,51-200,198,Referral,2024-06-10,Mid Market,1204
+1210,BrightLabs 1210,Netherlands,E-commerce,11-50,12,Paid Search,2024-07-02,SMB,191
+1211,CoreStudio 1211,United Kingdom,Software,1-10,3,Organic Search,2024-10-02,Startup,248
+1212,CoreSolutions 1212,United Kingdom,Manufacturing,1-10,4,Outbound,2024-07-25,Startup,181
+1213,NextSystems 1213,United Kingdom,Professional Services,11-50,34,Referral,2025-05-27,SMB,320
+1214,BrightDigital 1214,France,Software,1-10,6,Organic Search,2024-08-31,Startup,82
+1215,SwiftTech 1215,Spain,Healthcare,1-10,9,Organic Search,2025-09-07,Startup,224
+1216,NextTech 1216,United Kingdom,Manufacturing,1-10,9,Webinar,2025-04-05,Startup,92
+1217,NovaLabs 1217,Netherlands,Education,1-10,5,Paid Search,2024-04-22,Startup,235
+1218,SwiftWorks 1218,Germany,Healthcare,11-50,41,Organic Search,2024-02-21,SMB,561
+1219,BrightPartners 1219,Germany,Professional Services,51-200,136,Referral,2024-10-01,Mid Market,1617
+1220,NovaSystems 1220,Germany,Healthcare,1-10,10,Referral,2024-09-29,Startup,153
+1221,GreenDigital 1221,Spain,Manufacturing,11-50,26,Webinar,2024-06-19,SMB,577
+1222,NextDigital 1222,Italy,Healthcare,11-50,31,Referral,2024-05-29,SMB,589
+1223,CoreWorks 1223,Sweden,Financial Services,1-10,2,Organic Search,2025-08-07,Startup,138
+1224,BlueSystems 1224,Germany,Healthcare,1-10,5,Webinar,2024-08-14,Startup,235
+1225,GreenLabs 1225,Germany,Professional Services,1-10,8,Paid Search,2024-02-26,Startup,170
+1226,NextLabs 1226,Spain,Education,1-10,7,Webinar,2024-10-06,Startup,136
+1227,PeakWorks 1227,Netherlands,Education,11-50,15,Organic Search,2024-12-23,SMB,505
+1228,BlueTech 1228,Netherlands,Healthcare,1-10,8,Partner,2025-02-24,Startup,128
+1229,CorePartners 1229,Netherlands,Financial Services,1-10,2,LinkedIn,2024-03-20,Startup,238
+1230,PeakPartners 1230,Germany,Financial Services,11-50,18,Organic Search,2024-04-10,SMB,308
+1231,BluePartners 1231,Germany,Software,11-50,11,Paid Search,2025-07-03,SMB,527
+1232,PeakTech 1232,Germany,Media,11-50,14,LinkedIn,2024-08-16,SMB,566
+1233,GreenStudio 1233,United Kingdom,Financial Services,11-50,39,Webinar,2024-09-26,SMB,549
+1234,BlueWorks 1234,France,Media,11-50,48,Webinar,2024-04-01,SMB,572
+1235,NovaFlow 1235,Germany,Education,51-200,191,Partner,2025-08-29,Mid Market,880
+1236,GreenStudio 1236,France,Manufacturing,51-200,153,Partner,2025-08-23,Mid Market,798
+1237,PeakSystems 1237,Sweden,Software,1-10,9,Paid Search,2024-11-16,Startup,240
+1238,BrightPartners 1238,Germany,Financial Services,1-10,2,Paid Search,2024-05-28,Startup,245
+1239,BlueGroup 1239,Austria,Healthcare,51-200,68,Referral,2024-06-18,Mid Market,680
+1240,BrightPartners 1240,Spain,Education,1-10,6,Referral,2025-09-18,Startup,159
+1241,SwiftSystems 1241,United Kingdom,Professional Services,11-50,27,Paid Search,2024-02-02,SMB,583
+1242,CoreWorks 1242,France,E-commerce,51-200,128,Paid Search,2024-11-18,Mid Market,1502
+1243,PeakTech 1243,Austria,Media,1-10,4,Outbound,2024-11-15,Startup,88
+1244,GreenDigital 1244,United Kingdom,Media,1-10,3,Partner,2024-04-12,Startup,228
+1245,NextStudio 1245,Sweden,Manufacturing,11-50,11,Referral,2025-09-25,SMB,366
+1246,NovaLabs 1246,Germany,Financial Services,11-50,26,Referral,2024-03-07,SMB,554
+1247,BlueTech 1247,United Kingdom,Education,11-50,46,Outbound,2024-10-14,SMB,247
+1248,GreenDigital 1248,Austria,Media,11-50,23,Paid Search,2024-08-15,SMB,226
+1249,CloudLabs 1249,Germany,Financial Services,201-500,430,Partner,2024-03-29,Enterprise,4217
+1250,GreenGroup 1250,France,E-commerce,1-10,8,LinkedIn,2024-02-26,Startup,163
+1251,CloudDigital 1251,Netherlands,Media,1-10,10,Referral,2024-06-07,Startup,186
+1252,NextDigital 1252,Spain,Financial Services,1-10,9,Organic Search,2025-08-13,Startup,124
+1253,NextSystems 1253,France,Manufacturing,1-10,2,Organic Search,2025-02-06,Startup,131
+1254,BrightSystems 1254,Germany,E-commerce,51-200,150,LinkedIn,2025-09-10,Mid Market,870
+1255,NovaDigital 1255,Netherlands,E-commerce,51-200,100,Organic Search,2024-03-30,Mid Market,1704
+1256,PeakDigital 1256,Austria,Manufacturing,11-50,26,Referral,2024-09-25,SMB,367
+1257,GreenLabs 1257,France,Media,11-50,12,Organic Search,2024-05-04,SMB,451
+1258,UrbanSolutions 1258,Netherlands,Media,1-10,4,Partner,2024-09-06,Startup,208
+1259,CloudStudio 1259,Germany,Education,51-200,184,Paid Search,2024-07-08,Mid Market,1158
+1260,SwiftWorks 1260,Netherlands,Software,11-50,31,Organic Search,2024-02-17,SMB,264
+1261,NextFlow 1261,Sweden,Media,1-10,9,LinkedIn,2024-06-04,Startup,145
+1262,PeakTech 1262,Spain,Manufacturing,11-50,47,Referral,2025-08-26,SMB,426
+1263,UrbanPartners 1263,Germany,Healthcare,1-10,8,Referral,2024-01-13,Startup,155
+1264,SwiftTech 1264,Italy,Professional Services,1-10,2,Webinar,2025-04-22,Startup,166
+1265,BrightLabs 1265,United Kingdom,Professional Services,11-50,38,Organic Search,2024-01-24,SMB,591
+1266,GreenSystems 1266,United Kingdom,Education,1-10,4,Paid Search,2025-06-09,Startup,109
+1267,NovaDigital 1267,Spain,Professional Services,1-10,8,Paid Search,2024-10-08,Startup,199
+1268,UrbanFlow 1268,Sweden,Financial Services,1-10,3,Organic Search,2025-01-17,Startup,99
+1269,UrbanSystems 1269,Germany,E-commerce,51-200,126,Organic Search,2025-02-26,Mid Market,888
+1270,NextSystems 1270,Italy,Media,201-500,434,Paid Search,2025-07-19,Enterprise,3648
+1271,BlueWorks 1271,Italy,Manufacturing,1-10,9,LinkedIn,2024-11-28,Startup,181
+1272,SwiftGroup 1272,Italy,Education,11-50,19,Partner,2025-07-10,SMB,591
+1273,UrbanSystems 1273,France,Professional Services,1-10,3,Referral,2025-03-29,Startup,222
+1274,CloudFlow 1274,Netherlands,Financial Services,51-200,66,Organic Search,2024-04-29,Mid Market,1349
+1275,CoreGroup 1275,Austria,E-commerce,11-50,40,Referral,2025-09-10,SMB,226
+1276,GreenDigital 1276,Spain,Media,11-50,47,Referral,2025-06-08,SMB,584
+1277,BrightGroup 1277,France,Education,11-50,28,Webinar,2024-11-16,SMB,382
+1278,CloudTech 1278,Germany,Media,201-500,465,LinkedIn,2024-02-01,Enterprise,1914
+1279,BlueGroup 1279,France,Financial Services,1-10,9,Outbound,2024-12-03,Startup,147
+1280,CloudWorks 1280,Italy,Healthcare,51-200,57,LinkedIn,2024-04-06,Mid Market,1698
+1281,SwiftSolutions 1281,United Kingdom,Media,51-200,91,LinkedIn,2024-05-21,Mid Market,853
+1282,CoreFlow 1282,Germany,Healthcare,11-50,39,LinkedIn,2024-02-04,SMB,412
+1283,NovaSolutions 1283,Sweden,E-commerce,51-200,173,Referral,2024-09-12,Mid Market,1354
+1284,PeakLabs 1284,Netherlands,Media,1-10,2,Paid Search,2025-01-30,Startup,147
+1285,BlueLabs 1285,Italy,Financial Services,11-50,47,LinkedIn,2024-01-30,SMB,479
+1286,SwiftWorks 1286,Germany,Software,201-500,307,LinkedIn,2024-03-09,Enterprise,4921
+1287,BlueSystems 1287,Spain,E-commerce,1-10,3,Webinar,2025-09-02,Startup,243
+1288,SwiftGroup 1288,Germany,E-commerce,201-500,466,Organic Search,2025-07-14,Enterprise,4843
+1289,BlueTech 1289,Sweden,Manufacturing,11-50,20,Webinar,2024-01-20,SMB,235
+1290,PeakLabs 1290,United Kingdom,E-commerce,51-200,182,Organic Search,2025-04-14,Mid Market,1078
+1291,GreenSystems 1291,France,Software,1-10,5,LinkedIn,2024-12-08,Startup,200
+1292,BlueTech 1292,United Kingdom,Education,11-50,16,Organic Search,2025-07-24,SMB,192
+1293,BrightLabs 1293,Italy,Software,11-50,29,Organic Search,2024-04-15,SMB,497
+1294,UrbanFlow 1294,United Kingdom,Professional Services,51-200,178,Organic Search,2025-08-07,Mid Market,1749
+1295,GreenSystems 1295,France,Education,1-10,9,Referral,2025-04-26,Startup,163
+1296,PeakGroup 1296,Germany,Media,1-10,9,Paid Search,2024-02-27,Startup,236
+1297,GreenFlow 1297,United Kingdom,Professional Services,51-200,147,LinkedIn,2025-08-10,Mid Market,1053
+1298,UrbanTech 1298,Sweden,Healthcare,1-10,10,Organic Search,2025-09-18,Startup,245
+1299,PeakWorks 1299,Germany,Software,1-10,10,Webinar,2025-08-28,Startup,96
+1300,SwiftPartners 1300,France,Media,11-50,28,Organic Search,2025-05-27,SMB,505
+1301,BluePartners 1301,Germany,E-commerce,51-200,67,Referral,2025-05-10,Mid Market,1550
+1302,BlueSolutions 1302,Italy,Professional Services,11-50,27,Outbound,2024-09-15,SMB,538
+1303,CloudDigital 1303,Austria,Education,1-10,3,Referral,2024-10-27,Startup,157
+1304,CloudLabs 1304,Germany,E-commerce,51-200,122,Referral,2025-01-20,Mid Market,1436
+1305,BlueWorks 1305,France,Software,1-10,7,Paid Search,2025-04-21,Startup,109
+1306,BrightSolutions 1306,Germany,Manufacturing,1-10,7,LinkedIn,2025-07-03,Startup,115
+1307,CorePartners 1307,Germany,Financial Services,1-10,8,Partner,2024-11-01,Startup,91
+1308,BlueWorks 1308,Austria,Education,11-50,35,Organic Search,2025-01-25,SMB,199
+1309,NovaStudio 1309,Germany,Financial Services,1-10,8,Organic Search,2024-06-20,Startup,157
+1310,NextTech 1310,United Kingdom,Media,1-10,6,Outbound,2024-06-02,Startup,206
+1311,CoreSolutions 1311,Germany,E-commerce,1-10,9,Paid Search,2024-09-05,Startup,109
+1312,BrightWorks 1312,Netherlands,Education,51-200,61,Organic Search,2025-04-03,Mid Market,799
+1313,UrbanFlow 1313,Italy,Professional Services,11-50,34,Referral,2025-03-01,SMB,300
+1314,CoreFlow 1314,France,Healthcare,201-500,381,Organic Search,2024-03-13,Enterprise,2911
+1315,CoreWorks 1315,Sweden,Software,1-10,5,Organic Search,2024-11-26,Startup,179
+1316,NextTech 1316,Germany,Media,11-50,24,Organic Search,2024-02-09,SMB,412
+1317,NextSystems 1317,Sweden,Healthcare,11-50,47,Paid Search,2025-08-18,SMB,369
+1318,BlueDigital 1318,Austria,E-commerce,1-10,2,Partner,2024-11-16,Startup,218
+1319,UrbanDigital 1319,Germany,E-commerce,1-10,9,Organic Search,2024-10-29,Startup,187
+1320,SwiftSolutions 1320,France,Financial Services,1-10,5,LinkedIn,2024-10-19,Startup,230
+1321,SwiftFlow 1321,Germany,Manufacturing,11-50,49,LinkedIn,2025-08-19,SMB,560
+1322,SwiftPartners 1322,United Kingdom,Financial Services,11-50,16,Webinar,2025-03-18,SMB,552
+1323,UrbanStudio 1323,United Kingdom,Professional Services,1-10,8,Referral,2025-09-08,Startup,119
+1324,CloudDigital 1324,United Kingdom,Education,51-200,68,Referral,2025-03-17,Mid Market,1449
+1325,CoreWorks 1325,Sweden,Professional Services,11-50,27,Paid Search,2024-09-26,SMB,515
+1326,SwiftDigital 1326,Spain,Software,11-50,31,Partner,2024-04-05,SMB,230
+1327,CloudSystems 1327,Sweden,Financial Services,51-200,113,Partner,2025-02-16,Mid Market,1602
+1328,SwiftTech 1328,Spain,Financial Services,1-10,7,Partner,2024-08-09,Startup,237
+1329,CoreTech 1329,Germany,E-commerce,1-10,7,Partner,2024-07-09,Startup,184
+1330,BrightGroup 1330,France,E-commerce,1-10,5,Referral,2024-07-19,Startup,151
+1331,BrightSolutions 1331,Germany,Media,11-50,17,Organic Search,2024-08-24,SMB,196
+1332,NextDigital 1332,Germany,Media,1-10,8,Organic Search,2025-03-25,Startup,174
+1333,PeakGroup 1333,Germany,Financial Services,201-500,457,Webinar,2025-01-23,Enterprise,3579
+1334,BlueStudio 1334,Italy,Professional Services,1-10,8,Outbound,2024-01-30,Startup,193
+1335,GreenLabs 1335,United Kingdom,Software,51-200,199,Organic Search,2025-02-03,Mid Market,1510
+1336,PeakGroup 1336,Germany,Education,1-10,5,Referral,2024-09-03,Startup,140
+1337,BrightGroup 1337,Germany,Manufacturing,1-10,7,Organic Search,2025-08-12,Startup,172
+1338,SwiftDigital 1338,United Kingdom,Manufacturing,11-50,16,Partner,2024-08-05,SMB,230
+1339,BlueFlow 1339,Italy,E-commerce,1-10,5,LinkedIn,2025-07-26,Startup,174
+1340,PeakWorks 1340,Austria,Financial Services,1-10,7,Organic Search,2025-07-22,Startup,219
+1341,UrbanStudio 1341,Germany,Professional Services,1-10,3,Paid Search,2024-03-18,Startup,245
+1342,CoreSystems 1342,Poland,Manufacturing,500+,970,LinkedIn,2025-05-23,Enterprise,4738
+1343,UrbanWorks 1343,France,Financial Services,1-10,8,Referral,2024-06-18,Startup,95
+1344,SwiftStudio 1344,Poland,Manufacturing,51-200,53,Organic Search,2024-01-02,Mid Market,1415
+1345,BlueDigital 1345,Spain,Software,1-10,10,Partner,2024-06-17,Startup,150
+1346,UrbanSystems 1346,United Kingdom,Financial Services,51-200,171,Paid Search,2024-10-02,Mid Market,988
+1347,CoreSolutions 1347,United Kingdom,Media,1-10,2,Outbound,2024-03-03,Startup,111
+1348,PeakFlow 1348,United Kingdom,Manufacturing,11-50,34,Organic Search,2024-05-30,SMB,412
+1349,BrightLabs 1349,Germany,Education,1-10,4,Referral,2024-08-01,Startup,103
+1350,GreenSolutions 1350,Italy,Software,51-200,52,LinkedIn,2024-08-26,Mid Market,1034
+1351,PeakDigital 1351,Germany,Manufacturing,11-50,46,Outbound,2025-02-12,SMB,508
+1352,SwiftGroup 1352,Germany,E-commerce,51-200,75,Paid Search,2025-01-13,Mid Market,643
+1353,PeakSolutions 1353,Germany,E-commerce,11-50,44,Referral,2025-06-18,SMB,205
+1354,GreenFlow 1354,Netherlands,E-commerce,51-200,135,LinkedIn,2025-01-06,Mid Market,1283
+1355,BlueDigital 1355,Germany,Healthcare,11-50,50,Paid Search,2025-08-13,SMB,304
+1356,CoreTech 1356,Germany,Education,11-50,50,Outbound,2024-07-29,SMB,244
+1357,BlueDigital 1357,Italy,Software,1-10,4,Organic Search,2024-08-10,Startup,224
+1358,SwiftStudio 1358,United Kingdom,Financial Services,1-10,2,Outbound,2025-07-31,Startup,132
+1359,CoreWorks 1359,France,Education,11-50,16,Referral,2025-04-25,SMB,215
+1360,NextGroup 1360,Spain,Education,1-10,8,LinkedIn,2024-01-15,Startup,221
+1361,PeakPartners 1361,France,Manufacturing,1-10,10,Outbound,2025-03-23,Startup,133
+1362,PeakFlow 1362,United Kingdom,Healthcare,11-50,14,Referral,2024-11-22,SMB,480
+1363,NovaStudio 1363,Italy,Healthcare,1-10,8,Organic Search,2024-12-03,Startup,135
+1364,BrightFlow 1364,United Kingdom,Professional Services,1-10,3,Paid Search,2025-05-03,Startup,139
+1365,NovaWorks 1365,Germany,Media,1-10,5,Partner,2024-02-15,Startup,164
+1366,NextLabs 1366,Italy,Professional Services,51-200,189,Partner,2024-07-07,Mid Market,902
+1367,NextLabs 1367,Netherlands,Media,1-10,8,Referral,2024-12-30,Startup,232
+1368,BrightTech 1368,France,Professional Services,51-200,90,LinkedIn,2025-05-17,Mid Market,605
+1369,PeakFlow 1369,United Kingdom,Manufacturing,1-10,6,Referral,2025-05-22,Startup,150
+1370,SwiftStudio 1370,United Kingdom,Professional Services,201-500,287,Paid Search,2025-01-14,Enterprise,2985
+1371,PeakPartners 1371,France,Manufacturing,1-10,4,Paid Search,2024-07-19,Startup,113
+1372,NovaPartners 1372,Germany,Professional Services,201-500,234,Paid Search,2024-02-19,Enterprise,3853
+1373,GreenSolutions 1373,Germany,Software,11-50,46,Referral,2024-03-18,SMB,588
+1374,PeakSystems 1374,Netherlands,Healthcare,11-50,47,Referral,2025-02-11,SMB,269
+1375,PeakPartners 1375,France,Education,51-200,167,LinkedIn,2024-11-19,Mid Market,825
+1376,CoreFlow 1376,Sweden,Financial Services,11-50,19,Organic Search,2024-11-23,SMB,518
+1377,PeakLabs 1377,United Kingdom,Financial Services,11-50,21,Organic Search,2025-02-26,SMB,193
+1378,GreenSolutions 1378,United Kingdom,Education,11-50,49,LinkedIn,2024-01-01,SMB,247
+1379,BrightDigital 1379,Italy,Media,1-10,6,Referral,2025-02-27,Startup,83
+1380,BrightGroup 1380,Spain,Media,51-200,118,Referral,2024-02-01,Mid Market,1333
+1381,GreenSolutions 1381,United Kingdom,Professional Services,1-10,10,Organic Search,2025-06-27,Startup,140
+1382,NovaSolutions 1382,Germany,E-commerce,1-10,5,LinkedIn,2024-05-10,Startup,230
+1383,NovaTech 1383,United Kingdom,E-commerce,500+,1024,Organic Search,2024-02-17,Enterprise,4452
+1384,PeakWorks 1384,Italy,Financial Services,1-10,10,LinkedIn,2024-11-16,Startup,84
+1385,BlueSystems 1385,France,Financial Services,51-200,129,Paid Search,2024-10-11,Mid Market,956
+1386,CorePartners 1386,Germany,Software,11-50,13,Referral,2025-09-29,SMB,315
+1387,UrbanSystems 1387,United Kingdom,Software,1-10,4,Webinar,2025-06-02,Startup,93
+1388,PeakSolutions 1388,France,Manufacturing,51-200,54,Paid Search,2024-08-22,Mid Market,859
+1389,CloudFlow 1389,United Kingdom,E-commerce,1-10,4,LinkedIn,2025-02-15,Startup,187
+1390,CoreDigital 1390,Germany,Healthcare,1-10,8,Organic Search,2024-07-29,Startup,214
+1391,CloudGroup 1391,Germany,Education,51-200,161,Referral,2025-08-15,Mid Market,832
+1392,BrightStudio 1392,Germany,Financial Services,11-50,32,Referral,2024-09-15,SMB,561
+1393,SwiftWorks 1393,Germany,Manufacturing,1-10,4,LinkedIn,2025-02-23,Startup,96
+1394,GreenDigital 1394,Poland,Software,1-10,10,LinkedIn,2025-08-21,Startup,201
+1395,SwiftFlow 1395,Germany,E-commerce,11-50,15,Paid Search,2024-07-06,SMB,409
+1396,PeakDigital 1396,Germany,Software,1-10,8,Webinar,2024-04-01,Startup,172
+1397,BlueTech 1397,United Kingdom,Financial Services,11-50,47,Organic Search,2024-08-17,SMB,442
+1398,CoreSolutions 1398,Germany,Professional Services,1-10,9,LinkedIn,2024-01-08,Startup,231
+1399,GreenSolutions 1399,United Kingdom,Manufacturing,11-50,48,Webinar,2025-09-11,SMB,235
+1400,UrbanFlow 1400,United Kingdom,Education,11-50,48,LinkedIn,2025-06-14,SMB,411
+1401,CoreSolutions 1401,Italy,Financial Services,11-50,31,Organic Search,2024-01-06,SMB,437
+1402,NextWorks 1402,France,Media,11-50,37,Organic Search,2025-02-16,SMB,293
+1403,GreenWorks 1403,United Kingdom,Media,51-200,187,Partner,2024-02-16,Mid Market,688
+1404,BlueStudio 1404,Netherlands,Education,11-50,15,Partner,2024-12-09,SMB,552
+1405,BlueLabs 1405,Italy,Financial Services,1-10,3,Organic Search,2025-06-14,Startup,248
+1406,SwiftPartners 1406,United Kingdom,Manufacturing,51-200,66,Referral,2025-02-17,Mid Market,1667
+1407,NextWorks 1407,Netherlands,Media,201-500,328,Organic Search,2024-10-31,Enterprise,4270
+1408,GreenDigital 1408,United Kingdom,Manufacturing,51-200,186,Organic Search,2024-01-31,Mid Market,1538
+1409,CoreFlow 1409,Germany,Software,1-10,5,Organic Search,2025-09-27,Startup,244
+1410,CloudStudio 1410,Germany,E-commerce,500+,1496,Referral,2024-11-19,Enterprise,2055
+1411,SwiftSolutions 1411,Germany,Media,201-500,384,Partner,2024-01-22,Enterprise,2298
+1412,NextDigital 1412,Germany,Software,1-10,6,Outbound,2024-08-08,Startup,202
+1413,NextWorks 1413,Austria,Healthcare,1-10,9,Paid Search,2025-06-27,Startup,182
+1414,NovaPartners 1414,Netherlands,E-commerce,1-10,8,Organic Search,2025-07-02,Startup,189
+1415,NovaPartners 1415,Italy,Healthcare,11-50,30,LinkedIn,2024-05-06,SMB,531
+1416,CoreWorks 1416,United Kingdom,Education,1-10,2,Organic Search,2025-08-08,Startup,107
+1417,BlueSystems 1417,Netherlands,Manufacturing,11-50,39,LinkedIn,2024-03-04,SMB,431
+1418,PeakGroup 1418,Germany,Manufacturing,11-50,50,Partner,2024-10-22,SMB,544
+1419,PeakSolutions 1419,Spain,Manufacturing,1-10,3,Referral,2024-05-15,Startup,193
+1420,UrbanWorks 1420,Spain,Professional Services,51-200,102,Webinar,2024-07-21,Mid Market,750
+1421,SwiftWorks 1421,Netherlands,Media,500+,882,Outbound,2025-03-10,Enterprise,2461
+1422,SwiftStudio 1422,Germany,Media,11-50,16,LinkedIn,2024-01-31,SMB,344
+1423,SwiftGroup 1423,United Kingdom,Healthcare,11-50,12,Paid Search,2024-03-11,SMB,491
+1424,PeakStudio 1424,Austria,Media,11-50,45,Organic Search,2024-09-05,SMB,255
+1425,CoreStudio 1425,Netherlands,Media,51-200,127,Partner,2024-10-06,Mid Market,734
+1426,PeakFlow 1426,United Kingdom,Media,51-200,164,Referral,2024-06-19,Mid Market,858
+1427,GreenFlow 1427,Netherlands,Media,500+,595,Referral,2024-08-10,Enterprise,4052
+1428,NovaGroup 1428,Spain,Professional Services,1-10,3,LinkedIn,2025-02-01,Startup,239
+1429,BluePartners 1429,Austria,Healthcare,1-10,9,Paid Search,2024-03-06,Startup,242
+1430,PeakSolutions 1430,Austria,Healthcare,11-50,15,Organic Search,2025-01-29,SMB,479
+1431,NextLabs 1431,Germany,Software,51-200,125,Partner,2024-07-16,Mid Market,1723
+1432,SwiftLabs 1432,Germany,Healthcare,1-10,10,Referral,2024-12-14,Startup,163
+1433,GreenFlow 1433,Germany,Financial Services,1-10,2,Organic Search,2024-10-12,Startup,177
+1434,NextWorks 1434,Germany,E-commerce,1-10,9,Referral,2025-02-20,Startup,232
+1435,CloudWorks 1435,France,E-commerce,1-10,4,Organic Search,2024-08-14,Startup,215
+1436,PeakTech 1436,United Kingdom,Software,1-10,4,Paid Search,2024-07-02,Startup,155
+1437,CloudSystems 1437,Germany,Software,1-10,7,LinkedIn,2024-02-28,Startup,196
+1438,CloudSystems 1438,France,Media,1-10,5,Partner,2024-09-03,Startup,209
+1439,NextWorks 1439,Germany,E-commerce,11-50,36,Organic Search,2024-04-20,SMB,489
+1440,BlueLabs 1440,United Kingdom,Healthcare,11-50,26,Organic Search,2024-02-21,SMB,400
+1441,BrightTech 1441,Germany,E-commerce,11-50,46,Organic Search,2024-10-03,SMB,230
+1442,CoreFlow 1442,Germany,Professional Services,201-500,230,LinkedIn,2024-08-30,Enterprise,2737
+1443,SwiftSystems 1443,Germany,Education,11-50,33,Organic Search,2024-09-20,SMB,515
+1444,NovaLabs 1444,Sweden,Financial Services,1-10,3,Organic Search,2025-02-24,Startup,246
+1445,PeakPartners 1445,United Kingdom,E-commerce,500+,1041,Referral,2024-07-20,Enterprise,3561
+1446,BrightStudio 1446,France,Financial Services,51-200,153,Organic Search,2024-05-12,Mid Market,1480
+1447,UrbanWorks 1447,Netherlands,Manufacturing,1-10,6,Partner,2025-01-12,Startup,195
+1448,BlueWorks 1448,United Kingdom,Education,11-50,42,Organic Search,2025-05-16,SMB,296
+1449,NovaStudio 1449,Italy,Media,1-10,2,LinkedIn,2024-06-30,Startup,185
+1450,GreenPartners 1450,France,Software,1-10,7,Referral,2024-03-19,Startup,166
+1451,NovaStudio 1451,Germany,E-commerce,1-10,8,Referral,2025-05-17,Startup,196
+1452,GreenStudio 1452,Spain,Manufacturing,11-50,34,LinkedIn,2025-08-04,SMB,384
+1453,PeakSystems 1453,Germany,Professional Services,11-50,15,Organic Search,2024-11-05,SMB,392
+1454,SwiftStudio 1454,Germany,Financial Services,1-10,9,Organic Search,2025-09-18,Startup,104
+1455,BrightWorks 1455,Germany,Software,1-10,3,Referral,2024-12-23,Startup,160
+1456,UrbanWorks 1456,Italy,Education,1-10,9,Referral,2024-04-01,Startup,189
+1457,NextDigital 1457,United Kingdom,E-commerce,1-10,4,Organic Search,2024-08-24,Startup,160
+1458,PeakPartners 1458,Germany,Software,11-50,26,LinkedIn,2025-04-28,SMB,520
+1459,BrightSolutions 1459,Germany,Professional Services,51-200,186,Paid Search,2024-02-12,Mid Market,1122
+1460,UrbanFlow 1460,France,Manufacturing,11-50,50,Partner,2025-03-17,SMB,371
+1461,NovaWorks 1461,Germany,Professional Services,51-200,123,Organic Search,2025-08-19,Mid Market,912
+1462,PeakTech 1462,Germany,Education,1-10,6,Organic Search,2025-04-06,Startup,201
+1463,CloudDigital 1463,Austria,Education,201-500,340,Outbound,2024-11-30,Enterprise,2349
+1464,BlueTech 1464,Poland,E-commerce,11-50,20,Webinar,2024-07-06,SMB,226
+1465,SwiftTech 1465,France,Media,1-10,10,LinkedIn,2025-01-29,Startup,101
+1466,SwiftPartners 1466,Poland,Healthcare,1-10,6,Paid Search,2024-05-28,Startup,103
+1467,CloudSolutions 1467,France,E-commerce,11-50,43,Organic Search,2024-11-22,SMB,401
+1468,NovaTech 1468,United Kingdom,Healthcare,51-200,199,Organic Search,2025-04-12,Mid Market,797
+1469,NextFlow 1469,France,Education,1-10,6,LinkedIn,2025-05-05,Startup,175
+1470,BrightLabs 1470,Germany,Education,1-10,7,Partner,2025-01-02,Startup,113
+1471,BluePartners 1471,Germany,Media,1-10,8,Paid Search,2025-09-02,Startup,222
+1472,GreenTech 1472,Poland,Media,51-200,95,Outbound,2025-04-22,Mid Market,722
+1473,NovaGroup 1473,Germany,E-commerce,51-200,163,Outbound,2024-11-23,Mid Market,1750
+1474,GreenGroup 1474,Germany,Software,51-200,57,Referral,2024-12-08,Mid Market,1750
+1475,UrbanWorks 1475,United Kingdom,Media,11-50,22,Referral,2024-03-05,SMB,348
+1476,SwiftSolutions 1476,Germany,Software,1-10,6,Organic Search,2024-02-14,Startup,111
+1477,CoreTech 1477,United Kingdom,Professional Services,11-50,42,Outbound,2025-03-09,SMB,390
+1478,BrightTech 1478,Germany,Professional Services,11-50,45,Organic Search,2025-04-20,SMB,361
+1479,UrbanLabs 1479,Austria,Software,1-10,9,Referral,2024-08-16,Startup,250
+1480,CloudTech 1480,France,Media,51-200,200,Partner,2025-01-05,Mid Market,1466
+1481,CorePartners 1481,Netherlands,Healthcare,11-50,33,Organic Search,2025-07-26,SMB,549
+1482,NovaDigital 1482,Italy,E-commerce,201-500,255,Referral,2025-07-04,Enterprise,2221
+1483,CoreGroup 1483,Netherlands,Education,201-500,483,Organic Search,2024-04-07,Enterprise,4156
+1484,PeakPartners 1484,Poland,Manufacturing,1-10,9,Partner,2025-04-26,Startup,233
+1485,UrbanDigital 1485,France,Education,500+,1116,Partner,2025-08-02,Enterprise,4359
+1486,NextStudio 1486,Germany,Media,1-10,2,Partner,2025-04-23,Startup,170
+1487,NovaSolutions 1487,France,E-commerce,1-10,5,Organic Search,2025-01-24,Startup,106
+1488,SwiftDigital 1488,Germany,E-commerce,1-10,8,Outbound,2024-05-11,Startup,227
+1489,SwiftDigital 1489,Netherlands,Education,11-50,32,Paid Search,2024-10-03,SMB,439
+1490,BlueStudio 1490,Germany,Healthcare,1-10,5,Organic Search,2024-02-02,Startup,134
+1491,PeakFlow 1491,Germany,E-commerce,1-10,7,Partner,2025-01-04,Startup,119
+1492,CloudFlow 1492,United Kingdom,Financial Services,51-200,83,Webinar,2025-06-28,Mid Market,1587
+1493,PeakLabs 1493,Germany,Media,1-10,4,LinkedIn,2025-03-21,Startup,137
+1494,PeakDigital 1494,Italy,Education,1-10,5,Organic Search,2024-08-10,Startup,107
+1495,GreenLabs 1495,Netherlands,Healthcare,51-200,141,Paid Search,2024-12-10,Mid Market,1317
+1496,UrbanLabs 1496,United Kingdom,E-commerce,1-10,9,Outbound,2024-06-14,Startup,222
+1497,BlueStudio 1497,France,Healthcare,51-200,94,Paid Search,2025-05-03,Mid Market,1352
+1498,SwiftGroup 1498,Germany,Financial Services,11-50,48,Referral,2024-05-16,SMB,238
+1499,BlueStudio 1499,United Kingdom,Healthcare,1-10,9,Referral,2024-12-17,Startup,151
+1500,NovaLabs 1500,Poland,Education,500+,1464,Referral,2024-04-17,Enterprise,3652
+1501,CloudStudio 1501,Germany,Manufacturing,1-10,3,Organic Search,2025-09-14,Startup,189
+1502,CoreTech 1502,Austria,Manufacturing,51-200,140,Partner,2024-03-18,Mid Market,1748
+1503,UrbanLabs 1503,Sweden,Software,1-10,7,Referral,2024-11-28,Startup,239
+1504,PeakTech 1504,France,Education,51-200,133,Webinar,2024-11-11,Mid Market,1740
+1505,CoreFlow 1505,Austria,Financial Services,201-500,489,Paid Search,2024-09-19,Enterprise,2015
+1506,GreenLabs 1506,Germany,E-commerce,1-10,6,Referral,2024-11-20,Startup,235
+1507,BlueSystems 1507,Germany,Manufacturing,11-50,34,Organic Search,2025-05-09,SMB,516
+1508,NextTech 1508,Germany,Healthcare,1-10,9,Organic Search,2024-03-15,Startup,148
+1509,SwiftFlow 1509,Germany,Media,1-10,2,LinkedIn,2025-07-04,Startup,87
+1510,BrightTech 1510,Spain,Software,51-200,178,Partner,2025-03-30,Mid Market,969
+1511,GreenSolutions 1511,United Kingdom,Manufacturing,51-200,72,Paid Search,2024-11-12,Mid Market,1159
+1512,SwiftSystems 1512,Germany,Manufacturing,11-50,30,Organic Search,2025-05-28,SMB,539
+1513,NextGroup 1513,Netherlands,E-commerce,11-50,18,Organic Search,2024-03-25,SMB,570
+1514,BlueTech 1514,United Kingdom,Education,51-200,79,Referral,2025-04-09,Mid Market,1232
+1515,SwiftPartners 1515,Netherlands,Financial Services,201-500,406,Partner,2025-02-13,Enterprise,4583
+1516,CloudPartners 1516,France,Manufacturing,11-50,20,Organic Search,2025-06-15,SMB,359
+1517,CloudStudio 1517,Germany,Manufacturing,51-200,86,Organic Search,2025-03-18,Mid Market,612
+1518,SwiftTech 1518,Germany,Education,51-200,56,Organic Search,2024-01-21,Mid Market,971
+1519,NextPartners 1519,United Kingdom,Healthcare,1-10,3,LinkedIn,2024-09-16,Startup,116
+1520,UrbanFlow 1520,France,E-commerce,11-50,31,Organic Search,2025-03-23,SMB,469
+1521,UrbanTech 1521,Sweden,Education,1-10,4,Webinar,2024-07-19,Startup,248
+1522,GreenGroup 1522,Spain,Healthcare,11-50,19,Organic Search,2024-03-19,SMB,385
+1523,NovaStudio 1523,Germany,Financial Services,1-10,5,Organic Search,2024-07-06,Startup,97
+1524,NovaSystems 1524,Sweden,Education,11-50,15,Paid Search,2024-02-24,SMB,252
+1525,NextDigital 1525,Spain,Professional Services,1-10,2,Paid Search,2024-09-28,Startup,242
+1526,NovaSystems 1526,United Kingdom,Manufacturing,1-10,5,Paid Search,2025-03-27,Startup,87
+1527,SwiftFlow 1527,Germany,Education,1-10,5,Webinar,2024-03-11,Startup,103
+1528,PeakSolutions 1528,Netherlands,Professional Services,1-10,4,Webinar,2024-02-14,Startup,215
+1529,NovaLabs 1529,Germany,Education,1-10,5,Organic Search,2025-09-04,Startup,135
+1530,NovaFlow 1530,Austria,Manufacturing,11-50,36,Organic Search,2025-04-19,SMB,372
+1531,NovaStudio 1531,Germany,E-commerce,51-200,138,LinkedIn,2024-02-14,Mid Market,1459
+1532,BrightTech 1532,Germany,E-commerce,1-10,6,Paid Search,2024-10-23,Startup,196
+1533,CloudTech 1533,Poland,Professional Services,11-50,43,Paid Search,2024-11-16,SMB,354
+1534,NovaDigital 1534,United Kingdom,Education,1-10,10,Referral,2024-11-18,Startup,120
+1535,CloudFlow 1535,Germany,Software,1-10,4,Webinar,2024-03-12,Startup,174
+1536,BluePartners 1536,Germany,Education,1-10,8,Referral,2024-06-05,Startup,159
+1537,PeakSystems 1537,Poland,Financial Services,1-10,6,Paid Search,2024-06-08,Startup,163
+1538,GreenTech 1538,United Kingdom,E-commerce,11-50,24,Organic Search,2025-08-07,SMB,577
+1539,CorePartners 1539,Germany,Education,1-10,8,LinkedIn,2024-06-30,Startup,225
+1540,GreenDigital 1540,Germany,Education,201-500,331,Referral,2025-04-27,Enterprise,2495
+1541,SwiftStudio 1541,Germany,Media,51-200,76,Outbound,2024-02-18,Mid Market,707
+1542,NovaFlow 1542,Spain,E-commerce,11-50,21,Organic Search,2025-09-16,SMB,259
+1543,NovaLabs 1543,Germany,Media,1-10,3,Organic Search,2025-07-20,Startup,120
+1544,BlueDigital 1544,France,Professional Services,11-50,40,LinkedIn,2024-01-06,SMB,566
+1545,GreenFlow 1545,Poland,Software,11-50,46,Organic Search,2025-03-21,SMB,496
+1546,NovaSystems 1546,Germany,Software,1-10,2,Organic Search,2024-04-26,Startup,92
+1547,BluePartners 1547,United Kingdom,Healthcare,1-10,6,Organic Search,2024-03-31,Startup,100
+1548,NovaSolutions 1548,Germany,Healthcare,11-50,17,Outbound,2025-02-25,SMB,319
+1549,BlueFlow 1549,Spain,Software,1-10,7,Referral,2024-07-21,Startup,193
+1550,SwiftTech 1550,France,Media,1-10,2,Organic Search,2025-05-18,Startup,249
+1551,BrightWorks 1551,Germany,Software,51-200,81,Organic Search,2024-09-05,Mid Market,1468
+1552,UrbanDigital 1552,Italy,Manufacturing,11-50,15,Partner,2025-04-25,SMB,428
+1553,BrightFlow 1553,Germany,Education,11-50,45,LinkedIn,2024-02-27,SMB,490
+1554,UrbanTech 1554,Netherlands,Professional Services,1-10,9,Referral,2024-12-12,Startup,193
+1555,UrbanFlow 1555,Germany,E-commerce,11-50,14,Paid Search,2025-04-16,SMB,392
+1556,GreenDigital 1556,France,Healthcare,51-200,171,Organic Search,2025-09-14,Mid Market,1159
+1557,GreenLabs 1557,France,Healthcare,11-50,36,Organic Search,2024-05-18,SMB,290
+1558,CorePartners 1558,Germany,Financial Services,11-50,23,Organic Search,2025-02-03,SMB,566
+1559,BlueDigital 1559,United Kingdom,Software,1-10,6,Organic Search,2025-03-05,Startup,211
+1560,UrbanDigital 1560,France,Education,51-200,96,Organic Search,2024-06-19,Mid Market,833
+1561,CloudLabs 1561,France,Manufacturing,11-50,34,Paid Search,2025-03-27,SMB,356
+1562,UrbanDigital 1562,France,Education,201-500,367,Partner,2024-12-13,Enterprise,5321
+1563,UrbanWorks 1563,France,Education,11-50,37,Outbound,2024-07-29,SMB,236
+1564,BlueSystems 1564,Netherlands,Software,51-200,149,Referral,2025-06-15,Mid Market,1180
+1565,SwiftTech 1565,United Kingdom,Media,51-200,85,Referral,2025-07-25,Mid Market,1596
+1566,SwiftSolutions 1566,Sweden,Professional Services,51-200,124,Organic Search,2025-06-01,Mid Market,1679
+1567,CoreStudio 1567,Germany,Education,11-50,40,Webinar,2024-06-22,SMB,521
+1568,CoreSolutions 1568,Germany,Professional Services,11-50,13,Organic Search,2025-02-03,SMB,337
+1569,CoreLabs 1569,Sweden,Financial Services,11-50,11,Referral,2025-07-18,SMB,203
+1570,NextSolutions 1570,Germany,Healthcare,51-200,110,Paid Search,2024-05-13,Mid Market,1051
+1571,UrbanFlow 1571,Italy,Healthcare,51-200,90,Referral,2025-04-14,Mid Market,1409
+1572,NovaLabs 1572,Poland,Healthcare,11-50,21,LinkedIn,2024-10-07,SMB,486
+1573,SwiftDigital 1573,France,Professional Services,1-10,4,Organic Search,2025-07-27,Startup,94
+1574,UrbanGroup 1574,United Kingdom,E-commerce,1-10,2,Organic Search,2025-03-03,Startup,81
+1575,GreenDigital 1575,Germany,Media,500+,1209,Webinar,2024-12-23,Enterprise,3474
+1576,PeakTech 1576,United Kingdom,Financial Services,11-50,14,Paid Search,2024-03-29,SMB,334
+1577,NovaSystems 1577,Italy,Healthcare,51-200,167,Paid Search,2025-04-13,Mid Market,1032
+1578,GreenLabs 1578,United Kingdom,Media,11-50,14,Referral,2025-01-25,SMB,572
+1579,SwiftTech 1579,Germany,Manufacturing,1-10,6,Partner,2025-03-18,Startup,115
+1580,CoreFlow 1580,Germany,Healthcare,1-10,9,Referral,2024-09-12,Startup,145
+1581,NovaLabs 1581,Netherlands,Education,11-50,49,Webinar,2024-03-27,SMB,328
+1582,NovaFlow 1582,Germany,E-commerce,1-10,10,Paid Search,2024-09-21,Startup,163
+1583,BrightGroup 1583,France,Healthcare,11-50,13,Organic Search,2024-08-21,SMB,241
+1584,NovaGroup 1584,Spain,E-commerce,1-10,3,Paid Search,2024-04-10,Startup,81
+1585,PeakWorks 1585,Germany,Manufacturing,11-50,18,Referral,2025-02-04,SMB,434
+1586,PeakFlow 1586,United Kingdom,Media,1-10,4,Referral,2024-03-14,Startup,190
+1587,SwiftWorks 1587,France,Financial Services,11-50,23,Referral,2025-05-12,SMB,269
+1588,CloudGroup 1588,Sweden,E-commerce,1-10,9,Organic Search,2025-03-08,Startup,113
+1589,NovaLabs 1589,Germany,Financial Services,11-50,23,Organic Search,2024-01-05,SMB,374
+1590,BrightPartners 1590,Germany,Media,51-200,83,Organic Search,2024-08-10,Mid Market,1690
+1591,UrbanPartners 1591,Sweden,Software,11-50,38,Organic Search,2025-06-11,SMB,540
+1592,NextLabs 1592,Germany,Media,11-50,36,Partner,2024-03-21,SMB,297
+1593,BrightFlow 1593,France,E-commerce,1-10,6,LinkedIn,2024-07-16,Startup,208
+1594,BrightPartners 1594,Spain,Media,1-10,2,Partner,2024-12-16,Startup,223
+1595,NextTech 1595,Sweden,Media,1-10,10,LinkedIn,2024-12-30,Startup,170
+1596,GreenStudio 1596,Austria,E-commerce,51-200,85,Organic Search,2025-02-27,Mid Market,747
+1597,CoreStudio 1597,United Kingdom,Financial Services,11-50,36,Paid Search,2024-09-19,SMB,383
+1598,CoreTech 1598,France,Healthcare,201-500,297,Referral,2024-05-25,Enterprise,2146
+1599,BlueStudio 1599,Germany,E-commerce,1-10,2,Webinar,2025-07-01,Startup,191
+1600,CloudFlow 1600,Poland,Financial Services,51-200,143,Referral,2024-10-29,Mid Market,638
+1601,PeakSystems 1601,France,Healthcare,1-10,6,Organic Search,2024-09-06,Startup,197
+1602,NovaTech 1602,United Kingdom,Software,1-10,2,Referral,2024-11-19,Startup,99
+1603,NextFlow 1603,Germany,Manufacturing,11-50,25,Webinar,2024-08-02,SMB,340
+1604,NextFlow 1604,Germany,Media,11-50,11,Referral,2025-01-22,SMB,474
+1605,CoreFlow 1605,Germany,Education,51-200,67,Organic Search,2024-11-03,Mid Market,1479
+1606,UrbanFlow 1606,Austria,Education,51-200,55,Partner,2024-11-23,Mid Market,1774
+1607,NovaSolutions 1607,Spain,Software,11-50,22,Partner,2024-07-28,SMB,387
+1608,NovaStudio 1608,United Kingdom,Professional Services,51-200,85,Paid Search,2025-03-24,Mid Market,1455
+1609,NextWorks 1609,United Kingdom,Professional Services,1-10,4,Paid Search,2025-03-03,Startup,154
+1610,BrightSolutions 1610,Spain,Healthcare,1-10,9,Paid Search,2024-11-12,Startup,109
+1611,GreenGroup 1611,Germany,Healthcare,11-50,15,Organic Search,2025-03-19,SMB,387
+1612,UrbanDigital 1612,United Kingdom,Financial Services,11-50,14,Organic Search,2024-11-27,SMB,190
+1613,CoreGroup 1613,Germany,Healthcare,11-50,41,Paid Search,2024-11-24,SMB,346
+1614,UrbanGroup 1614,Austria,Financial Services,11-50,48,LinkedIn,2024-06-13,SMB,267
+1615,NextDigital 1615,Germany,Professional Services,1-10,4,Outbound,2025-06-23,Startup,238
+1616,CoreFlow 1616,Germany,Media,51-200,72,Referral,2024-03-06,Mid Market,1542
+1617,CoreSystems 1617,Germany,Healthcare,11-50,14,Organic Search,2025-03-23,SMB,533
+1618,CoreLabs 1618,United Kingdom,Manufacturing,1-10,4,Organic Search,2024-08-03,Startup,172
+1619,BrightGroup 1619,United Kingdom,Software,201-500,464,LinkedIn,2024-08-29,Enterprise,2521
+1620,NovaPartners 1620,Germany,E-commerce,1-10,10,Paid Search,2025-02-25,Startup,191
+1621,PeakSystems 1621,United Kingdom,Financial Services,11-50,13,Organic Search,2024-11-15,SMB,234
+1622,NextDigital 1622,United Kingdom,Manufacturing,1-10,10,Outbound,2024-11-15,Startup,142
+1623,CloudStudio 1623,Germany,Professional Services,51-200,54,Organic Search,2024-09-17,Mid Market,1492
+1624,NextSystems 1624,United Kingdom,Healthcare,11-50,33,Organic Search,2024-05-04,SMB,481
+1625,CloudFlow 1625,Netherlands,E-commerce,11-50,18,Partner,2024-02-18,SMB,385
+1626,NextDigital 1626,Sweden,E-commerce,1-10,7,Organic Search,2024-10-29,Startup,214
+1627,GreenPartners 1627,Germany,Healthcare,11-50,44,Referral,2024-08-03,SMB,220
+1628,PeakPartners 1628,Germany,Healthcare,11-50,18,Paid Search,2025-05-22,SMB,382
+1629,BlueDigital 1629,United Kingdom,Healthcare,11-50,42,Webinar,2025-05-31,SMB,338
+1630,BrightGroup 1630,France,Media,1-10,8,Referral,2024-04-16,Startup,166
+1631,CoreWorks 1631,Netherlands,Manufacturing,1-10,9,Referral,2024-01-19,Startup,136
+1632,NextStudio 1632,Austria,E-commerce,1-10,10,Referral,2024-09-11,Startup,165
+1633,NovaFlow 1633,United Kingdom,Media,11-50,29,Referral,2024-07-04,SMB,578
+1634,PeakFlow 1634,Germany,Financial Services,11-50,32,Organic Search,2025-03-03,SMB,266
+1635,BrightWorks 1635,Italy,E-commerce,51-200,77,Organic Search,2024-10-11,Mid Market,756
+1636,NextSystems 1636,United Kingdom,Financial Services,1-10,9,Partner,2024-02-02,Startup,210
+1637,GreenPartners 1637,Germany,Financial Services,11-50,12,LinkedIn,2024-09-21,SMB,504
+1638,CoreSolutions 1638,Germany,Education,1-10,2,Paid Search,2024-04-07,Startup,109
+1639,CloudTech 1639,Spain,Education,1-10,9,Webinar,2024-11-08,Startup,215
+1640,NovaDigital 1640,Germany,E-commerce,51-200,141,Partner,2024-03-09,Mid Market,1644
+1641,NovaGroup 1641,United Kingdom,Software,201-500,224,Organic Search,2024-03-03,Enterprise,3388
+1642,NovaDigital 1642,Germany,Software,1-10,6,LinkedIn,2024-10-29,Startup,169
+1643,BlueStudio 1643,United Kingdom,Software,51-200,103,Outbound,2025-01-28,Mid Market,1319
+1644,CoreGroup 1644,Spain,Software,51-200,161,Organic Search,2024-04-05,Mid Market,902
+1645,BrightLabs 1645,United Kingdom,Professional Services,11-50,26,LinkedIn,2024-03-16,SMB,300
+1646,CoreFlow 1646,Netherlands,Manufacturing,1-10,2,LinkedIn,2025-03-27,Startup,106
+1647,BlueSolutions 1647,Germany,Financial Services,11-50,49,Webinar,2025-03-20,SMB,254
+1648,UrbanWorks 1648,Italy,Education,51-200,136,Organic Search,2024-03-18,Mid Market,1124
+1649,BrightFlow 1649,Germany,Education,201-500,393,Paid Search,2024-07-21,Enterprise,3416
+1650,NovaSolutions 1650,Italy,Education,11-50,26,Organic Search,2025-07-25,SMB,268
+1651,NovaSystems 1651,Italy,Healthcare,11-50,43,Referral,2025-06-11,SMB,488
+1652,UrbanSolutions 1652,Germany,Financial Services,51-200,196,Outbound,2024-04-18,Mid Market,913
+1653,PeakSolutions 1653,Spain,Software,11-50,40,Organic Search,2025-08-02,SMB,569
+1654,UrbanStudio 1654,Netherlands,Professional Services,201-500,415,Paid Search,2025-03-03,Enterprise,2417
+1655,NovaSolutions 1655,Germany,Manufacturing,11-50,35,Organic Search,2024-01-24,SMB,270
+1656,SwiftGroup 1656,Austria,Software,1-10,10,Organic Search,2025-05-31,Startup,240
+1657,UrbanSystems 1657,Germany,Media,201-500,413,Paid Search,2024-05-25,Enterprise,5847
+1658,PeakTech 1658,United Kingdom,Software,1-10,8,Partner,2025-06-10,Startup,198
+1659,SwiftSolutions 1659,United Kingdom,Manufacturing,11-50,27,Webinar,2025-08-09,SMB,566
+1660,BrightPartners 1660,Sweden,E-commerce,1-10,4,Webinar,2024-08-15,Startup,224
+1661,GreenTech 1661,Germany,Education,51-200,185,Organic Search,2025-06-22,Mid Market,1786
+1662,NovaSystems 1662,Austria,Media,51-200,145,Referral,2024-12-05,Mid Market,1519
+1663,CloudFlow 1663,United Kingdom,Manufacturing,1-10,6,Organic Search,2024-11-20,Startup,224
+1664,SwiftGroup 1664,France,E-commerce,11-50,15,Paid Search,2024-11-29,SMB,509
+1665,PeakFlow 1665,Sweden,Manufacturing,1-10,9,Outbound,2024-12-27,Startup,242
+1666,NextPartners 1666,Germany,Healthcare,1-10,7,Paid Search,2024-02-29,Startup,239
+1667,CloudDigital 1667,France,Manufacturing,51-200,126,Organic Search,2025-05-10,Mid Market,1261
+1668,NovaTech 1668,Germany,Financial Services,11-50,40,Organic Search,2024-07-29,SMB,501
+1669,UrbanWorks 1669,France,Software,1-10,8,Webinar,2025-05-03,Startup,160
+1670,PeakTech 1670,Germany,Media,1-10,7,Webinar,2025-04-15,Startup,118
+1671,SwiftStudio 1671,Sweden,Professional Services,1-10,2,Organic Search,2024-07-30,Startup,192
+1672,PeakStudio 1672,Spain,Financial Services,11-50,22,Organic Search,2025-02-18,SMB,214
+1673,CloudTech 1673,United Kingdom,Professional Services,1-10,2,Paid Search,2024-01-17,Startup,200
+1674,SwiftFlow 1674,Germany,E-commerce,11-50,49,Paid Search,2024-09-09,SMB,406
+1675,CoreDigital 1675,Germany,Manufacturing,1-10,2,LinkedIn,2024-04-08,Startup,241
+1676,UrbanStudio 1676,Netherlands,Professional Services,1-10,10,Referral,2024-03-18,Startup,157
+1677,CoreTech 1677,France,Manufacturing,1-10,2,Organic Search,2025-01-12,Startup,150
+1678,UrbanPartners 1678,Netherlands,Media,11-50,33,Organic Search,2025-06-23,SMB,482
+1679,PeakTech 1679,Sweden,Healthcare,1-10,2,Organic Search,2024-09-08,Startup,94
+1680,GreenFlow 1680,Germany,Financial Services,11-50,16,Outbound,2025-08-31,SMB,360
+1681,NovaSolutions 1681,United Kingdom,E-commerce,201-500,280,Organic Search,2025-02-22,Enterprise,5956
+1682,CoreSolutions 1682,Germany,Software,1-10,6,Paid Search,2024-06-17,Startup,98
+1683,BrightStudio 1683,United Kingdom,Education,1-10,9,Referral,2025-08-17,Startup,159
+1684,BlueSolutions 1684,Germany,Education,51-200,118,Referral,2024-04-25,Mid Market,1545
+1685,PeakSolutions 1685,Italy,Professional Services,51-200,191,Organic Search,2025-01-27,Mid Market,1525
+1686,CloudSolutions 1686,Netherlands,Professional Services,1-10,5,Organic Search,2025-07-17,Startup,89
+1687,CloudTech 1687,Austria,Software,201-500,493,Paid Search,2025-09-19,Enterprise,2266
+1688,NovaTech 1688,United Kingdom,Media,1-10,10,Referral,2025-03-11,Startup,174
+1689,PeakTech 1689,France,Software,11-50,16,Organic Search,2024-05-23,SMB,326
+1690,CoreLabs 1690,Germany,Manufacturing,1-10,4,Paid Search,2024-05-03,Startup,99
+1691,CoreWorks 1691,France,Manufacturing,1-10,4,Paid Search,2025-01-08,Startup,245
+1692,CoreSolutions 1692,United Kingdom,Software,1-10,4,Organic Search,2024-11-21,Startup,103
+1693,CloudSolutions 1693,Germany,Media,1-10,8,Paid Search,2025-06-27,Startup,237
+1694,NextTech 1694,Sweden,Manufacturing,1-10,9,Organic Search,2024-10-24,Startup,232
+1695,GreenTech 1695,Germany,Professional Services,1-10,2,Organic Search,2024-06-01,Startup,209
+1696,CoreLabs 1696,Italy,Healthcare,1-10,10,Organic Search,2024-12-30,Startup,178
+1697,UrbanDigital 1697,France,Financial Services,51-200,125,Paid Search,2024-08-18,Mid Market,1547
+1698,UrbanSolutions 1698,France,Financial Services,11-50,36,Partner,2024-10-05,SMB,477
+1699,CloudLabs 1699,United Kingdom,Manufacturing,1-10,2,LinkedIn,2024-04-16,Startup,221
+1700,CoreTech 1700,United Kingdom,Professional Services,51-200,97,Referral,2024-08-23,Mid Market,684
+1701,BlueWorks 1701,Spain,Healthcare,1-10,9,Partner,2025-02-08,Startup,195
+1702,SwiftGroup 1702,United Kingdom,Professional Services,1-10,6,Organic Search,2025-03-10,Startup,226
+1703,GreenSystems 1703,Germany,Professional Services,1-10,5,Outbound,2025-09-02,Startup,246
+1704,CloudSystems 1704,Spain,Education,11-50,18,Organic Search,2025-05-01,SMB,276
+1705,GreenPartners 1705,Germany,Education,11-50,18,Partner,2025-03-16,SMB,344
+1706,BlueTech 1706,United Kingdom,E-commerce,11-50,36,Paid Search,2024-06-25,SMB,489
+1707,NextTech 1707,France,Professional Services,11-50,48,Paid Search,2025-03-15,SMB,423
+1708,SwiftLabs 1708,Spain,Financial Services,500+,919,Partner,2024-06-09,Enterprise,5907
+1709,SwiftStudio 1709,Germany,Media,1-10,5,Organic Search,2024-12-15,Startup,118
+1710,PeakSolutions 1710,Austria,Healthcare,11-50,23,LinkedIn,2025-05-27,SMB,211
+1711,BrightStudio 1711,Germany,E-commerce,1-10,4,Organic Search,2024-03-02,Startup,195
+1712,PeakPartners 1712,Germany,Education,1-10,2,Paid Search,2024-12-11,Startup,106
+1713,CloudFlow 1713,Poland,Media,1-10,8,Paid Search,2025-02-09,Startup,167
+1714,CoreFlow 1714,Austria,E-commerce,1-10,2,Organic Search,2024-01-19,Startup,101
+1715,BlueSolutions 1715,Germany,Professional Services,1-10,7,Organic Search,2024-06-24,Startup,209
+1716,NextSolutions 1716,United Kingdom,Education,1-10,7,Organic Search,2024-10-25,Startup,245
+1717,SwiftPartners 1717,Austria,Media,11-50,45,Paid Search,2025-01-09,SMB,268
+1718,PeakLabs 1718,Germany,Healthcare,1-10,8,Organic Search,2024-01-03,Startup,90
+1719,SwiftFlow 1719,Spain,E-commerce,1-10,8,Outbound,2025-08-03,Startup,143
+1720,NovaSystems 1720,Austria,Software,1-10,2,Organic Search,2025-01-05,Startup,192
+1721,UrbanSystems 1721,Spain,Financial Services,51-200,173,Outbound,2024-07-09,Mid Market,1499
+1722,BrightSystems 1722,France,Manufacturing,51-200,140,Referral,2025-05-22,Mid Market,1673
+1723,PeakFlow 1723,Poland,Education,11-50,37,Referral,2024-10-26,SMB,447
+1724,BrightTech 1724,France,Healthcare,1-10,9,Webinar,2024-11-24,Startup,236
+1725,GreenWorks 1725,Germany,Financial Services,1-10,7,Organic Search,2024-06-15,Startup,120
+1726,NovaGroup 1726,Germany,E-commerce,11-50,30,Paid Search,2024-05-05,SMB,366
+1727,PeakDigital 1727,Germany,Education,1-10,8,Organic Search,2024-10-27,Startup,175
+1728,GreenGroup 1728,Germany,Financial Services,1-10,6,Webinar,2024-11-28,Startup,152
+1729,NovaDigital 1729,Germany,Manufacturing,11-50,45,LinkedIn,2024-09-04,SMB,378
+1730,PeakPartners 1730,Italy,Education,11-50,29,Paid Search,2024-04-19,SMB,389
+1731,SwiftSolutions 1731,Italy,Professional Services,1-10,9,Outbound,2025-01-03,Startup,166
+1732,UrbanDigital 1732,Spain,Healthcare,11-50,13,Paid Search,2024-06-22,SMB,527
+1733,NovaGroup 1733,Germany,Healthcare,11-50,28,Referral,2024-03-19,SMB,486
+1734,CloudPartners 1734,Germany,Professional Services,51-200,168,Organic Search,2025-05-29,Mid Market,707
+1735,GreenSystems 1735,Germany,E-commerce,201-500,436,Webinar,2024-12-18,Enterprise,4541
+1736,SwiftSolutions 1736,Germany,Education,11-50,22,Paid Search,2024-04-13,SMB,213
+1737,BrightSystems 1737,France,Manufacturing,11-50,49,LinkedIn,2025-01-02,SMB,348
+1738,GreenWorks 1738,Germany,Professional Services,1-10,5,Organic Search,2025-08-19,Startup,104
+1739,BlueFlow 1739,Germany,Media,1-10,4,Partner,2024-06-23,Startup,222
+1740,SwiftPartners 1740,Germany,E-commerce,1-10,4,Webinar,2024-06-22,Startup,178
+1741,NextSolutions 1741,France,Media,51-200,164,Partner,2025-07-26,Mid Market,1181
+1742,CloudPartners 1742,Austria,Software,1-10,2,Partner,2024-11-11,Startup,144
+1743,CloudStudio 1743,Netherlands,Education,1-10,9,Webinar,2024-11-25,Startup,248
+1744,NovaFlow 1744,United Kingdom,Manufacturing,11-50,14,Organic Search,2024-02-04,SMB,488
+1745,GreenTech 1745,Italy,Education,11-50,14,LinkedIn,2024-09-07,SMB,256
+1746,NovaFlow 1746,Germany,Manufacturing,1-10,5,Paid Search,2024-11-01,Startup,165
+1747,NextTech 1747,Sweden,Software,11-50,25,Partner,2024-12-19,SMB,221
+1748,NovaWorks 1748,United Kingdom,Education,51-200,98,Partner,2025-07-05,Mid Market,1793
+1749,GreenGroup 1749,France,Media,11-50,13,Partner,2025-02-07,SMB,519
+1750,SwiftFlow 1750,Poland,Software,1-10,2,Organic Search,2025-01-02,Startup,116
+1751,UrbanSolutions 1751,Germany,Manufacturing,51-200,159,Paid Search,2024-05-25,Mid Market,1316
+1752,BrightLabs 1752,France,Software,11-50,30,Organic Search,2024-03-02,SMB,338
+1753,CoreStudio 1753,Germany,Manufacturing,51-200,153,Organic Search,2024-08-22,Mid Market,1402
+1754,BrightDigital 1754,Italy,Media,11-50,39,LinkedIn,2024-07-08,SMB,246
+1755,BlueGroup 1755,France,Education,201-500,211,Webinar,2024-11-02,Enterprise,2494
+1756,NovaFlow 1756,Germany,Software,51-200,133,Referral,2024-09-17,Mid Market,1234
+1757,PeakTech 1757,Austria,E-commerce,11-50,35,Referral,2024-03-24,SMB,466
+1758,GreenFlow 1758,Spain,Manufacturing,11-50,41,Partner,2024-02-17,SMB,372
+1759,PeakStudio 1759,France,Healthcare,1-10,9,Partner,2024-10-15,Startup,244
+1760,PeakFlow 1760,Poland,Software,51-200,136,LinkedIn,2024-09-04,Mid Market,1272
+1761,SwiftDigital 1761,United Kingdom,Education,11-50,21,Webinar,2024-11-30,SMB,596
+1762,BlueSystems 1762,Sweden,Financial Services,11-50,17,Organic Search,2024-07-20,SMB,245
+1763,GreenFlow 1763,Germany,Professional Services,11-50,33,Paid Search,2024-12-17,SMB,523
+1764,NextWorks 1764,Netherlands,Healthcare,1-10,3,Organic Search,2024-10-15,Startup,214
+1765,GreenSystems 1765,Germany,Media,11-50,47,Organic Search,2024-03-25,SMB,227
+1766,PeakSystems 1766,United Kingdom,Manufacturing,11-50,26,Paid Search,2025-06-26,SMB,510
+1767,BlueFlow 1767,Germany,E-commerce,1-10,8,Partner,2025-01-01,Startup,188
+1768,UrbanFlow 1768,United Kingdom,Education,11-50,49,Partner,2024-09-03,SMB,440
+1769,CoreWorks 1769,United Kingdom,E-commerce,51-200,123,Outbound,2025-01-21,Mid Market,1341
+1770,BlueDigital 1770,Germany,Software,11-50,16,Organic Search,2024-10-25,SMB,189
+1771,GreenFlow 1771,United Kingdom,Financial Services,1-10,2,Webinar,2025-08-03,Startup,172
+1772,GreenStudio 1772,Spain,E-commerce,1-10,4,Organic Search,2024-06-24,Startup,159
+1773,NextFlow 1773,Germany,Manufacturing,11-50,16,Organic Search,2024-12-15,SMB,272
+1774,GreenLabs 1774,United Kingdom,Media,1-10,6,Outbound,2025-02-20,Startup,134
+1775,CoreLabs 1775,Spain,Financial Services,11-50,18,Organic Search,2025-01-31,SMB,354
+1776,PeakTech 1776,Italy,Healthcare,11-50,42,LinkedIn,2024-03-18,SMB,572
+1777,GreenWorks 1777,Germany,Software,11-50,15,Organic Search,2024-01-20,SMB,428
+1778,SwiftTech 1778,Germany,E-commerce,11-50,11,LinkedIn,2025-02-24,SMB,278
+1779,NovaLabs 1779,Germany,Education,1-10,3,Organic Search,2025-02-04,Startup,137
+1780,CoreStudio 1780,Germany,Education,51-200,145,Referral,2025-04-04,Mid Market,881
+1781,NovaSolutions 1781,Germany,E-commerce,11-50,18,Organic Search,2024-11-02,SMB,259
+1782,NovaWorks 1782,Germany,Manufacturing,11-50,36,Organic Search,2025-08-30,SMB,219
+1783,UrbanFlow 1783,Germany,Financial Services,51-200,112,Organic Search,2025-02-17,Mid Market,1205
+1784,NovaGroup 1784,France,Financial Services,51-200,100,Outbound,2025-02-19,Mid Market,807
+1785,NovaLabs 1785,France,Manufacturing,1-10,5,Referral,2025-09-21,Startup,209
+1786,NextPartners 1786,Spain,Financial Services,11-50,11,Organic Search,2024-10-10,SMB,574
+1787,CloudPartners 1787,Germany,Software,1-10,4,Paid Search,2024-09-05,Startup,218
+1788,CloudSolutions 1788,Germany,Education,51-200,57,Referral,2025-06-04,Mid Market,1678
+1789,NovaTech 1789,Spain,Manufacturing,1-10,7,Organic Search,2024-06-09,Startup,89
+1790,NovaFlow 1790,Germany,Healthcare,11-50,15,Organic Search,2024-09-21,SMB,518
+1791,SwiftDigital 1791,Germany,Software,11-50,35,Organic Search,2024-06-03,SMB,352
+1792,BrightPartners 1792,United Kingdom,Media,11-50,16,Organic Search,2024-07-13,SMB,572
+1793,UrbanTech 1793,Italy,Media,11-50,26,Referral,2025-04-03,SMB,496
+1794,CoreSystems 1794,Germany,Financial Services,1-10,8,Organic Search,2024-01-17,Startup,113
+1795,PeakStudio 1795,France,Software,1-10,3,Partner,2024-07-25,Startup,232
+1796,NextSystems 1796,Netherlands,Professional Services,11-50,38,Webinar,2025-02-17,SMB,372
+1797,CoreSolutions 1797,United Kingdom,Software,11-50,38,Paid Search,2025-07-11,SMB,258
+1798,SwiftFlow 1798,United Kingdom,Software,1-10,6,Referral,2024-09-21,Startup,121
+1799,BrightSolutions 1799,France,Manufacturing,11-50,46,Paid Search,2025-05-02,SMB,272
+1800,CoreSystems 1800,Germany,Manufacturing,11-50,23,Outbound,2024-11-23,SMB,534
+1801,PeakSolutions 1801,Germany,Manufacturing,1-10,8,Partner,2025-04-05,Startup,239
+1802,CoreGroup 1802,Italy,E-commerce,1-10,6,Paid Search,2024-05-08,Startup,122
+1803,CloudSolutions 1803,France,Media,11-50,45,Outbound,2025-07-04,SMB,549
+1804,GreenGroup 1804,France,Education,1-10,5,Organic Search,2025-02-15,Startup,192
+1805,UrbanTech 1805,Germany,Software,11-50,47,Paid Search,2024-02-07,SMB,202
+1806,PeakFlow 1806,Germany,Software,51-200,131,LinkedIn,2024-11-01,Mid Market,1441
+1807,GreenStudio 1807,France,Financial Services,1-10,3,Paid Search,2024-04-18,Startup,173
+1808,UrbanPartners 1808,Spain,Financial Services,51-200,137,LinkedIn,2024-11-13,Mid Market,1086
+1809,CoreSystems 1809,Germany,Manufacturing,11-50,32,Partner,2025-01-17,SMB,407
+1810,BluePartners 1810,United Kingdom,Education,1-10,5,Partner,2024-08-21,Startup,236
+1811,CoreStudio 1811,Netherlands,Education,201-500,228,Webinar,2025-03-14,Enterprise,4134
+1812,PeakSolutions 1812,United Kingdom,Professional Services,1-10,2,Partner,2024-10-29,Startup,194
+1813,NextGroup 1813,Sweden,Software,1-10,4,Referral,2025-06-02,Startup,139
+1814,GreenStudio 1814,Poland,Media,201-500,347,LinkedIn,2024-12-24,Enterprise,3759
+1815,BluePartners 1815,Spain,Education,201-500,367,Referral,2024-11-26,Enterprise,4335
+1816,CloudSystems 1816,France,Manufacturing,11-50,14,LinkedIn,2025-06-01,SMB,594
+1817,BrightPartners 1817,Sweden,Manufacturing,1-10,10,Organic Search,2025-03-13,Startup,200
+1818,BlueDigital 1818,Italy,Media,1-10,10,Organic Search,2024-11-03,Startup,129
+1819,NextGroup 1819,Spain,Manufacturing,51-200,76,Referral,2025-04-02,Mid Market,1353
+1820,NovaSolutions 1820,Germany,Manufacturing,11-50,35,Paid Search,2024-03-06,SMB,527
+1821,UrbanTech 1821,Germany,Software,11-50,37,Webinar,2024-05-03,SMB,472
+1822,CloudWorks 1822,Spain,E-commerce,11-50,36,Partner,2024-10-20,SMB,405
+1823,SwiftSystems 1823,France,Education,51-200,80,Paid Search,2024-11-13,Mid Market,1545
+1824,BlueSystems 1824,Italy,Manufacturing,11-50,25,LinkedIn,2025-05-19,SMB,573
+1825,GreenTech 1825,Germany,Healthcare,11-50,37,Referral,2024-01-20,SMB,324
+1826,UrbanStudio 1826,Spain,Financial Services,1-10,7,LinkedIn,2025-01-14,Startup,177
+1827,PeakSystems 1827,Austria,Financial Services,1-10,4,Partner,2024-09-06,Startup,208
+1828,SwiftTech 1828,Spain,Financial Services,1-10,3,Webinar,2025-08-15,Startup,215
+1829,CorePartners 1829,Germany,Education,11-50,37,LinkedIn,2025-03-29,SMB,394
+1830,NovaFlow 1830,France,E-commerce,11-50,27,Paid Search,2024-11-14,SMB,262
+1831,NovaPartners 1831,United Kingdom,Healthcare,1-10,7,Paid Search,2025-03-26,Startup,131
+1832,NextFlow 1832,Germany,Financial Services,51-200,129,Organic Search,2024-06-12,Mid Market,883
+1833,PeakDigital 1833,United Kingdom,Media,11-50,18,Paid Search,2025-02-22,SMB,308
+1834,NovaLabs 1834,Germany,Professional Services,11-50,32,Organic Search,2024-10-15,SMB,206
+1835,UrbanLabs 1835,Sweden,Software,11-50,38,Outbound,2025-09-30,SMB,508
+1836,NovaStudio 1836,France,Software,51-200,138,Paid Search,2025-02-23,Mid Market,1584
+1837,NextPartners 1837,Spain,Financial Services,1-10,3,Paid Search,2024-03-01,Startup,175
+1838,NextSolutions 1838,France,Software,1-10,3,Paid Search,2024-08-04,Startup,221
+1839,CloudTech 1839,United Kingdom,E-commerce,1-10,3,Organic Search,2024-09-27,Startup,106
+1840,UrbanPartners 1840,France,Media,1-10,3,LinkedIn,2025-01-05,Startup,212
+1841,UrbanPartners 1841,United Kingdom,Software,11-50,37,Webinar,2024-01-07,SMB,243
+1842,UrbanGroup 1842,United Kingdom,E-commerce,1-10,5,LinkedIn,2025-01-23,Startup,152
+1843,GreenTech 1843,Netherlands,Financial Services,11-50,40,Webinar,2024-05-27,SMB,222
+1844,SwiftGroup 1844,Italy,Financial Services,51-200,105,LinkedIn,2025-05-03,Mid Market,928
+1845,BlueWorks 1845,Italy,Manufacturing,11-50,35,LinkedIn,2024-12-04,SMB,319
+1846,SwiftPartners 1846,Germany,Financial Services,11-50,47,Webinar,2025-07-26,SMB,410
+1847,NovaPartners 1847,United Kingdom,Healthcare,1-10,9,LinkedIn,2025-01-21,Startup,211
+1848,GreenStudio 1848,United Kingdom,Software,11-50,44,Referral,2025-06-10,SMB,255
+1849,NextGroup 1849,Germany,Financial Services,1-10,9,Organic Search,2025-05-14,Startup,191
+1850,GreenGroup 1850,Germany,Professional Services,11-50,46,Organic Search,2025-06-08,SMB,226
+1851,GreenWorks 1851,Germany,E-commerce,1-10,3,Organic Search,2024-01-08,Startup,136
+1852,NovaWorks 1852,Germany,Financial Services,1-10,3,Partner,2025-01-25,Startup,195
+1853,NextLabs 1853,Germany,Professional Services,11-50,49,Outbound,2024-08-08,SMB,358
+1854,BrightTech 1854,Netherlands,Media,201-500,380,Organic Search,2025-08-08,Enterprise,2018
+1855,PeakGroup 1855,Netherlands,Healthcare,1-10,3,Webinar,2024-09-07,Startup,186
+1856,GreenGroup 1856,Germany,Financial Services,1-10,5,Referral,2024-12-11,Startup,93
+1857,NovaSystems 1857,United Kingdom,Software,1-10,2,Organic Search,2025-06-15,Startup,181
+1858,BrightGroup 1858,Poland,Professional Services,1-10,10,Organic Search,2024-08-06,Startup,208
+1859,GreenTech 1859,Austria,Education,11-50,23,LinkedIn,2024-06-12,SMB,371
+1860,PeakFlow 1860,Germany,E-commerce,11-50,41,Organic Search,2025-01-20,SMB,300
+1861,UrbanStudio 1861,Germany,Education,1-10,4,Organic Search,2024-12-24,Startup,178
+1862,SwiftSolutions 1862,United Kingdom,Financial Services,1-10,2,Paid Search,2025-03-04,Startup,100
+1863,BrightLabs 1863,Germany,Software,51-200,75,Referral,2024-11-02,Mid Market,1367
+1864,NextLabs 1864,France,Healthcare,1-10,8,Referral,2025-07-10,Startup,137
+1865,GreenStudio 1865,Sweden,Media,11-50,47,Outbound,2024-03-20,SMB,194
+1866,CoreStudio 1866,Netherlands,E-commerce,11-50,11,Organic Search,2025-06-25,SMB,343
+1867,UrbanWorks 1867,Italy,Healthcare,51-200,100,Webinar,2025-09-11,Mid Market,802
+1868,GreenStudio 1868,Germany,Software,51-200,176,Organic Search,2025-08-18,Mid Market,1286
+1869,BlueLabs 1869,Germany,Healthcare,51-200,156,Webinar,2024-04-29,Mid Market,899
+1870,CoreTech 1870,Germany,Software,11-50,31,Referral,2024-07-14,SMB,250
+1871,NovaWorks 1871,France,Financial Services,51-200,59,Referral,2025-01-28,Mid Market,678
+1872,NovaTech 1872,Germany,Education,201-500,239,Referral,2024-08-11,Enterprise,4150
+1873,NovaLabs 1873,Austria,Media,1-10,7,Referral,2024-07-28,Startup,200
+1874,GreenWorks 1874,France,Media,51-200,191,Referral,2025-07-12,Mid Market,884
+1875,PeakStudio 1875,Sweden,E-commerce,11-50,29,Organic Search,2025-06-04,SMB,568
+1876,BrightGroup 1876,Germany,Professional Services,1-10,5,Organic Search,2024-03-21,Startup,200
+1877,BrightPartners 1877,Germany,Manufacturing,11-50,23,Organic Search,2024-10-20,SMB,409
+1878,UrbanPartners 1878,France,E-commerce,1-10,7,Webinar,2024-03-17,Startup,237
+1879,CoreSolutions 1879,United Kingdom,Financial Services,1-10,6,Outbound,2025-05-19,Startup,81
+1880,UrbanLabs 1880,Germany,E-commerce,1-10,4,LinkedIn,2025-08-03,Startup,100
+1881,BlueLabs 1881,United Kingdom,Professional Services,1-10,3,Paid Search,2025-03-25,Startup,84
+1882,BlueTech 1882,Italy,Software,1-10,6,Outbound,2024-03-27,Startup,145
+1883,PeakStudio 1883,Spain,Healthcare,1-10,3,Paid Search,2025-02-21,Startup,135
+1884,CoreStudio 1884,United Kingdom,Professional Services,11-50,43,Partner,2024-09-09,SMB,256
+1885,CoreSystems 1885,France,E-commerce,1-10,5,Referral,2025-03-26,Startup,220
+1886,SwiftPartners 1886,France,Professional Services,1-10,8,Outbound,2025-09-24,Startup,235
+1887,NovaSystems 1887,Germany,Professional Services,11-50,11,Paid Search,2024-01-10,SMB,450
+1888,GreenWorks 1888,Germany,Software,51-200,67,Referral,2025-04-27,Mid Market,1466
+1889,BrightDigital 1889,Germany,Financial Services,11-50,35,Organic Search,2024-02-22,SMB,236
+1890,GreenFlow 1890,Italy,Financial Services,1-10,9,LinkedIn,2024-08-06,Startup,153
+1891,GreenPartners 1891,United Kingdom,Software,201-500,480,Referral,2025-08-25,Enterprise,3746
+1892,GreenSolutions 1892,Spain,Financial Services,1-10,3,Organic Search,2025-03-31,Startup,157
+1893,CloudTech 1893,France,Software,51-200,172,Referral,2024-12-04,Mid Market,849
+1894,BrightSystems 1894,Sweden,Software,11-50,29,Paid Search,2024-03-16,SMB,204
+1895,PeakGroup 1895,Germany,Software,51-200,92,Paid Search,2024-01-31,Mid Market,1088
+1896,GreenDigital 1896,United Kingdom,Financial Services,1-10,2,Referral,2025-05-13,Startup,187
+1897,BrightFlow 1897,United Kingdom,Healthcare,1-10,6,Paid Search,2025-04-22,Startup,243
+1898,NovaTech 1898,United Kingdom,Software,11-50,26,Webinar,2024-09-08,SMB,586
+1899,PeakWorks 1899,France,Media,1-10,4,Organic Search,2025-01-01,Startup,239
+1900,NextStudio 1900,Spain,Financial Services,51-200,104,Partner,2025-02-17,Mid Market,1536
+1901,NovaFlow 1901,Spain,Education,1-10,7,Outbound,2025-02-07,Startup,96
+1902,CoreDigital 1902,Italy,Healthcare,51-200,57,Paid Search,2024-06-15,Mid Market,827
+1903,GreenSolutions 1903,Poland,Professional Services,11-50,22,Referral,2024-05-28,SMB,435
+1904,UrbanStudio 1904,United Kingdom,E-commerce,1-10,7,Paid Search,2025-04-03,Startup,232
+1905,BrightFlow 1905,Netherlands,Healthcare,11-50,29,Paid Search,2024-09-18,SMB,454
+1906,CoreDigital 1906,United Kingdom,Professional Services,11-50,30,LinkedIn,2025-06-09,SMB,188
+1907,NextDigital 1907,Germany,Education,51-200,62,Partner,2025-04-10,Mid Market,1655
+1908,SwiftDigital 1908,Germany,Software,11-50,38,Organic Search,2025-03-03,SMB,474
+1909,SwiftLabs 1909,France,Healthcare,51-200,116,LinkedIn,2024-10-04,Mid Market,1095
+1910,NextGroup 1910,Netherlands,Media,1-10,4,Organic Search,2024-02-08,Startup,116
+1911,NovaFlow 1911,Netherlands,Media,11-50,49,Paid Search,2024-12-19,SMB,329
+1912,BlueDigital 1912,Italy,Media,11-50,49,LinkedIn,2024-12-14,SMB,399
+1913,NovaTech 1913,Germany,Financial Services,51-200,170,Organic Search,2024-12-15,Mid Market,603
+1914,BlueWorks 1914,United Kingdom,Education,1-10,10,Organic Search,2024-10-21,Startup,237
+1915,GreenTech 1915,Germany,Professional Services,11-50,22,LinkedIn,2025-07-08,SMB,360
+1916,NextSystems 1916,France,Healthcare,500+,688,Referral,2024-03-08,Enterprise,3770
+1917,GreenGroup 1917,Sweden,Education,201-500,236,Organic Search,2025-08-05,Enterprise,5212
+1918,BrightTech 1918,Germany,Software,500+,1310,Referral,2024-09-15,Enterprise,3334
+1919,GreenTech 1919,Germany,Financial Services,11-50,32,LinkedIn,2024-03-03,SMB,520
+1920,BlueLabs 1920,Germany,Media,201-500,448,Partner,2025-09-09,Enterprise,2501
+1921,UrbanStudio 1921,Spain,Healthcare,1-10,7,Paid Search,2024-01-03,Startup,214
+1922,NextPartners 1922,United Kingdom,Professional Services,1-10,9,Partner,2024-02-23,Startup,172
+1923,CloudSolutions 1923,Germany,Financial Services,1-10,7,LinkedIn,2024-01-22,Startup,97
+1924,GreenGroup 1924,United Kingdom,Media,1-10,9,Organic Search,2024-05-11,Startup,214
+1925,CloudSystems 1925,United Kingdom,E-commerce,11-50,32,Organic Search,2025-07-16,SMB,458
+1926,BlueTech 1926,Germany,Education,11-50,12,LinkedIn,2024-09-12,SMB,439
+1927,NextGroup 1927,Germany,Professional Services,1-10,7,Referral,2024-06-03,Startup,209
+1928,CloudDigital 1928,Austria,Software,1-10,10,Partner,2025-02-11,Startup,221
+1929,GreenPartners 1929,Germany,Financial Services,1-10,9,Webinar,2025-05-13,Startup,85
+1930,UrbanPartners 1930,France,Healthcare,1-10,3,LinkedIn,2025-05-09,Startup,179
+1931,PeakFlow 1931,Germany,Education,1-10,3,Paid Search,2025-04-21,Startup,200
+1932,GreenPartners 1932,United Kingdom,Media,1-10,7,Paid Search,2024-07-01,Startup,91
+1933,CorePartners 1933,France,Media,11-50,18,Organic Search,2025-04-15,SMB,505
+1934,BlueStudio 1934,Germany,Healthcare,1-10,5,Organic Search,2024-05-01,Startup,179
+1935,SwiftWorks 1935,Germany,E-commerce,11-50,47,LinkedIn,2025-08-04,SMB,371
+1936,NovaSystems 1936,Austria,Education,1-10,2,Referral,2025-04-06,Startup,144
+1937,CoreLabs 1937,Germany,Financial Services,1-10,7,Paid Search,2025-08-01,Startup,84
+1938,UrbanSystems 1938,United Kingdom,Software,51-200,114,LinkedIn,2024-05-03,Mid Market,1331
+1939,SwiftDigital 1939,United Kingdom,Financial Services,51-200,93,Referral,2024-07-28,Mid Market,738
+1940,UrbanStudio 1940,Germany,Media,11-50,30,Paid Search,2024-06-07,SMB,356
+1941,PeakWorks 1941,United Kingdom,Manufacturing,1-10,4,Partner,2024-09-02,Startup,141
+1942,CoreWorks 1942,Spain,Education,11-50,15,Referral,2024-10-05,SMB,555
+1943,PeakSolutions 1943,Germany,E-commerce,11-50,43,Referral,2024-03-13,SMB,516
+1944,NextGroup 1944,United Kingdom,E-commerce,51-200,56,Outbound,2025-07-07,Mid Market,812
+1945,NovaLabs 1945,Germany,Software,1-10,2,LinkedIn,2025-05-27,Startup,228
+1946,CoreStudio 1946,France,Software,201-500,402,Paid Search,2024-05-18,Enterprise,4523
+1947,UrbanStudio 1947,France,Professional Services,11-50,14,LinkedIn,2024-12-07,SMB,248
+1948,UrbanSolutions 1948,United Kingdom,Healthcare,1-10,9,Partner,2024-01-16,Startup,91
+1949,CloudStudio 1949,United Kingdom,Healthcare,1-10,2,Paid Search,2025-06-05,Startup,170
+1950,NextWorks 1950,Germany,Education,11-50,43,Referral,2024-10-19,SMB,459
+1951,GreenWorks 1951,France,Media,11-50,45,Referral,2024-03-08,SMB,353
+1952,SwiftSystems 1952,Sweden,Manufacturing,11-50,16,Paid Search,2025-09-22,SMB,596
+1953,BlueTech 1953,Netherlands,Education,1-10,9,Organic Search,2025-03-25,Startup,244
+1954,PeakLabs 1954,United Kingdom,Software,1-10,10,LinkedIn,2025-01-27,Startup,124
+1955,BrightStudio 1955,Germany,E-commerce,1-10,10,Partner,2025-01-14,Startup,198
+1956,CoreLabs 1956,Italy,Professional Services,11-50,44,Organic Search,2024-02-05,SMB,536
+1957,UrbanPartners 1957,United Kingdom,Professional Services,1-10,8,Paid Search,2024-07-04,Startup,202
+1958,UrbanFlow 1958,Spain,Manufacturing,1-10,8,Paid Search,2024-03-17,Startup,241
+1959,GreenPartners 1959,Spain,Healthcare,11-50,20,Referral,2025-07-14,SMB,273
+1960,SwiftLabs 1960,Austria,E-commerce,1-10,5,Organic Search,2025-01-07,Startup,114
+1961,NextFlow 1961,Austria,E-commerce,1-10,9,LinkedIn,2024-01-05,Startup,96
+1962,UrbanGroup 1962,France,Media,1-10,9,LinkedIn,2025-07-22,Startup,197
+1963,SwiftTech 1963,Germany,Education,1-10,9,LinkedIn,2025-02-01,Startup,89
+1964,NextFlow 1964,Germany,Education,1-10,5,Organic Search,2024-05-16,Startup,155
+1965,NextDigital 1965,Germany,Education,51-200,88,Partner,2024-03-21,Mid Market,1012
+1966,SwiftTech 1966,Germany,Education,1-10,5,LinkedIn,2024-05-19,Startup,91
+1967,SwiftTech 1967,Germany,E-commerce,1-10,7,Webinar,2025-08-03,Startup,131
+1968,UrbanGroup 1968,United Kingdom,Education,11-50,11,Paid Search,2025-04-14,SMB,201
+1969,UrbanFlow 1969,Spain,Financial Services,11-50,22,Webinar,2024-03-11,SMB,341
+1970,NovaWorks 1970,Sweden,Media,1-10,5,Outbound,2024-06-12,Startup,159
+1971,NovaDigital 1971,Germany,E-commerce,1-10,4,Organic Search,2024-10-11,Startup,211
+1972,NextStudio 1972,France,Media,51-200,101,LinkedIn,2025-02-28,Mid Market,1415
+1973,CoreDigital 1973,Germany,Manufacturing,11-50,34,LinkedIn,2024-02-03,SMB,597
+1974,NextSystems 1974,Netherlands,Healthcare,11-50,21,Paid Search,2025-02-07,SMB,458
+1975,SwiftDigital 1975,Netherlands,Professional Services,51-200,79,Referral,2025-01-12,Mid Market,1569
+1976,CloudTech 1976,Germany,Software,11-50,26,Referral,2024-02-20,SMB,309
+1977,BlueDigital 1977,Netherlands,Media,1-10,3,Webinar,2024-03-13,Startup,89
+1978,BrightWorks 1978,United Kingdom,Financial Services,11-50,29,Organic Search,2025-03-24,SMB,565
+1979,CloudLabs 1979,France,Software,11-50,28,LinkedIn,2025-06-05,SMB,511
+1980,NovaGroup 1980,Germany,Professional Services,1-10,2,Webinar,2025-02-28,Startup,128
+1981,NextWorks 1981,Sweden,Healthcare,1-10,3,Paid Search,2025-03-01,Startup,153
+1982,BrightSystems 1982,Germany,Manufacturing,1-10,3,LinkedIn,2024-04-30,Startup,171
+1983,SwiftStudio 1983,Netherlands,Education,1-10,7,Organic Search,2024-05-29,Startup,92
+1984,BlueDigital 1984,Germany,Education,51-200,66,Referral,2024-03-17,Mid Market,1279
+1985,PeakDigital 1985,Austria,E-commerce,1-10,7,Referral,2024-03-19,Startup,149
+1986,CoreFlow 1986,Germany,E-commerce,1-10,4,Organic Search,2025-07-15,Startup,111
+1987,NextWorks 1987,Netherlands,Media,11-50,23,Organic Search,2024-08-16,SMB,589
+1988,CloudStudio 1988,United Kingdom,Financial Services,1-10,8,Partner,2024-05-23,Startup,174
+1989,SwiftPartners 1989,Germany,Financial Services,11-50,36,Outbound,2025-08-20,SMB,403
+1990,SwiftWorks 1990,United Kingdom,Financial Services,1-10,6,Outbound,2024-02-06,Startup,182
+1991,CloudWorks 1991,Germany,Media,1-10,8,Webinar,2025-05-31,Startup,192
+1992,NextStudio 1992,Sweden,E-commerce,51-200,96,Paid Search,2024-12-06,Mid Market,1391
+1993,BrightGroup 1993,Germany,Manufacturing,201-500,346,Webinar,2024-11-28,Enterprise,4577
+1994,PeakWorks 1994,France,Healthcare,11-50,42,Referral,2024-01-10,SMB,275
+1995,SwiftSystems 1995,Netherlands,Manufacturing,201-500,428,Organic Search,2025-03-20,Enterprise,5864
+1996,GreenPartners 1996,United Kingdom,Financial Services,11-50,27,Referral,2024-04-03,SMB,534
+1997,CloudDigital 1997,Germany,Education,1-10,5,Partner,2025-03-27,Startup,207
+1998,CoreFlow 1998,Germany,E-commerce,11-50,42,Organic Search,2024-07-03,SMB,368
+1999,NovaDigital 1999,Sweden,Financial Services,1-10,7,Organic Search,2025-02-22,Startup,212
+2000,UrbanPartners 2000,Germany,Financial Services,11-50,23,Organic Search,2024-10-28,SMB,316
